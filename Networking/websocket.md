@@ -16,6 +16,7 @@
 |13|[gun_update](https://hex.pm/packages/gun_update)|2.1.0|2022-06-22|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|5xx|
 |14|[evews](https://hex.pm/packages/evews)|0.1.9|2019-07-13|Lightweight Websocket RFC 6455 - v0.1.9|5xx|[![35530](https://img.shields.io/github/stars/zgbjgg/evews)](https://github.com/zgbjgg/evews)
 |15|[qmux](https://hex.pm/packages/qmux)|1.13.0|2026-11-23|QMux: QUIC streams and datagrams over TLS or WebSocket|5x|
+|16|[whiplash](https://hex.pm/packages/whiplash)|1.0.0|2026-11-28|HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server for Pooka, on Pooka OTP|0|[![11240190](https://img.shields.io/github/stars/whiplash-server/whiplash)](https://github.com/whiplash-server/whiplash)
 # Elixir WebSocket
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -141,3 +142,4 @@
 |14|[roadrunner_gleam](https://hex.pm/packages/roadrunner_gleam)|0.2.1|2026-11-12|Run Gleam web apps on Roadrunner, the pure-Erlang HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server|2xx|[![10466530](https://img.shields.io/github/stars/arizona-framework/roadrunner_gleam)](https://github.com/arizona-framework/roadrunner_gleam)
 |15|[wisp_roadrunner](https://hex.pm/packages/wisp_roadrunner)|0.2.0|2026-11-12|Run Wisp apps on Roadrunner, the pure-Erlang HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server|1xx|[![10470699](https://img.shields.io/github/stars/arizona-framework/wisp_roadrunner)](https://github.com/arizona-framework/wisp_roadrunner)
 |16|[donut](https://hex.pm/packages/donut)|1.0.0|2026-08-29|An elegant Lustre package for interacting with and simulating websockets.|1xx|[![7468767](https://img.shields.io/github/stars/MamounKolovos/donut)](https://github.com/MamounKolovos/donut)
+|17|[blessing_surreal](https://hex.pm/packages/blessing_surreal)|0.1.0|2026-11-28|A SurrealDB client for Gleam, over the WebSocket RPC protocol. Not affiliated with SurrealDB Ltd.|0|[![11219303](https://img.shields.io/github/stars/danceinthefake/blessing-surreal)](https://github.com/danceinthefake/blessing-surreal)

@@ -12,6 +12,7 @@
 |9|[lmug](https://hex.pm/packages/lmug)|0.2.8|2024-02-18|LFE HTTP Server Abstraction and Web Application Middleware Infrastructure|2xxx|[![41566](https://img.shields.io/github/stars/lfe-mug/lmug)](https://github.com/lfe-mug/lmug)
 |10|[whitecap](https://hex.pm/packages/whitecap)|0.2.0|2026-08-23|High-Performance Erlang HTTP 1.1 Server|1xxx|[![2382463](https://img.shields.io/github/stars/lpgauth/whitecap)](https://github.com/lpgauth/whitecap)
 |11|[hornbeam](https://hex.pm/packages/hornbeam)|1.4.1|2026-02-25|WSGI/ASGI HTTP server powered by the BEAM|8xx|[![39678](https://img.shields.io/github/stars/benoitc/hornbeam)](https://github.com/benoitc/hornbeam)
+|12|[whiplash](https://hex.pm/packages/whiplash)|1.0.0|2026-11-28|HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server for Pooka, on Pooka OTP|0|[![11240190](https://img.shields.io/github/stars/whiplash-server/whiplash)](https://github.com/whiplash-server/whiplash)
 # Elixir HTTP server
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
