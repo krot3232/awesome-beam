@@ -2,27 +2,27 @@
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
 |1|[grpc_gun](https://hex.pm/packages/grpc_gun)|2.0.1|2022-07-27|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|5581xxxx|[![39191](https://img.shields.io/github/stars/elixir-grpc/gun)](https://github.com/elixir-grpc/gun)
-|2|[gun](https://hex.pm/packages/gun)|2.8.0|2026-11-09|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|1664xxxx|[![39263](https://img.shields.io/github/stars/ninenines/gun)](https://github.com/ninenines/gun)
+|2|[gun](https://hex.pm/packages/gun)|2.8.0|2026-11-09|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|1667xxxx|[![39263](https://img.shields.io/github/stars/ninenines/gun)](https://github.com/ninenines/gun)
 |3|[websocket_client](https://hex.pm/packages/websocket_client)|1.6.1|2025-11-08|Erlang websocket client|343xxxx|[![67129](https://img.shields.io/github/stars/sanmiguel/websocket_client)](https://github.com/sanmiguel/websocket_client)
 |4|[remedy_cowlib](https://hex.pm/packages/remedy_cowlib)|2.11.1|2021-10-03|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|3xxxx|[![63127](https://img.shields.io/github/stars/bdanklin/cowlib)](https://github.com/bdanklin/cowlib)
 |5|[remedy_gun](https://hex.pm/packages/remedy_gun)|2.0.1|2021-10-05|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|3xxxx|[![63129](https://img.shields.io/github/stars/bdanklin/gun)](https://github.com/bdanklin/gun)
 |6|[erlang_ws](https://hex.pm/packages/erlang_ws)|0.5.0|2026-08-10|WebSocket protocol library for Erlang (RFC 6455 / RFC 8441 / RFC 9220)|1xxxx|[![35211](https://img.shields.io/github/stars/benoitc/erlang_ws)](https://github.com/benoitc/erlang_ws)
 |7|[elli_websocket](https://hex.pm/packages/elli_websocket)|0.1.1|2018-10-24|Elli WebSocket Handler.|1xxxx|[![34937](https://img.shields.io/github/stars/elli-lib/elli_websocket)](https://github.com/elli-lib/elli_websocket)
-|8|[elli_ws_undertone](https://hex.pm/packages/elli_ws_undertone)|0.1.2|2021-07-10|Elli WebSocket Handler.|9xxx|[![34938](https://img.shields.io/github/stars/ut-proj/elli_websocket)](https://github.com/ut-proj/elli_websocket)
-|9|[roadrunner](https://hex.pm/packages/roadrunner)|0.17.0-rc.1|2026-11-25|Pure-Erlang HTTP/1.1, HTTP/2, HTTP/3, and WebSocket server. Beep beep.|8xxx|[![3002014](https://img.shields.io/github/stars/arizona-framework/roadrunner)](https://github.com/arizona-framework/roadrunner)
+|8|[roadrunner](https://hex.pm/packages/roadrunner)|0.17.0-rc.1|2026-11-25|Pure-Erlang HTTP/1.1, HTTP/2, HTTP/3, and WebSocket server. Beep beep.|9xxx|[![3002014](https://img.shields.io/github/stars/arizona-framework/roadrunner)](https://github.com/arizona-framework/roadrunner)
+|9|[elli_ws_undertone](https://hex.pm/packages/elli_ws_undertone)|0.1.2|2021-07-10|Elli WebSocket Handler.|9xxx|[![34938](https://img.shields.io/github/stars/ut-proj/elli_websocket)](https://github.com/ut-proj/elli_websocket)
 |10|[banana_websocket_client](https://hex.pm/packages/banana_websocket_client)|0.0.3|2024-12-19|Erlang websocket client|1xxx|[![31172](https://img.shields.io/github/stars/caike/banana_websocket_client)](https://github.com/caike/banana_websocket_client)
 |11|[cowboy_graphql](https://hex.pm/packages/cowboy_graphql)|0.2.2|2026-10-23|Generic graphql HTTP and websocket transports for Cowboy|9xx|[![33106](https://img.shields.io/github/stars/seriyps/cowboy_graphql)](https://github.com/seriyps/cowboy_graphql)
 |12|[nhttpc](https://hex.pm/packages/nhttpc)|1.2.0|2026-11-25|High-performance HTTP/1.1, HTTP/2, HTTP/3 and WebSocket client for Erlang/OTP 27+|8xx|[![9469127](https://img.shields.io/github/stars/nomasystems/nhttpc)](https://github.com/nomasystems/nhttpc)
 |13|[gun_update](https://hex.pm/packages/gun_update)|2.1.0|2022-06-22|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|5xx|
 |14|[evews](https://hex.pm/packages/evews)|0.1.9|2019-07-13|Lightweight Websocket RFC 6455 - v0.1.9|5xx|[![35530](https://img.shields.io/github/stars/zgbjgg/evews)](https://github.com/zgbjgg/evews)
 |15|[whiplash](https://hex.pm/packages/whiplash)|1.0.0|2026-11-28|HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server for Pooka, on Pooka OTP|1xx|[![11240190](https://img.shields.io/github/stars/whiplash-server/whiplash)](https://github.com/whiplash-server/whiplash)
-|16|[qmux](https://hex.pm/packages/qmux)|1.13.0|2026-11-23|QMux: QUIC streams and datagrams over TLS or WebSocket|5x|
+|16|[qmux](https://hex.pm/packages/qmux)|1.13.0|2026-11-23|QMux: QUIC streams and datagrams over TLS or WebSocket|6x|
 # Elixir WebSocket
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[websock](https://hex.pm/packages/websock)|0.5.3|2023-08-15|A specification for WebSocket connections|4136xxxx|[![67126](https://img.shields.io/github/stars/phoenixframework/websock)](https://github.com/phoenixframework/websock)
-|2|[websockex](https://hex.pm/packages/websockex)|0.5.1|2025-12-01|An Elixir WebSocket client|551xxxx|[![67132](https://img.shields.io/github/stars/witchtails/websockex_wt)](https://github.com/witchtails/websockex_wt)
-|3|[mint_web_socket](https://hex.pm/packages/mint_web_socket)|1.0.6|2026-08-12|HTTP/1 and HTTP/2 WebSocket support for Mint|282xxxx|[![42651](https://img.shields.io/github/stars/elixir-mint/mint_web_socket)](https://github.com/elixir-mint/mint_web_socket)
+|1|[websock](https://hex.pm/packages/websock)|0.5.3|2023-08-15|A specification for WebSocket connections|4146xxxx|[![67126](https://img.shields.io/github/stars/phoenixframework/websock)](https://github.com/phoenixframework/websock)
+|2|[websockex](https://hex.pm/packages/websockex)|0.5.1|2025-12-01|An Elixir WebSocket client|553xxxx|[![67132](https://img.shields.io/github/stars/witchtails/websockex_wt)](https://github.com/witchtails/websockex_wt)
+|3|[mint_web_socket](https://hex.pm/packages/mint_web_socket)|1.0.6|2026-08-12|HTTP/1 and HTTP/2 WebSocket support for Mint|283xxxx|[![42651](https://img.shields.io/github/stars/elixir-mint/mint_web_socket)](https://github.com/elixir-mint/mint_web_socket)
 |4|[absinthe_graphql_ws](https://hex.pm/packages/absinthe_graphql_ws)|0.3.6|2022-07-29|Add graphql-ws websocket transport for Absinthe|179xxxx|[![64](https://img.shields.io/github/stars/geometerio/absinthe_graphql_ws)](https://github.com/geometerio/absinthe_graphql_ws)
 |5|[slipstream](https://hex.pm/packages/slipstream)|1.3.0|2026-10-26|A slick websocket client for Phoenix channels|130xxxx|[![64407](https://img.shields.io/github/stars/NFIBrokerage/slipstream)](https://github.com/NFIBrokerage/slipstream)
 |6|[reverse_proxy_plug_websoc ket ](https://hex.pm/packages/reverse_proxy_plug_websocket)|0.2.0|2026-02-22|Support reverse proxying of websocket connections natively in Elixir|13xxxx|[![63306](https://img.shields.io/github/stars/mwhitworth/reverse_proxy_plug_websocket)](https://github.com/mwhitworth/reverse_proxy_plug_websocket)
@@ -122,7 +122,7 @@
 |100|[aisstream](https://hex.pm/packages/aisstream)|0.1.0|2026-10-26|Unofficial client for the AISStream WebSocket API, with compression and automatic reconnection.|1xx|[![9683851](https://img.shields.io/github/stars/GiuseppeSaluto/aisstream_elixir)](https://github.com/GiuseppeSaluto/aisstream_elixir)
 |101|[ex_kamailio](https://hex.pm/packages/ex_kamailio)|0.1.0|2026-10-27|Elixir integration for the Kamailio SIP server via the rtpengine WebSocket control protocol.|1xx|[![9736178](https://img.shields.io/github/stars/membraneframework/ex_kamailio)](https://github.com/membraneframework/ex_kamailio)
 |102|[drink_me_alice](https://hex.pm/packages/drink_me_alice)|0.1.0|2026-10-26|A bounded SurrealDB client for Elixir (qualified against SurrealDB 3.0.5): supervised WebSocket connection, honest transaction outcomes, migrations, graph edges and an Ash data layer.|1xx|[![9710957](https://img.shields.io/github/stars/theKINelectric/drink_me_alice)](https://github.com/theKINelectric/drink_me_alice)
-|103|[julep](https://hex.pm/packages/julep)|0.1.0-rc.1|2026-11-27|WebSocket clients built on Mint 🌱|5x|[![40601](https://img.shields.io/github/stars/RiverFinancial/julep)](https://github.com/RiverFinancial/julep)
+|103|[julep](https://hex.pm/packages/julep)|0.1.0-rc.2|2026-12-01|WebSocket clients built on Mint 🌱|5x|[![40601](https://img.shields.io/github/stars/RiverFinancial/julep)](https://github.com/RiverFinancial/julep)
 # Gleam WebSocket
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
