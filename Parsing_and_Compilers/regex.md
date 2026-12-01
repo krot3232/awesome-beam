@@ -34,7 +34,7 @@
 |24|[excavator](https://hex.pm/packages/excavator)|0.1.0|2026-04-06|Excavate JavaScript variable values from HTML script tags using AST parsing. Supports var/let/const declarations, window.* assignments, JSON.parse() calls, and nested objects/arrays — no regex needed.|2xx|[![35762](https://img.shields.io/github/stars/onnimonni/excavator)](https://github.com/onnimonni/excavator)
 |25|[superjson](https://hex.pm/packages/superjson)|0.1.0|2026-07-26|A SuperJSON decoder and encoder for Elixir, enabling seamless rehydration of complex JS/TS types(Dates, MapSets, Maps, BigInts, Regexps, and referential equalities) from SuperJSON payloads.|1xx|[![5965225](https://img.shields.io/github/stars/boxxxie/superjson)](https://github.com/boxxxie/superjson)
 |26|[pii_catalog](https://hex.pm/packages/pii_catalog)|0.1.0|2026-11-13|Regexes and validators for 29 personal identifiers (email, phone, payment card, IBAN, EU VAT and European national ID numbers): check-digit and structure checks, and a scanner that finds them in text, most of them in one shared regex pass.|9x|[![10557374](https://img.shields.io/github/stars/signalvaultio/pii_catalog)](https://github.com/signalvaultio/pii_catalog)
-|27|[nbpr_pcre2](https://hex.pm/packages/nbpr_pcre2)|10.49.0|2026-11-25|Perl-compatible regular expression library|7x|[![11067868](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
+|27|[nbpr_pcre2](https://hex.pm/packages/nbpr_pcre2)|10.49.0|2026-11-25|Perl-compatible regular expression library|8x|[![11067868](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
 # Gleam Regex
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
