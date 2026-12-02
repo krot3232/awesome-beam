@@ -39,8 +39,8 @@
 |21|[yaads](https://hex.pm/packages/yaads)|0.1.2|2026-11-10|Beckhoff ADS in pure Elixir: a client for TwinCAT PLCs that reads, writes and watches variables by name, over TCP or Secure ADS (TLS), and finds PLCs and adds and deletes routes over UDP, without C in the BEAM.|2xx|[![10031630](https://img.shields.io/github/stars/tallakt/yaads)](https://github.com/tallakt/yaads)
 |22|[ex_iso8583](https://hex.pm/packages/ex_iso8583)|0.4.0|2026-02-04|An ISO 8583 library for Elixir with field definitions, encoding/decoding,transaction processing, and pluggable transports (TCP, HTTP, UDP).|2xx|[![36248](https://img.shields.io/github/stars/haimiyahya/ex_iso8583)](https://github.com/haimiyahya/ex_iso8583)
 |23|[adns](https://hex.pm/packages/adns)|0.1.0|2026-09-19|Elixir DNS codec, concurrent UDP client/server, and pluggable resolvers (RFC 1035).|1xx|[![8391985](https://img.shields.io/github/stars/pau-bur/adns)](https://github.com/pau-bur/adns)
-|24|[aeron_elixir](https://hex.pm/packages/aeron_elixir)|0.1.1|2026-10-06|Aeron client for Elixir over IPC and UDP, with the Aeron C media driver built and supervised|1xx|[![8953239](https://img.shields.io/github/stars/jaman/aeron_elixir)](https://github.com/jaman/aeron_elixir)
-|25|[gale](https://hex.pm/packages/gale)|0.1.1|2026-09-08|Phoenix adapter for HTTP/1.1, HTTP/2, and HTTP/3 (QUIC). Bandit for TCP, quic_h3 for UDP.|1xx|[![7890259](https://img.shields.io/github/stars/niranjanaryan/gale)](https://github.com/niranjanaryan/gale)
+|24|[gale](https://hex.pm/packages/gale)|0.1.1|2026-09-08|Phoenix adapter for HTTP/1.1, HTTP/2, and HTTP/3 (QUIC). Bandit for TCP, quic_h3 for UDP.|1xx|[![7890259](https://img.shields.io/github/stars/niranjanaryan/gale)](https://github.com/niranjanaryan/gale)
+|25|[aeron_elixir](https://hex.pm/packages/aeron_elixir)|0.1.1|2026-10-06|Aeron client for Elixir over IPC and UDP, with the Aeron C media driver built and supervised|1xx|[![8953239](https://img.shields.io/github/stars/jaman/aeron_elixir)](https://github.com/jaman/aeron_elixir)
 # Gleam UDP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
