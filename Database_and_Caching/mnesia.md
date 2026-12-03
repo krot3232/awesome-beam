@@ -1,7 +1,7 @@
 # Erlang Mnesia
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[khepri_mnesia_migration](https://hex.pm/packages/khepri_mnesia_migration)|0.8.1|2026-01-08|Tools to migrate between Mnesia and Khepri|412xxxx|[![40790](https://img.shields.io/github/stars/rabbitmq/khepri_mnesia_migration)](https://github.com/rabbitmq/khepri_mnesia_migration)
+|1|[khepri_mnesia_migration](https://hex.pm/packages/khepri_mnesia_migration)|0.8.1|2026-01-08|Tools to migrate between Mnesia and Khepri|413xxxx|[![40790](https://img.shields.io/github/stars/rabbitmq/khepri_mnesia_migration)](https://github.com/rabbitmq/khepri_mnesia_migration)
 |2|[lbm_kv](https://hex.pm/packages/lbm_kv)|0.0.2|2016-08-03|A simple, distributed, Mnesia-based key-value-store.|1xxxx|[![41158](https://img.shields.io/github/stars/lindenbaum/lbm_kv)](https://github.com/lindenbaum/lbm_kv)
 |3|[tivan_rocksdb](https://hex.pm/packages/tivan_rocksdb)|1.0.0|2019-12-30|RocksDB backend plugin for Mnesia|2xxx|
 |4|[tivan](https://hex.pm/packages/tivan)|1.2.15|2019-12-31|Wrapper for mnesia with loaded functionality|5xx|
@@ -17,7 +17,7 @@
 |5|[hammer_backend_mnesia](https://hex.pm/packages/hammer_backend_mnesia)|0.7.1|2025-07-23|Mnesia backend for Hammer rate-limiter|20xxxx|[![39329](https://img.shields.io/github/stars/ExHammer/hammer-backend-mnesia)](https://github.com/ExHammer/hammer-backend-mnesia)
 |6|[mnesiac](https://hex.pm/packages/mnesiac)|0.3.14|2023-05-13|Auto clustering for Mnesia made easy!|15xxxx|[![42785](https://img.shields.io/github/stars/beardedeagle/mnesiac)](https://github.com/beardedeagle/mnesiac)
 |7|[plug_session_mnesia](https://hex.pm/packages/plug_session_mnesia)|0.1.3|2019-08-04|An application for storing and managing Plug sessions with Mnesia.|5xxxx|[![45348](https://img.shields.io/github/stars/ejpcmac/plug_session_mnesia)](https://github.com/ejpcmac/plug_session_mnesia)
-|8|[telemetry_metrics_mnesia](https://hex.pm/packages/telemetry_metrics_mnesia)|1.6.0|2025-10-02|Telemetry.Metrics reporter and metrics backend based on Mnesia DB.|4xxxx|[![65563](https://img.shields.io/github/stars/T0ha/telemetry_metrics_mnesia)](https://github.com/T0ha/telemetry_metrics_mnesia)
+|8|[telemetry_metrics_mnesia](https://hex.pm/packages/telemetry_metrics_mnesia)|1.6.0|2025-10-02|Telemetry.Metrics reporter and metrics backend based on Mnesia DB.|5xxxx|[![65563](https://img.shields.io/github/stars/T0ha/telemetry_metrics_mnesia)](https://github.com/T0ha/telemetry_metrics_mnesia)
 |9|[agentex](https://hex.pm/packages/agentex)|0.2.0|2017-11-09|Distributed Agent implementation, providing multi-node agents on top of Mnesia.|3xxxx|[![1435](https://img.shields.io/github/stars/am-kantox/agentex)](https://github.com/am-kantox/agentex)
 |10|[ecto_mnesia](https://hex.pm/packages/ecto_mnesia)|0.9.1|2019-01-06|Ecto adapter for Mnesia Erlang/OTP term storage.|3xxxx|[![34462](https://img.shields.io/github/stars/Nebo15/ecto_mnesia)](https://github.com/Nebo15/ecto_mnesia)
 |11|[mnesia_store](https://hex.pm/packages/mnesia_store)|2.0.1|2025-12-22|A thin wrapper for Mnesia|1xxxx|[![42790](https://img.shields.io/github/stars/starfish-codes/mnesia_store)](https://github.com/starfish-codes/mnesia_store)

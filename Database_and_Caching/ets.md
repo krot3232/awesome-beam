@@ -1,7 +1,7 @@
 # Erlang ETS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[shards](https://hex.pm/packages/shards)|1.1.1|2024-05-25|Erlang/Elixir library for partitioned or sharded ETS tables.|474xxxx|[![64050](https://img.shields.io/github/stars/cabol/shards)](https://github.com/cabol/shards)
+|1|[shards](https://hex.pm/packages/shards)|1.1.1|2024-05-25|Erlang/Elixir library for partitioned or sharded ETS tables.|475xxxx|[![64050](https://img.shields.io/github/stars/cabol/shards)](https://github.com/cabol/shards)
 |2|[match_trie](https://hex.pm/packages/match_trie)|1.0.0|2026-03-13|MQTT-style topic matching trie using ETS|9xxx|[![42120](https://img.shields.io/github/stars/barrel-db/match_trie)](https://github.com/barrel-db/match_trie)
 |3|[erlpool](https://hex.pm/packages/erlpool)|1.4.5|2025-03-04|Erlang round-robin load balancer for Erlang processes based on ETS|5xxx|[![35277](https://img.shields.io/github/stars/silviucpp/erlpool)](https://github.com/silviucpp/erlpool)
 |4|[ecache](https://hex.pm/packages/ecache)|2.14.4|2026-04-17|ecache - Erlang ETS Based Cache|4xxx|[![34286](https://img.shields.io/github/stars/Ledest/ecache)](https://github.com/Ledest/ecache)
@@ -16,7 +16,7 @@
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
 |1|[memoize](https://hex.pm/packages/memoize)|1.4.5|2026-04-04|A method caching macro for elixir using CAS on ETS|2471xxxx|[![42465](https://img.shields.io/github/stars/melpon/memoize)](https://github.com/melpon/memoize)
-|2|[eternal](https://hex.pm/packages/eternal)|1.2.2|2020-12-02|Make your ETS tables live forever|2121xxxx|[![35406](https://img.shields.io/github/stars/whitfin/eternal)](https://github.com/whitfin/eternal)
+|2|[eternal](https://hex.pm/packages/eternal)|1.2.2|2020-12-02|Make your ETS tables live forever|2123xxxx|[![35406](https://img.shields.io/github/stars/whitfin/eternal)](https://github.com/whitfin/eternal)
 |3|[con_cache](https://hex.pm/packages/con_cache)|1.1.1|2025-01-30|ETS based key-value storage with support for row-level isolated writes,  TTL auto-purge, and modification callbacks.|525xxxx|[![32862](https://img.shields.io/github/stars/sasa1977/con_cache)](https://github.com/sasa1977/con_cache)
 |4|[semaphore](https://hex.pm/packages/semaphore)|1.3.0|2022-09-17|Fast semaphore using ETS.|235xxxx|[![63926](https://img.shields.io/github/stars/discordapp/semaphore)](https://github.com/discordapp/semaphore)
 |5|[event_bus](https://hex.pm/packages/event_bus)|1.7.0|2022-01-02|Traceable, extendable and minimalist event bus implementation for Elixirwith built-in event store and event watcher based on ETS|64xxxx|[![35486](https://img.shields.io/github/stars/otobus/event_bus)](https://github.com/otobus/event_bus)
@@ -72,8 +72,8 @@
 |55|[spaghetti_pool](https://hex.pm/packages/spaghetti_pool)|0.1.0|2016-05-25|A worker pool for concurrently read and written ETS table.|6xx|[![64651](https://img.shields.io/github/stars/theemuts/spaghetti_pool)](https://github.com/theemuts/spaghetti_pool)
 |56|[pixie_ets](https://hex.pm/packages/pixie_ets)|1.0.0|2026-12-02|ETS storage backend for Pixie, Elixir&#039;s Bayeux server.|5xx|[![45143](https://img.shields.io/github/stars/messagerocket/pixie_ets)](https://github.com/messagerocket/pixie_ets)
 |57|[gen_pets](https://hex.pm/packages/gen_pets)|0.1.1|2025-06-27|GenPETS - small wrapper around ETS with data persistence.|5xx|
-|58|[easy_ets](https://hex.pm/packages/easy_ets)|0.1.0|2019-04-28|The very simple ETS wrapper simplifying cross-process ETS handling (like Agent, but :ets).|5xx|[![34258](https://img.shields.io/github/stars/am-kantox/easy_ets)](https://github.com/am-kantox/easy_ets)
-|59|[counter_ex](https://hex.pm/packages/counter_ex)|0.2.0|2025-11-16|A high-performance Elixir library for managing counters with pluggable backends.Supports ETS, Erlang :atomics, and :counters modules with namespace organization.|5xx|[![33081](https://img.shields.io/github/stars/nyo16/CounterEx)](https://github.com/nyo16/CounterEx)
+|58|[counter_ex](https://hex.pm/packages/counter_ex)|0.2.0|2025-11-16|A high-performance Elixir library for managing counters with pluggable backends.Supports ETS, Erlang :atomics, and :counters modules with namespace organization.|5xx|[![33081](https://img.shields.io/github/stars/nyo16/CounterEx)](https://github.com/nyo16/CounterEx)
+|59|[easy_ets](https://hex.pm/packages/easy_ets)|0.1.0|2019-04-28|The very simple ETS wrapper simplifying cross-process ETS handling (like Agent, but :ets).|5xx|[![34258](https://img.shields.io/github/stars/am-kantox/easy_ets)](https://github.com/am-kantox/easy_ets)
 |60|[kiss_cache](https://hex.pm/packages/kiss_cache)|1.1.0|2026-08-03|A simple, fast ETS-based cache with timed expiry for Erlang and Elixir.Provides both basic put/get operations and serialized fetch operations to minimizethundering herd problems when caching expensive computations.|5xx|[![40897](https://img.shields.io/github/stars/CrankWheel/kiss_cache)](https://github.com/CrankWheel/kiss_cache)
 |61|[x_ets](https://hex.pm/packages/x_ets)|0.2.0|2025-04-22|An extended ETS library for Elixir|4xx|
 |62|[nimble_ets](https://hex.pm/packages/nimble_ets)|0.1.0|2019-04-26|The very simple ETS wrapper simplifying cross-process ETS handling (like Agent, but :ets).|4xx|[![43553](https://img.shields.io/github/stars/am-kantox/nimble_ets)](https://github.com/am-kantox/nimble_ets)
@@ -84,7 +84,7 @@
 |67|[spacetimedb_ex](https://hex.pm/packages/spacetimedb_ex)|0.2.0|2026-03-07|Elixir client for SpacetimeDB — BSATN binary protocol, WebSocket subscriptions, reducer calls, live ETS table mirrors|2xx|[![64644](https://img.shields.io/github/stars/maco144/spacetime-ex)](https://github.com/maco144/spacetime-ex)
 |68|[innkeeper](https://hex.pm/packages/innkeeper)|0.1.0|2025-03-09|Innkeeper creates and owns your ETS tables|2xx|
 |69|[file_config](https://hex.pm/packages/file_config)|0.7.1|2026-06-16|Dynamically load config files into ETS tables.|2xx|[![4190476](https://img.shields.io/github/stars/cogini/file_config)](https://github.com/cogini/file_config)
-|70|[ecs_comb](https://hex.pm/packages/ecs_comb)|0.1.0|2026-04-20|A BEAM/ETS Entity-Component-System framework with fixed ticks and parallel system scheduling|1xx|[![34322](https://img.shields.io/github/stars/Moeblack/ECSComb)](https://github.com/Moeblack/ECSComb)
+|70|[ecs_comb](https://hex.pm/packages/ecs_comb)|0.1.0|2026-04-20|A BEAM/ETS Entity-Component-System framework with fixed ticks and parallel system scheduling|2xx|[![34322](https://img.shields.io/github/stars/Moeblack/ECSComb)](https://github.com/Moeblack/ECSComb)
 |71|[partitioned_ets](https://hex.pm/packages/partitioned_ets)|0.1.0|2026-04-13|A distributed, partitioned ETS table for Elixir.|1xx|[![44504](https://img.shields.io/github/stars/twinn/partitioned_ets)](https://github.com/twinn/partitioned_ets)
 |72|[slither](https://hex.pm/packages/slither)|0.1.0|2026-02-23|Low-level BEAM↔Python concurrency substrate. ETS-backed shared state withPython views, batched fan-out with real backpressure, and stage compositionover BEAM + Python steps. Built on SnakeBridge/Snakepit.|1xx|[![64410](https://img.shields.io/github/stars/nshkrdotcom/slither)](https://github.com/nshkrdotcom/slither)
 # Gleam ETS
