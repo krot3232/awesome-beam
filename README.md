@@ -249,7 +249,7 @@
 |2|[phoenix_swagger](https://hex.pm/packages/phoenix_swagger)|0.8.5|2025-08-25|PhoenixSwagger is the library that provides swagger integration to the phoenix web framework.|326xxxx|[![44955](https://img.shields.io/github/stars/xerions/phoenix_swagger)](https://github.com/xerions/phoenix_swagger)|elixir
 |3|[raxx](https://hex.pm/packages/raxx)|1.1.0|2019-09-04|Interface for HTTP webservers, frameworks and clients.|83xxxx|[![46220](https://img.shields.io/github/stars/crowdhailer/raxx)](https://github.com/crowdhailer/raxx)|elixir
 |4|[wisp](https://hex.pm/packages/wisp)|2.2.2|2026-03-27|A practical web framework for Gleam|38xxxx|[![67219](https://img.shields.io/github/stars/gleam-wisp/wisp)](https://github.com/gleam-wisp/wisp)|gleam
-|5|[nova](https://hex.pm/packages/nova)|0.18.1|2026-10-15|Nova is a web application framework|8xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)|erlang
+|5|[nova](https://hex.pm/packages/nova)|0.18.8|2026-12-04|Web framework for the BEAM: Erlang, Elixir and LFE|8xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)|erlang
 |6|[nitro](https://hex.pm/packages/nitro)|11.4.16|2026-05-18|NITRO Nitrogen Web Framework|6xxxx|[![43586](https://img.shields.io/github/stars/synrc/nitro)](https://github.com/synrc/nitro)|erlang
 |7|[arctic](https://hex.pm/packages/arctic)|11.0.10|2025-07-16|A friendly web framework for fast response times and a lightweight or serverless backend, written in Gleam!|3xxxx|[![7474](https://img.shields.io/github/stars/RyanBrewer317/arctic)](https://github.com/RyanBrewer317/arctic)|gleam
 |8|[livery](https://hex.pm/packages/livery)|0.16.0|2026-12-01|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|1xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)|erlang
@@ -405,7 +405,7 @@
 |-|-|-|-|:-|-|-|-
 |1|[observer_cli](https://hex.pm/packages/observer_cli)|2.0.0|2026-07-14|Production-ready BEAM diagnostics for operators, automation, and AI agents.|2869xxxx|[![43867](https://img.shields.io/github/stars/zhongwencool/observer_cli)](https://github.com/zhongwencool/observer_cli)|erlang
 |2|[langchain](https://hex.pm/packages/langchain)|0.16.1|2026-11-30|Elixir implementation of a LangChain style framework that lets Elixir projects integrate with and leverage LLMs.|112xxxx|[![41090](https://img.shields.io/github/stars/brainlid/langchain)](https://github.com/brainlid/langchain)|elixir
-|3|[llm_db](https://hex.pm/packages/llm_db)|2026.11.6|2026-11-23|LLM model metadata catalog with fast, capability-aware lookups.|109xxxx|[![41555](https://img.shields.io/github/stars/agentjido/llmdb)](https://github.com/agentjido/llmdb)|elixir
+|3|[llm_db](https://hex.pm/packages/llm_db)|2026.12.0|2026-12-04|LLM model metadata catalog with fast, capability-aware lookups.|109xxxx|[![41555](https://img.shields.io/github/stars/agentjido/llmdb)](https://github.com/agentjido/llmdb)|elixir
 |4|[req_llm](https://hex.pm/packages/req_llm)|1.31.0|2026-11-18|Composable Elixir library for LLM interactions built on Req &amp; Finch|103xxxx|[![63208](https://img.shields.io/github/stars/agentjido/req_llm)](https://github.com/agentjido/req_llm)|elixir
 |5|[nakai](https://hex.pm/packages/nakai)|1.1.2|2025-06-22|HTML generation for Gleam, on the server or anywhere else|2xxxx|[![43167](https://img.shields.io/github/stars/aslilac/nakai)](https://github.com/aslilac/nakai)|gleam
 |6|[assemblyai](https://hex.pm/packages/assemblyai)|1.0.0|2026-02-25|API client for assembly.ai API.|4xxx|[![7663](https://img.shields.io/github/stars/iindyverse/assemblyai)](https://github.com/iindyverse/assemblyai)|gleam
@@ -429,7 +429,7 @@
 |6|[barrel_mcp](https://hex.pm/packages/barrel_mcp)|4.9.0|2026-11-30|MCP Protocol Library for Erlang|1xxxx|[![3243364](https://img.shields.io/github/stars/barrel-platform/barrel_mcp)](https://github.com/barrel-platform/barrel_mcp)|erlang
 |7|[mcp_client](https://hex.pm/packages/mcp_client)|0.1.0|2026-04-23|MCP (Model Context Protocol) client for Gleam — connect to any MCP server via JSON-RPC 2.0 over STDIO|5xxx|[![42210](https://img.shields.io/github/stars/manelsen/mcp_client)](https://github.com/manelsen/mcp_client)|gleam
 |8|[erlmcp](https://hex.pm/packages/erlmcp)|0.5.1|2026-05-21|Erlang Model Context Protocol (MCP) SDK|7xx||erlang
-|9|[erlang_wasm_tools](https://hex.pm/packages/erlang_wasm_tools)|0.2.0|2026-12-01|Load WebAssembly components and call them as tools from Erlang, Elixir and MCP|1xx|[![11317228](https://img.shields.io/github/stars/benoitc/erlang_wasm_tools)](https://github.com/benoitc/erlang_wasm_tools)|erlang
+|9|[erlang_wasm_tools](https://hex.pm/packages/erlang_wasm_tools)|0.3.0|2026-12-04|Load WebAssembly components and call them as tools from Erlang, Elixir and MCP|1xx|[![11317228](https://img.shields.io/github/stars/benoitc/erlang_wasm_tools)](https://github.com/benoitc/erlang_wasm_tools)|erlang
 # [Configuration](./Configuration)
 ## env
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;

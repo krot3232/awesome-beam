@@ -1,7 +1,7 @@
 # Erlang Web Framework
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[nova](https://hex.pm/packages/nova)|0.18.1|2026-10-15|Nova is a web application framework|8xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)
+|1|[nova](https://hex.pm/packages/nova)|0.18.8|2026-12-04|Web framework for the BEAM: Erlang, Elixir and LFE|8xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)
 |2|[nitro](https://hex.pm/packages/nitro)|11.4.16|2026-05-18|NITRO Nitrogen Web Framework|6xxxx|[![43586](https://img.shields.io/github/stars/synrc/nitro)](https://github.com/synrc/nitro)
 |3|[livery](https://hex.pm/packages/livery)|0.16.0|2026-12-01|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|1xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)
 |4|[canister](https://hex.pm/packages/canister)|0.1.3|2025-12-29|An Session Management tool for web frameworks - originally built for Nitrogen|6xxx|[![32100](https://img.shields.io/github/stars/nitrogen/canister)](https://github.com/nitrogen/canister)
@@ -43,8 +43,8 @@
 |23|[nex_core](https://hex.pm/packages/nex_core)|0.4.3|2026-06-06|A minimalist Elixir web framework powered by HTMX|2xxx|[![43505](https://img.shields.io/github/stars/gofenix/nex)](https://github.com/gofenix/nex)
 |24|[combo](https://hex.pm/packages/combo)|0.11.0|2026-08-08|A web framework, that combines the good parts of modern web development.|2xxx|
 |25|[plug_and_play](https://hex.pm/packages/plug_and_play)|0.7.0|2017-03-02|Set up a Plug application with less boilerplate.PlugAndPlay is not a web framework – it&#039;s a small scaffold. You use Plug as you would normally, only *sooner*.Later, if you need more control, you can easily replace PlugAndPlay piece by piece or wholesale.|2xxx|[![45229](https://img.shields.io/github/stars/henrik/plug_and_play)](https://github.com/henrik/plug_and_play)
-|26|[duskmoon_hologram](https://hex.pm/packages/duskmoon_hologram)|10.1.16|2026-11-29|Full stack isomorphic Elixir web framework that can be used on top of Phoenix.|1xxx|[![9550640](https://img.shields.io/github/stars/duskmoon-dev/duskmoon-bundler)](https://github.com/duskmoon-dev/duskmoon-bundler)
-|27|[tamnoon](https://hex.pm/packages/tamnoon)|1.0.0-rc.4|2025-09-02|A simplicity-first web framework for Elixir, designed to make building web applications easy and enjoyable.|1xxx|[![65436](https://img.shields.io/github/stars/omer-sm/tamnoon)](https://github.com/omer-sm/tamnoon)
+|26|[tamnoon](https://hex.pm/packages/tamnoon)|1.0.0-rc.4|2025-09-02|A simplicity-first web framework for Elixir, designed to make building web applications easy and enjoyable.|1xxx|[![65436](https://img.shields.io/github/stars/omer-sm/tamnoon)](https://github.com/omer-sm/tamnoon)
+|27|[duskmoon_hologram](https://hex.pm/packages/duskmoon_hologram)|10.1.16|2026-11-29|Full stack isomorphic Elixir web framework that can be used on top of Phoenix.|1xxx|[![9550640](https://img.shields.io/github/stars/duskmoon-dev/duskmoon-bundler)](https://github.com/duskmoon-dev/duskmoon-bundler)
 |28|[euros](https://hex.pm/packages/euros)|0.3.0|2018-01-07|Euros web-spider framework|1xxx|[![35474](https://img.shields.io/github/stars/kytiken/euros)](https://github.com/kytiken/euros)
 |29|[requiem](https://hex.pm/packages/requiem)|0.4.0|2022-04-20|A WebTransport server framework.|1xxx|[![63229](https://img.shields.io/github/stars/xflagstudio/requiem)](https://github.com/xflagstudio/requiem)
 |30|[phoenix_generator](https://hex.pm/packages/phoenix_generator)|0.2.1|2015-02-20|A collection of boilerplate generators for the Phoenix web framework.|1xxx|[![44808](https://img.shields.io/github/stars/etufe/phoenix_generator)](https://github.com/etufe/phoenix_generator)
