@@ -1,7 +1,7 @@
 # Erlang Debugging
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[redbug](https://hex.pm/packages/redbug)|2.1.0|2024-09-25|Erlang Tracing Debugger|1036xxxx|[![46481](https://img.shields.io/github/stars/massemanet/redbug)](https://github.com/massemanet/redbug)
+|1|[redbug](https://hex.pm/packages/redbug)|2.1.0|2024-09-25|Erlang Tracing Debugger|1038xxxx|[![46481](https://img.shields.io/github/stars/massemanet/redbug)](https://github.com/massemanet/redbug)
 |2|[eper](https://hex.pm/packages/eper)|0.99.1|2018-07-09|Erlang Performance and Debugging Tools|57xxxx|[![35125](https://img.shields.io/github/stars/massemanet/eper)](https://github.com/massemanet/eper)
 |3|[erlang_doctor](https://hex.pm/packages/erlang_doctor)|1.0.0|2026-07-28|Lightweight tracing, debugging and profiling utility for Erlang|13xxxx|[![35191](https://img.shields.io/github/stars/chrzaszcz/erlang_doctor)](https://github.com/chrzaszcz/erlang_doctor)
 |4|[xprof](https://hex.pm/packages/xprof)|2.0.0-rc.5|2021-10-29|Visual tracer and profiler for BEAM languages|3xxxx|[![67430](https://img.shields.io/github/stars/appliscale/xprof)](https://github.com/appliscale/xprof)
@@ -9,12 +9,12 @@
 |6|[xprof_core](https://hex.pm/packages/xprof_core)|2.0.0-rc.5|2020-11-22|Visual BEAM tracer/profiler tracer core|1xxxx|[![67431](https://img.shields.io/github/stars/appliscale/xprof)](https://github.com/appliscale/xprof)
 |7|[shiguredo_redbug](https://hex.pm/packages/shiguredo_redbug)|2022.2.0|2023-05-02|Erlang Tracing Debugger|7xxx|[![64075](https://img.shields.io/github/stars/shiguredo/redbug)](https://github.com/shiguredo/redbug)
 |8|[edbg](https://hex.pm/packages/edbg)|0.9.6|2024-01-31|TTY interface to the Erlang debugger and tracer|1xxx|[![34588](https://img.shields.io/github/stars/etnt/edbg)](https://github.com/etnt/edbg)
-|9|[edb](https://hex.pm/packages/edb)|0.5.0|2025-08-27|The edb debugger|8xx|
+|9|[edb](https://hex.pm/packages/edb)|0.5.0|2025-08-27|The edb debugger|9xx|
 |10|[edb_core](https://hex.pm/packages/edb_core)|0.5.0|2025-08-27|The core of the edb debugger|5xx|
 # Elixir Debugging
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[rexbug](https://hex.pm/packages/rexbug)|2.0.0-rc1|2023-07-23|Rexbug is a thin Elixir wrapper for :redbug production-friendly Erlangtracing debugger. It tries to preserve :redbug&#039;s simple and intuitiveinterface while making it more convenient to use by Elixir developers.|236xxxx|[![63316](https://img.shields.io/github/stars/nietaki/rexbug)](https://github.com/nietaki/rexbug)
+|1|[rexbug](https://hex.pm/packages/rexbug)|2.0.0-rc1|2023-07-23|Rexbug is a thin Elixir wrapper for :redbug production-friendly Erlangtracing debugger. It tries to preserve :redbug&#039;s simple and intuitiveinterface while making it more convenient to use by Elixir developers.|237xxxx|[![63316](https://img.shields.io/github/stars/nietaki/rexbug)](https://github.com/nietaki/rexbug)
 |2|[live_debugger](https://hex.pm/packages/live_debugger)|1.0.3|2026-10-09|Tool for debugging LiveView applications|96xxxx|[![41452](https://img.shields.io/github/stars/software-mansion/live-debugger)](https://github.com/software-mansion/live-debugger)
 |3|[mix_unused](https://hex.pm/packages/mix_unused)|0.4.1|2023-06-29|Mix compiler tracer for detecting unused public functions|53xxxx|[![42748](https://img.shields.io/github/stars/hauleth/mix_unused)](https://github.com/hauleth/mix_unused)
 |4|[chrome_remote_interface](https://hex.pm/packages/chrome_remote_interface)|0.4.1|2019-08-05|Chrome Debugging Protocol client for Elixir|27xxxx|[![32412](https://img.shields.io/github/stars/andrewvy/chrome-remote-interface)](https://github.com/andrewvy/chrome-remote-interface)
@@ -33,7 +33,7 @@
 |17|[google_api_cloud_debugger](https://hex.pm/packages/google_api_cloud_debugger)|0.18.0|2021-03-10|Cloud Debugger API client library. Examines the call stack and variables of a running application without stopping or slowing it down.|5xxx|[![38740](https://img.shields.io/github/stars/googleapis/elixir-google-api)](https://github.com/googleapis/elixir-google-api)
 |18|[raxol](https://hex.pm/packages/raxol)|2.9.2|2026-11-29|Multi-surface application runtime for Elixir. One TEA module renders toterminal, browser (LiveView), SSH, and MCP (agents). 30+ widgets, flexbox +CSS grid, distributed swarm with CRDTs, time-travel debugging, sessionrecording, and an AST-checked REPL.|4xxx|[![46208](https://img.shields.io/github/stars/DROOdotFOO/raxol)](https://github.com/DROOdotFOO/raxol)
 |19|[errors](https://hex.pm/packages/errors)|0.1.0|2017-09-28|Errors is an Elixir package that adds debugging context to error reasons. Itis meant to be used in the tagged tuple style of error handling, where afunction may return {:ok, result} or {:error, reason}.|4xxx|[![35324](https://img.shields.io/github/stars/nucleartide/errors)](https://github.com/nucleartide/errors)
-|20|[jido_otel](https://hex.pm/packages/jido_otel)|1.0.0|2026-05-23|OpenTelemetry tracer bridge for Jido.Observe|3xxx|[![3209728](https://img.shields.io/github/stars/agentjido/jido_otel)](https://github.com/agentjido/jido_otel)
+|20|[jido_otel](https://hex.pm/packages/jido_otel)|1.0.0|2026-05-23|OpenTelemetry tracer bridge for Jido.Observe|4xxx|[![3209728](https://img.shields.io/github/stars/agentjido/jido_otel)](https://github.com/agentjido/jido_otel)
 |21|[examine](https://hex.pm/packages/examine)|0.3.0|2020-10-02|Enhanced inspect debugging.|3xxx|[![35595](https://img.shields.io/github/stars/mbgardner/examine)](https://github.com/mbgardner/examine)
 |22|[mimicron](https://hex.pm/packages/mimicron)|0.1.1|2019-07-27|callstack tracer|2xxx|[![42619](https://img.shields.io/github/stars/jcoder39/mimicron)](https://github.com/jcoder39/mimicron)
 |23|[clouseau](https://hex.pm/packages/clouseau)|0.5.0|2019-09-22|Debugging tool. A wrapper around IO.inspect that provides some enhancements|2xxx|[![32647](https://img.shields.io/github/stars/voger/clouseau)](https://github.com/voger/clouseau)
@@ -42,8 +42,8 @@
 |26|[traceroute](https://hex.pm/packages/traceroute)|0.2.6|2026-04-02|Runs traceroutes and pings natively in Elixir|1xxx|[![66071](https://img.shields.io/github/stars/PJUllrich/traceroute)](https://github.com/PJUllrich/traceroute)
 |27|[qq](https://hex.pm/packages/qq)|0.1.2|2017-09-04|Quick and dirty debugging output for elixir programmers.|1xxx|[![45933](https://img.shields.io/github/stars/mandarvaze/q)](https://github.com/mandarvaze/q)
 |28|[ex_pi](https://hex.pm/packages/ex_pi)|1.0.3|2020-12-29|Pretty Inspect pi() function for those, who love puts debugging.|9xx|[![36604](https://img.shields.io/github/stars/versilov/pi)](https://github.com/versilov/pi)
-|29|[debug](https://hex.pm/packages/debug)|0.1.0|2017-08-22|flexible debugging messages|9xx|[![33592](https://img.shields.io/github/stars/mndvns/debug)](https://github.com/mndvns/debug)
-|30|[sherlock_mem](https://hex.pm/packages/sherlock_mem)|0.1.2|2019-10-01|Memory tracer for GenServer|9xx|[![64065](https://img.shields.io/github/stars/timuryan/sherlock_mem)](https://github.com/timuryan/sherlock_mem)
+|29|[sherlock_mem](https://hex.pm/packages/sherlock_mem)|0.1.2|2019-10-01|Memory tracer for GenServer|9xx|[![64065](https://img.shields.io/github/stars/timuryan/sherlock_mem)](https://github.com/timuryan/sherlock_mem)
+|30|[debug](https://hex.pm/packages/debug)|0.1.0|2017-08-22|flexible debugging messages|9xx|[![33592](https://img.shields.io/github/stars/mndvns/debug)](https://github.com/mndvns/debug)
 |31|[logger_sigil_l](https://hex.pm/packages/logger_sigil_l)|0.1.3|2022-02-18|LoggerSigilL provides a short syntax for logging while debugging an application, like ~w(a b c)|9xx|[![41672](https://img.shields.io/github/stars/nottewae/logger_sigil_l)](https://github.com/nottewae/logger_sigil_l)
 |32|[probe](https://hex.pm/packages/probe)|1.0.1|2017-07-05|A super-powered version of IO.inspect for better print debugging.|7xx|[![45688](https://img.shields.io/github/stars/strobe-audio/probe)](https://github.com/strobe-audio/probe)
 |33|[ether](https://hex.pm/packages/ether)|0.0.1|2015-05-12|Elixir Debugger|7xx|[![35413](https://img.shields.io/github/stars/maarek/ether)](https://github.com/maarek/ether)
@@ -65,8 +65,8 @@
 |49|[phoenix_debug_bar](https://hex.pm/packages/phoenix_debug_bar)|0.1.0|2022-01-19|A debugging toolbar for Phoenix|2xx|
 |50|[fathom](https://hex.pm/packages/fathom)|0.1.0|2026-10-01|A program database for Elixir codebases. Compiles your project with a tracer and dumps symbols, call graphs and framework facts into SQLite for agents to query.|1xx|[![8915650](https://img.shields.io/github/stars/thomaspmurphy/fathom)](https://github.com/thomaspmurphy/fathom)
 |51|[box_turtle](https://hex.pm/packages/box_turtle)|0.1.0|2026-11-03|A toolkit of Elixir building blocks: a convention-driven Ecto query/change layer, typed runtime configuration from environment variables, pipe-friendly debugging and small utilities.|1xx|[![10057116](https://img.shields.io/github/stars/twajjo/box_turtle)](https://github.com/twajjo/box_turtle)
-|52|[nbpr_strace](https://hex.pm/packages/nbpr_strace)|6.18.0|2026-11-25|A useful diagnostic, instructional, and debugging tool.|5x|[![11067873](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
+|52|[nbpr_strace](https://hex.pm/packages/nbpr_strace)|6.18.0|2026-11-25|A useful diagnostic, instructional, and debugging tool.|6x|[![11067873](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
 # Gleam Debugging
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[tardis](https://hex.pm/packages/tardis)|0.3.0|2024-12-26|Time traveller debugger, tailor-made for Lustre|1xxx|[![65456](https://img.shields.io/github/stars/ghivert/tardis)](https://github.com/ghivert/tardis)
+|1|[tardis](https://hex.pm/packages/tardis)|0.3.0|2024-12-26|Time traveller debugger, tailor-made for Lustre|2xxx|[![65456](https://img.shields.io/github/stars/ghivert/tardis)](https://github.com/ghivert/tardis)

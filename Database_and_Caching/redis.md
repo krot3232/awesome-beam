@@ -1,7 +1,7 @@
 # Erlang Redis
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[eredis](https://hex.pm/packages/eredis)|1.7.1|2023-07-11|Non-blocking Redis client with focus on performance and robustness.|1615xxxx|[![35170](https://img.shields.io/github/stars/Nordix/eredis)](https://github.com/Nordix/eredis)
+|1|[eredis](https://hex.pm/packages/eredis)|1.7.1|2023-07-11|Non-blocking Redis client with focus on performance and robustness.|1616xxxx|[![35170](https://img.shields.io/github/stars/Nordix/eredis)](https://github.com/Nordix/eredis)
 |2|[eredis_cluster](https://hex.pm/packages/eredis_cluster)|0.9.0|2022-07-29|An erlang wrapper for eredis library to support cluster mode|167xxxx|[![35171](https://img.shields.io/github/stars/Nordix/eredis_cluster)](https://github.com/Nordix/eredis_cluster)
 |3|[mc_eredis](https://hex.pm/packages/mc_eredis)|3.0.1|2026-10-19|Erlang Redis Client|7xxxx|[![42201](https://img.shields.io/github/stars/miniclip/eredis)](https://github.com/miniclip/eredis)
 |4|[redo](https://hex.pm/packages/redo)|2.0.1|2015-05-28|Pipelined Redis Erlang Driver|4xxxx|[![63050](https://img.shields.io/github/stars/heroku/redo)](https://github.com/heroku/redo)
@@ -17,7 +17,7 @@
 # Elixir Redis
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4676xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)
+|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4678xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)
 |2|[hammer_backend_redis](https://hex.pm/packages/hammer_backend_redis)|7.4.0|2026-12-01|Redis backend for Hammer rate-limiter|2345xxxx|[![39330](https://img.shields.io/github/stars/ExHammer/hammer-backend-redis)](https://github.com/ExHammer/hammer-backend-redis)
 |3|[phoenix_pubsub_redis](https://hex.pm/packages/phoenix_pubsub_redis)|3.1.1|2026-04-14|The Redis PubSub adapter for the Phoenix framework|361xxxx|[![44914](https://img.shields.io/github/stars/phoenixframework/phoenix_pubsub_redis)](https://github.com/phoenixframework/phoenix_pubsub_redis)
 |4|[nebulex_redis_adapter](https://hex.pm/packages/nebulex_redis_adapter)|3.1.0|2026-10-18|Nebulex adapter for Redis|210xxxx|[![43257](https://img.shields.io/github/stars/elixir-nebulex/nebulex_redis_adapter)](https://github.com/elixir-nebulex/nebulex_redis_adapter)
@@ -88,8 +88,8 @@
 |69|[red_mutex](https://hex.pm/packages/red_mutex)|0.3.0|2021-02-13|Redlock (Redis Distributed Lock) implementation|1xxx|[![63049](https://img.shields.io/github/stars/thiamsantos/red_mutex)](https://github.com/thiamsantos/red_mutex)
 |70|[redis_client_ex](https://hex.pm/packages/redis_client_ex)|0.8.0|2026-07-29|Modern, full-featured Redis client for Elixir with RESP3, clustering, sentinel, client-side caching, and resilience patterns|1xxx|[![63015](https://img.shields.io/github/stars/joshrotenberg/redis_client_ex)](https://github.com/joshrotenberg/redis_client_ex)
 |71|[chord](https://hex.pm/packages/chord)|0.3.1|2026-03-08|An Elixir library for real-time state sync and delta tracking, with ETS, Redis, and periodic cleanup support.|1xxx|[![32397](https://img.shields.io/github/stars/stefanzvkvc/chord)](https://github.com/stefanzvkvc/chord)
-|72|[flux_redis](https://hex.pm/packages/flux_redis)|0.0.2|2020-02-20|Integrate Redis to Elixir projects.|1xxx|
-|73|[rheo](https://hex.pm/packages/rheo)|1.0.0|2026-09-21|Durable, searchable, replayable consumer-group semantics over storage systems (MongoDB, Redis Streams, PostgreSQL/SQLite via Ecto, Mnesia, ETS): leases, fencing, partitions, frontier, lag, replay, ops inspect, and a GenStage/Broadway producer.|1xxx|[![8209330](https://img.shields.io/github/stars/thanos/rheo)](https://github.com/thanos/rheo)
+|72|[rheo](https://hex.pm/packages/rheo)|1.0.0|2026-09-21|Durable, searchable, replayable consumer-group semantics over storage systems (MongoDB, Redis Streams, PostgreSQL/SQLite via Ecto, Mnesia, ETS): leases, fencing, partitions, frontier, lag, replay, ops inspect, and a GenStage/Broadway producer.|1xxx|[![8209330](https://img.shields.io/github/stars/thanos/rheo)](https://github.com/thanos/rheo)
+|73|[flux_redis](https://hex.pm/packages/flux_redis)|0.0.2|2020-02-20|Integrate Redis to Elixir projects.|1xxx|
 |74|[exred_node_redis_in](https://hex.pm/packages/exred_node_redis_in)|0.2.1|2019-01-29|Reads from Redis|1xxx|[![36743](https://img.shields.io/github/stars/exredorg/exred_node_redis_in)](https://github.com/exredorg/exred_node_redis_in)
 |75|[exred_node_redis_out](https://hex.pm/packages/exred_node_redis_out)|0.2.1|2019-01-29|Writes to Redis|1xxx|[![36744](https://img.shields.io/github/stars/exredorg/exred_node_redis_out)](https://github.com/exredorg/exred_node_redis_out)
 |76|[faux_redis](https://hex.pm/packages/faux_redis)|1.1.0|2026-10-29|Controllable fake Redis server for integration testing (ejabberd/XMPP-friendly)|1xxx|[![37313](https://img.shields.io/github/stars/aszymanskiit/faux_redis)](https://github.com/aszymanskiit/faux_redis)
@@ -102,8 +102,8 @@
 |83|[redis_logger](https://hex.pm/packages/redis_logger)|0.1.1|2017-03-17|A Redis based backend for Logger which pushes to a SortedSet.|8xx|[![63023](https://img.shields.io/github/stars/suddenrushofsushi/redis_logger)](https://github.com/suddenrushofsushi/redis_logger)
 |84|[rdb_parser](https://hex.pm/packages/rdb_parser)|0.3.1|2018-05-07|Parses an Redis dump backup file (.rdb file) and extracts entries into a Stream for out ofband processing of data stored in redis.|8xx|[![46257](https://img.shields.io/github/stars/joshuawscott/rdb_parser)](https://github.com/joshuawscott/rdb_parser)
 |85|[veidrodelis](https://hex.pm/packages/veidrodelis)|0.1.10|2026-05-30|In-memory projection of Redis/Valkey data|8xx|[![66805](https://img.shields.io/github/stars/savonarola/veidrodelis)](https://github.com/savonarola/veidrodelis)
-|86|[tus_cache_redis](https://hex.pm/packages/tus_cache_redis)|0.1.0|2018-05-17|Redis cache backend for the Tus server (https://hex.pm/packages/tus)|7xx|
-|87|[fake_riak](https://hex.pm/packages/fake_riak)|0.3.0|2026-07-24|In-memory fake for Riak, etcd, Redis and memcached that speaks their wire protocols on TCP, so you can point real clients at it. Ships as an escript.|7xx|[![4934133](https://img.shields.io/github/stars/bsanyi/fake_riak)](https://github.com/bsanyi/fake_riak)
+|86|[fake_riak](https://hex.pm/packages/fake_riak)|0.3.0|2026-07-24|In-memory fake for Riak, etcd, Redis and memcached that speaks their wire protocols on TCP, so you can point real clients at it. Ships as an escript.|7xx|[![4934133](https://img.shields.io/github/stars/bsanyi/fake_riak)](https://github.com/bsanyi/fake_riak)
+|87|[tus_cache_redis](https://hex.pm/packages/tus_cache_redis)|0.1.0|2018-05-17|Redis cache backend for the Tus server (https://hex.pm/packages/tus)|7xx|
 |88|[feature_toggler](https://hex.pm/packages/feature_toggler)|0.0.1|2016-02-28|This is a simple feature toggler/switch with redis database written in elixir.|7xx|[![37337](https://img.shields.io/github/stars/aravindgd/feature_toggler)](https://github.com/aravindgd/feature_toggler)
 |89|[yar](https://hex.pm/packages/yar)|0.1.0|2015-01-18|Yet Another Redis client (implemented in pure elixir)|6xx|[![67499](https://img.shields.io/github/stars/dantswain/yar)](https://github.com/dantswain/yar)
 |90|[zset](https://hex.pm/packages/zset)|0.1.0|2017-05-29|sorted set with redis api|6xx|[![67747](https://img.shields.io/github/stars/rickyhan/zset)](https://github.com/rickyhan/zset)
@@ -118,9 +118,9 @@
 |99|[csh2fjhyll_kvasir_redis](https://hex.pm/packages/csh2fjhyll_kvasir_redis)|0.0.3|2020-09-24|Redis [event] source, [cold] storage, and agent cache for Kvasir.|4xx|[![33298](https://img.shields.io/github/stars/IanLuites/kvasir_redis)](https://github.com/IanLuites/kvasir_redis)
 |100|[raven_integration_redis](https://hex.pm/packages/raven_integration_redis)|0.3.3|2026-07-24|Redis server monitor, with its dashboard panel bundled in the same package as a separate module (Integrations.Redis.Display) — one install, both halves; a release without raven_web simply runs the monitor headless.|4xx|
 |101|[redis_cluster_multilock](https://hex.pm/packages/redis_cluster_multilock)|0.1.0|2019-10-01|A multilock for redis cluster using lua scripts and given key(s) hopefully with shard key(s)|4xx|
-|102|[quantum_storage_redis](https://hex.pm/packages/quantum_storage_redis)|0.0.1|2023-12-26|A redis storage adapter for quantum|3xx|[![45975](https://img.shields.io/github/stars/senconscious/quantum_storage_redis)](https://github.com/senconscious/quantum_storage_redis)
-|103|[kombu](https://hex.pm/packages/kombu)|0.1.3|2026-10-24|Elixir port of the Python Celery Kombu messaging library with byte-for-byte wire-format and Redis transport compatibility.|3xx|
-|104|[celery](https://hex.pm/packages/celery)|0.1.3|2026-10-24|Elixir port of Python&#039;s Celery distributed task queue — wire-compatible withPython Celery (Protocol v1 &amp; v2) and backed by Kombu and Redis for transportand result storage.|3xx|
+|102|[kombu](https://hex.pm/packages/kombu)|0.1.3|2026-10-24|Elixir port of the Python Celery Kombu messaging library with byte-for-byte wire-format and Redis transport compatibility.|3xx|
+|103|[celery](https://hex.pm/packages/celery)|0.1.3|2026-10-24|Elixir port of Python&#039;s Celery distributed task queue — wire-compatible withPython Celery (Protocol v1 &amp; v2) and backed by Kombu and Redis for transportand result storage.|3xx|
+|104|[quantum_storage_redis](https://hex.pm/packages/quantum_storage_redis)|0.0.1|2023-12-26|A redis storage adapter for quantum|3xx|[![45975](https://img.shields.io/github/stars/senconscious/quantum_storage_redis)](https://github.com/senconscious/quantum_storage_redis)
 |105|[ex_redisgraph](https://hex.pm/packages/ex_redisgraph)|0.1.0|2023-06-14|A RedisGraph client library in Elixir with support for Cypher query building.|3xx|[![36726](https://img.shields.io/github/stars/AlexSandro19/redisgraph-ex-lib)](https://github.com/AlexSandro19/redisgraph-ex-lib)
 |106|[redlock_ex](https://hex.pm/packages/redlock_ex)|0.1.0|2023-10-31|A module to handle distributed locking using Redis.|3xx|[![63048](https://img.shields.io/github/stars/santosh79/redlock_ex)](https://github.com/santosh79/redlock_ex)
 |107|[kino_redis_cluster](https://hex.pm/packages/kino_redis_cluster)|0.1.1|2026-03-03|Livebook extension for RedisCluster|2xx|[![40862](https://img.shields.io/github/stars/Tubitv/redis_cluster)](https://github.com/Tubitv/redis_cluster)
@@ -129,7 +129,7 @@
 |110|[redis_oban](https://hex.pm/packages/redis_oban)|0.1.0|2026-01-16|A high-performance, Redis-backed job processing library for Elixir.|2xx|[![63025](https://img.shields.io/github/stars/matheus1lva/redis_oban)](https://github.com/matheus1lva/redis_oban)
 |111|[sig](https://hex.pm/packages/sig)|0.2.0|2026-11-18|A resilient DAG workflow engine for Elixir, backed by Ecto (PostgreSQL) and BullMQ (Redis).|1xx|[![10536933](https://img.shields.io/github/stars/peeeuzin/sig)](https://github.com/peeeuzin/sig)
 |112|[shardex](https://hex.pm/packages/shardex)|0.1.0|2026-11-04|Route keys and batches to sharded pools: Ecto, Redis, Elasticsearch or anything with a child spec.|1xx|[![10120253](https://img.shields.io/github/stars/epinault/shardex)](https://github.com/epinault/shardex)
-|113|[periodical_redis](https://hex.pm/packages/periodical_redis)|0.1.0|2026-11-22|Redis and KeyDB coordinator for Periodical: run each scheduled occurrence on one instance|5x|[![10952589](https://img.shields.io/github/stars/joetjen/periodical_redis)](https://github.com/joetjen/periodical_redis)
+|113|[periodical_redis](https://hex.pm/packages/periodical_redis)|0.1.0|2026-11-22|Redis and KeyDB coordinator for Periodical: run each scheduled occurrence on one instance|6x|[![10952589](https://img.shields.io/github/stars/joetjen/periodical_redis)](https://github.com/joetjen/periodical_redis)
 # Gleam Redis
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

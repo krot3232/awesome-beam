@@ -42,7 +42,7 @@
 |24|[graviton_mq_mqtt](https://hex.pm/packages/graviton_mq_mqtt)|0.3.0|2026-11-08|Bounded, pure MQTT 5.0 codecs for GravitonMQ|2xx|[![9854105](https://img.shields.io/github/stars/gsmlg-dev/graviton_mq)](https://github.com/gsmlg-dev/graviton_mq)
 |25|[graviton_mq_client](https://hex.pm/packages/graviton_mq_client)|0.3.0|2026-11-08|Independent AMQP 1.0 and MQTT 5.0 network clients for GravitonMQ|2xx|[![9854103](https://img.shields.io/github/stars/gsmlg-dev/graviton_mq)](https://github.com/gsmlg-dev/graviton_mq)
 |26|[graviton_mq](https://hex.pm/packages/graviton_mq)|0.3.0|2026-11-08|Embeddable GravitonMQ foundation with bounded AMQP 1.0 and MQTT codecs|2xx|[![9854101](https://img.shields.io/github/stars/gsmlg-dev/graviton_mq)](https://github.com/gsmlg-dev/graviton_mq)
-|27|[ex_mqtt_uv](https://hex.pm/packages/ex_mqtt_uv)|0.1.1|2026-12-02|Pure Elixir MQTT 3.1.1 and MQTT 5.0 client library supporting mqtt://, mqtts://, ws://, and wss:// with :telemetry instrumentation.|9x|[![11318511](https://img.shields.io/github/stars/Ultraluv/ex_mqtt_uv)](https://github.com/Ultraluv/ex_mqtt_uv)
+|27|[ex_mqtt_uv](https://hex.pm/packages/ex_mqtt_uv)|0.1.2|2026-12-03|Pure Elixir MQTT 3.1.1 and MQTT 5.0 client library supporting mqtt://, mqtts://, ws://, and wss:// with :telemetry instrumentation.|1xx|[![11318511](https://img.shields.io/github/stars/Ultraluv/ex_mqtt_uv)](https://github.com/Ultraluv/ex_mqtt_uv)
 # Gleam MQTT
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
