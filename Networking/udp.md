@@ -11,7 +11,7 @@
 |8|[graylog_logger](https://hex.pm/packages/graylog_logger)|1.0.1|2025-11-16|OTP logger backend that sends log events to Graylog via GELF UDP input.|3xx|[![39121](https://img.shields.io/github/stars/silviucpp/graylog_logger)](https://github.com/silviucpp/graylog_logger)
 |9|[logger_udp](https://hex.pm/packages/logger_udp)|1.0.0|2025-03-03|Erlang handler for UDP logging|3xx|[![41680](https://img.shields.io/github/stars/hauleth/logger_udp)](https://github.com/hauleth/logger_udp)
 |10|[myesockd](https://hex.pm/packages/myesockd)|5.9.4|2022-08-09|General Non-blocking TCP/SSL and UDP/DTLS Server|3xx|[![43135](https://img.shields.io/github/stars/edsonhuang/esockd)](https://github.com/edsonhuang/esockd)
-|11|[masque](https://hex.pm/packages/masque)|0.9.0|2026-11-06|MASQUE for Erlang: CONNECT-UDP, CONNECT-IP, CONNECT-TCP and Connect-UDP-Bind over HTTP/3, HTTP/2 and HTTP/1.1|2xx|[![4064692](https://img.shields.io/github/stars/benoitc/erlang_masque)](https://github.com/benoitc/erlang_masque)
+|11|[masque](https://hex.pm/packages/masque)|0.9.0|2026-11-06|MASQUE for Erlang: CONNECT-UDP, CONNECT-IP, CONNECT-TCP and Connect-UDP-Bind over HTTP/3, HTTP/2 and HTTP/1.1|3xx|[![4064692](https://img.shields.io/github/stars/benoitc/erlang_masque)](https://github.com/benoitc/erlang_masque)
 |12|[inet_free_port](https://hex.pm/packages/inet_free_port)|0.2.0|2026-04-19|Erlang library for finding free TCP/UDP ports within a specified range|2xx|[![40072](https://img.shields.io/github/stars/krot3232/inet_free_port)](https://github.com/krot3232/inet_free_port)
 # Elixir UDP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;

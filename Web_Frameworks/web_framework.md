@@ -1,7 +1,7 @@
 # Erlang Web Framework
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[nova](https://hex.pm/packages/nova)|0.18.8|2026-12-04|Web framework for the BEAM: Erlang, Elixir and LFE|8xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)
+|1|[nova](https://hex.pm/packages/nova)|0.19.0|2026-12-04|Web framework for the BEAM: Erlang, Elixir and LFE|8xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)
 |2|[nitro](https://hex.pm/packages/nitro)|11.4.16|2026-05-18|NITRO Nitrogen Web Framework|6xxxx|[![43586](https://img.shields.io/github/stars/synrc/nitro)](https://github.com/synrc/nitro)
 |3|[livery](https://hex.pm/packages/livery)|0.16.0|2026-12-01|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|1xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)
 |4|[canister](https://hex.pm/packages/canister)|0.1.3|2025-12-29|An Session Management tool for web frameworks - originally built for Nitrogen|6xxx|[![32100](https://img.shields.io/github/stars/nitrogen/canister)](https://github.com/nitrogen/canister)
@@ -18,7 +18,7 @@
 # Elixir Web Framework
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[phoenix](https://hex.pm/packages/phoenix)|1.8.17|2026-11-24|Productive. Reliable. Fast. A productive web framework thatdoes not compromise speed or maintainability.|16213xxxx|[![44751](https://img.shields.io/github/stars/phoenixframework/phoenix)](https://github.com/phoenixframework/phoenix)
+|1|[phoenix](https://hex.pm/packages/phoenix)|1.8.17|2026-11-24|Productive. Reliable. Fast. A productive web framework thatdoes not compromise speed or maintainability.|16222xxxx|[![44751](https://img.shields.io/github/stars/phoenixframework/phoenix)](https://github.com/phoenixframework/phoenix)
 |2|[phoenix_swagger](https://hex.pm/packages/phoenix_swagger)|0.8.5|2025-08-25|PhoenixSwagger is the library that provides swagger integration to the phoenix web framework.|326xxxx|[![44955](https://img.shields.io/github/stars/xerions/phoenix_swagger)](https://github.com/xerions/phoenix_swagger)
 |3|[raxx](https://hex.pm/packages/raxx)|1.1.0|2019-09-04|Interface for HTTP webservers, frameworks and clients.|83xxxx|[![46220](https://img.shields.io/github/stars/crowdhailer/raxx)](https://github.com/crowdhailer/raxx)
 |4|[espec_phoenix](https://hex.pm/packages/espec_phoenix)|0.9.0|2025-11-25|ESpec for Phoenix web framework.|42xxxx|[![35366](https://img.shields.io/github/stars/antonmi/espec_phoenix)](https://github.com/antonmi/espec_phoenix)
@@ -43,9 +43,9 @@
 |23|[nex_core](https://hex.pm/packages/nex_core)|0.4.3|2026-06-06|A minimalist Elixir web framework powered by HTMX|2xxx|[![43505](https://img.shields.io/github/stars/gofenix/nex)](https://github.com/gofenix/nex)
 |24|[combo](https://hex.pm/packages/combo)|0.11.0|2026-08-08|A web framework, that combines the good parts of modern web development.|2xxx|
 |25|[plug_and_play](https://hex.pm/packages/plug_and_play)|0.7.0|2017-03-02|Set up a Plug application with less boilerplate.PlugAndPlay is not a web framework – it&#039;s a small scaffold. You use Plug as you would normally, only *sooner*.Later, if you need more control, you can easily replace PlugAndPlay piece by piece or wholesale.|2xxx|[![45229](https://img.shields.io/github/stars/henrik/plug_and_play)](https://github.com/henrik/plug_and_play)
-|26|[tamnoon](https://hex.pm/packages/tamnoon)|1.0.0-rc.4|2025-09-02|A simplicity-first web framework for Elixir, designed to make building web applications easy and enjoyable.|1xxx|[![65436](https://img.shields.io/github/stars/omer-sm/tamnoon)](https://github.com/omer-sm/tamnoon)
-|27|[duskmoon_hologram](https://hex.pm/packages/duskmoon_hologram)|10.1.16|2026-11-29|Full stack isomorphic Elixir web framework that can be used on top of Phoenix.|1xxx|[![9550640](https://img.shields.io/github/stars/duskmoon-dev/duskmoon-bundler)](https://github.com/duskmoon-dev/duskmoon-bundler)
-|28|[euros](https://hex.pm/packages/euros)|0.3.0|2018-01-07|Euros web-spider framework|1xxx|[![35474](https://img.shields.io/github/stars/kytiken/euros)](https://github.com/kytiken/euros)
+|26|[duskmoon_hologram](https://hex.pm/packages/duskmoon_hologram)|10.1.16|2026-11-29|Full stack isomorphic Elixir web framework that can be used on top of Phoenix.|1xxx|[![9550640](https://img.shields.io/github/stars/duskmoon-dev/duskmoon-bundler)](https://github.com/duskmoon-dev/duskmoon-bundler)
+|27|[euros](https://hex.pm/packages/euros)|0.3.0|2018-01-07|Euros web-spider framework|1xxx|[![35474](https://img.shields.io/github/stars/kytiken/euros)](https://github.com/kytiken/euros)
+|28|[tamnoon](https://hex.pm/packages/tamnoon)|1.0.0-rc.4|2025-09-02|A simplicity-first web framework for Elixir, designed to make building web applications easy and enjoyable.|1xxx|[![65436](https://img.shields.io/github/stars/omer-sm/tamnoon)](https://github.com/omer-sm/tamnoon)
 |29|[requiem](https://hex.pm/packages/requiem)|0.4.0|2022-04-20|A WebTransport server framework.|1xxx|[![63229](https://img.shields.io/github/stars/xflagstudio/requiem)](https://github.com/xflagstudio/requiem)
 |30|[phoenix_generator](https://hex.pm/packages/phoenix_generator)|0.2.1|2015-02-20|A collection of boilerplate generators for the Phoenix web framework.|1xxx|[![44808](https://img.shields.io/github/stars/etufe/phoenix_generator)](https://github.com/etufe/phoenix_generator)
 |31|[phoenix_microsoftbot](https://hex.pm/packages/phoenix_microsoftbot)|1.0.0|2016-12-22|This library allows for easy creation of the web API that the Microsoft bot framework can connect to.|1xxx|[![44883](https://img.shields.io/github/stars/zabirauf/phoenix_microsoftbot)](https://github.com/zabirauf/phoenix_microsoftbot)
@@ -64,8 +64,8 @@
 |44|[datastar_sse](https://hex.pm/packages/datastar_sse)|1.0.0|2026-04-14|Elixir SSE Helpers for DataStar (https://data-star.dev) - A framework for building reactive web applications using Server-Sent Events and hypermedia.|4xx|[![33514](https://img.shields.io/github/stars/lfaudreejr/Datastar-SSE-Elixir)](https://github.com/lfaudreejr/Datastar-SSE-Elixir)
 |45|[sphere](https://hex.pm/packages/sphere)|0.1.0|2019-03-14|Markdown based easy CMS for Phoenix(Elixir Web Framework), it&#039;s generate Markdown files not using DB.|4xx|[![64733](https://img.shields.io/github/stars/piacere-ex/sphere)](https://github.com/piacere-ex/sphere)
 |46|[phoenix_swagger_ro](https://hex.pm/packages/phoenix_swagger_ro)|0.8.3|2022-09-21|PhoenixSwagger is the library that provides swagger integration to the phoenix web framework adding the readonly property.|3xx|
-|47|[espresso_web](https://hex.pm/packages/espresso_web)|0.1.3|2025-12-19|A lightweight, macro-based web framework inspired by Express.js|3xx|[![35373](https://img.shields.io/github/stars/pckrishnadas88/espresso)](https://github.com/pckrishnadas88/espresso)
-|48|[extractor](https://hex.pm/packages/extractor)|0.1.0|2021-07-21|Krptkn, pronounced /kroh-pot-kin/, is a metadata extraction framework for websites. It contains a spider, metadata extractor, metadata analyzer and report generator.|3xx|[![37003](https://img.shields.io/github/stars/solanav/krptkn)](https://github.com/solanav/krptkn)
+|47|[extractor](https://hex.pm/packages/extractor)|0.1.0|2021-07-21|Krptkn, pronounced /kroh-pot-kin/, is a metadata extraction framework for websites. It contains a spider, metadata extractor, metadata analyzer and report generator.|3xx|[![37003](https://img.shields.io/github/stars/solanav/krptkn)](https://github.com/solanav/krptkn)
+|48|[espresso_web](https://hex.pm/packages/espresso_web)|0.1.3|2025-12-19|A lightweight, macro-based web framework inspired by Express.js|3xx|[![35373](https://img.shields.io/github/stars/pckrishnadas88/espresso)](https://github.com/pckrishnadas88/espresso)
 |49|[shotrize](https://hex.pm/packages/shotrize)|0.1.0|2020-09-19|Various web page generator in Phoenix(Elixir Web Framework)|3xx|[![64124](https://img.shields.io/github/stars/piacerex/shotrize)](https://github.com/piacerex/shotrize)
 |50|[serene](https://hex.pm/packages/serene)|0.0.1|2020-10-13|Web framework for REST APIs focused on compliance, security and removingrepetition and boredom out of the way - here for the fun.|3xx|
 |51|[datastar_ex](https://hex.pm/packages/datastar_ex)|0.1.0|2025-12-03|An Elixir SDK for the Datastar web framework. Provides server-sent event (SSE)utilities for real-time DOM manipulation, state synchronization, and script execution.|3xx|[![33511](https://img.shields.io/github/stars/Xs-and-10s/datastar_elixir)](https://github.com/Xs-and-10s/datastar_elixir)
@@ -80,7 +80,7 @@
 # Gleam Web Framework
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[wisp](https://hex.pm/packages/wisp)|2.2.2|2026-03-27|A practical web framework for Gleam|38xxxx|[![67219](https://img.shields.io/github/stars/gleam-wisp/wisp)](https://github.com/gleam-wisp/wisp)
+|1|[wisp](https://hex.pm/packages/wisp)|2.2.2|2026-03-27|A practical web framework for Gleam|39xxxx|[![67219](https://img.shields.io/github/stars/gleam-wisp/wisp)](https://github.com/gleam-wisp/wisp)
 |2|[arctic](https://hex.pm/packages/arctic)|11.0.10|2025-07-16|A friendly web framework for fast response times and a lightweight or serverless backend, written in Gleam!|3xxxx|[![7474](https://img.shields.io/github/stars/RyanBrewer317/arctic)](https://github.com/RyanBrewer317/arctic)
 |3|[glen](https://hex.pm/packages/glen)|2.2.3|2025-06-30|A peaceful web framework that targets JS.|9xxx|[![38466](https://img.shields.io/github/stars/MystPi/glen)](https://github.com/MystPi/glen)
 |4|[glimr](https://hex.pm/packages/glimr)|1.4.0|2026-05-12|A batteries-included web framework for Gleam|5xxx|[![38513](https://img.shields.io/github/stars/glimr-org/framework)](https://github.com/glimr-org/framework)
