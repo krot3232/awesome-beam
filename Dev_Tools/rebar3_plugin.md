@@ -15,7 +15,7 @@
 |12|[rebar3_efmt](https://hex.pm/packages/rebar3_efmt)|0.21.0|2026-02-12|Erlang Code Formatter|9xxxx|[![46350](https://img.shields.io/github/stars/sile/efmt)](https://github.com/sile/efmt)
 |13|[rebar3_lfe](https://hex.pm/packages/rebar3_lfe)|0.5.8|2026-08-08|A modern rebar3 plugin for LFE projects|7xxxx|[![46381](https://img.shields.io/github/stars/lfe/rebar3)](https://github.com/lfe/rebar3)
 |14|[rebar3_diameter_compiler](https://hex.pm/packages/rebar3_diameter_compiler)|0.9.0|2026-07-15|Compile diameter .dia files|6xxxx|[![46336](https://img.shields.io/github/stars/carlosedp/rebar3_diameter_compiler)](https://github.com/carlosedp/rebar3_diameter_compiler)
-|15|[rebar3_mutate](https://hex.pm/packages/rebar3_mutate)|0.6.3|2026-11-15|Mutation testing plugin for rebar3|4xxxx|[![46389](https://img.shields.io/github/stars/Taure/rebar3_mutate)](https://github.com/Taure/rebar3_mutate)
+|15|[rebar3_mutate](https://hex.pm/packages/rebar3_mutate)|0.6.4|2026-12-05|Mutation testing plugin for rebar3|4xxxx|[![46389](https://img.shields.io/github/stars/Taure/rebar3_mutate)](https://github.com/Taure/rebar3_mutate)
 |16|[rebar3_grisp](https://hex.pm/packages/rebar3_grisp)|2.15.2|2026-11-27|Rebar plugin for GRiSP|3xxxx|[![46373](https://img.shields.io/github/stars/grisp/rebar3_grisp)](https://github.com/grisp/rebar3_grisp)
 |17|[rebar3_audit](https://hex.pm/packages/rebar3_audit)|0.2.8|2026-09-06|Audit rebar3 dependencies for known vulnerabilities|2xxxx|
 |18|[rebar3_erllambda](https://hex.pm/packages/rebar3_erllambda)|1.1.4|2026-04-09|Rebar3 plugin for erllambda functions|1xxxx|[![46360](https://img.shields.io/github/stars/alertlogic/rebar3_erllambda)](https://github.com/alertlogic/rebar3_erllambda)
