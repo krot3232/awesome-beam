@@ -1,8 +1,8 @@
 # Erlang Redis
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[eredis](https://hex.pm/packages/eredis)|1.7.1|2023-07-11|Non-blocking Redis client with focus on performance and robustness.|1619xxxx|[![35170](https://img.shields.io/github/stars/Nordix/eredis)](https://github.com/Nordix/eredis)
-|2|[eredis_cluster](https://hex.pm/packages/eredis_cluster)|0.9.0|2022-07-29|An erlang wrapper for eredis library to support cluster mode|169xxxx|[![35171](https://img.shields.io/github/stars/Nordix/eredis_cluster)](https://github.com/Nordix/eredis_cluster)
+|1|[eredis](https://hex.pm/packages/eredis)|1.7.1|2023-07-11|Non-blocking Redis client with focus on performance and robustness.|1620xxxx|[![35170](https://img.shields.io/github/stars/Nordix/eredis)](https://github.com/Nordix/eredis)
+|2|[eredis_cluster](https://hex.pm/packages/eredis_cluster)|0.9.0|2022-07-29|An erlang wrapper for eredis library to support cluster mode|170xxxx|[![35171](https://img.shields.io/github/stars/Nordix/eredis_cluster)](https://github.com/Nordix/eredis_cluster)
 |3|[mc_eredis](https://hex.pm/packages/mc_eredis)|3.0.1|2026-10-19|Erlang Redis Client|7xxxx|[![42201](https://img.shields.io/github/stars/miniclip/eredis)](https://github.com/miniclip/eredis)
 |4|[redo](https://hex.pm/packages/redo)|2.0.1|2015-05-28|Pipelined Redis Erlang Driver|4xxxx|[![63050](https://img.shields.io/github/stars/heroku/redo)](https://github.com/heroku/redo)
 |5|[eredis_sync](https://hex.pm/packages/eredis_sync)|0.1.4|2020-11-17|A direct Redis client operating on a TCP socket|2xxxx|[![35175](https://img.shields.io/github/stars/funbox/eredis_sync)](https://github.com/funbox/eredis_sync)
@@ -17,7 +17,7 @@
 # Elixir Redis
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4684xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)
+|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4686xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)
 |2|[hammer_backend_redis](https://hex.pm/packages/hammer_backend_redis)|7.4.0|2026-12-01|Redis backend for Hammer rate-limiter|2346xxxx|[![39330](https://img.shields.io/github/stars/ExHammer/hammer-backend-redis)](https://github.com/ExHammer/hammer-backend-redis)
 |3|[phoenix_pubsub_redis](https://hex.pm/packages/phoenix_pubsub_redis)|3.1.1|2026-04-14|The Redis PubSub adapter for the Phoenix framework|362xxxx|[![44914](https://img.shields.io/github/stars/phoenixframework/phoenix_pubsub_redis)](https://github.com/phoenixframework/phoenix_pubsub_redis)
 |4|[nebulex_redis_adapter](https://hex.pm/packages/nebulex_redis_adapter)|3.1.0|2026-10-18|Nebulex adapter for Redis|211xxxx|[![43257](https://img.shields.io/github/stars/elixir-nebulex/nebulex_redis_adapter)](https://github.com/elixir-nebulex/nebulex_redis_adapter)
@@ -80,7 +80,7 @@
 |61|[trifle_stats](https://hex.pm/packages/trifle_stats)|2.7.0|2026-07-30|Time-series metrics for Elixir. Track custom business metrics using your existing Postgres, MongoDB, Redis, MySQL, or SQLite.|2xxx|[![66168](https://img.shields.io/github/stars/trifle-io/trifle_stats)](https://github.com/trifle-io/trifle_stats)
 |62|[exredis_key_auth](https://hex.pm/packages/exredis_key_auth)|0.4.1|2019-01-10|Library for authenticating keys matching on Redis instance.|2xxx|[![36727](https://img.shields.io/github/stars/stilihristov/exredis_key_auth)](https://github.com/stilihristov/exredis_key_auth)
 |63|[redis_unique_queue](https://hex.pm/packages/redis_unique_queue)|0.1.5|2018-09-08|A unique FIFO queue with atomic operations built on top of Redis.|2xxx|[![63033](https://img.shields.io/github/stars/mvalitov/elixir-redis-unique-queue)](https://github.com/mvalitov/elixir-redis-unique-queue)
-|64|[exred_node_redis_daemon](https://hex.pm/packages/exred_node_redis_daemon)|0.2.2|2019-01-27|Provides connection pool to a Redis database|1xxx|[![36742](https://img.shields.io/github/stars/exredorg/exred_node_redis_daemon)](https://github.com/exredorg/exred_node_redis_daemon)
+|64|[exred_node_redis_daemon](https://hex.pm/packages/exred_node_redis_daemon)|0.2.2|2019-01-27|Provides connection pool to a Redis database|2xxx|[![36742](https://img.shields.io/github/stars/exredorg/exred_node_redis_daemon)](https://github.com/exredorg/exred_node_redis_daemon)
 |65|[redis_cluster](https://hex.pm/packages/redis_cluster)|0.9.0|2026-11-06|Extends Redix with Redis cluster support|1xxx|[![63016](https://img.shields.io/github/stars/Tubitv/redis_cluster)](https://github.com/Tubitv/redis_cluster)
 |66|[yggdrasil_redis](https://hex.pm/packages/yggdrasil_redis)|4.1.4|2019-01-22|Redis adapter for Yggdrasil (pub/sub)|1xxx|[![67531](https://img.shields.io/github/stars/gmtprime/yggdrasil_redis)](https://github.com/gmtprime/yggdrasil_redis)
 |67|[hll](https://hex.pm/packages/hll)|0.1.1|2019-02-18|Redis compatible HyperLogLog implementation in Elixir|1xxx|[![39607](https://img.shields.io/github/stars/gyson/hll)](https://github.com/gyson/hll)
