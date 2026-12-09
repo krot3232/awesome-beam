@@ -27,7 +27,7 @@
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
 |1|[emqtt](https://hex.pm/packages/emqtt)|1.16.2|2026-11-17|Erlang MQTT v5.0 Client|77xxxx|[![35024](https://img.shields.io/github/stars/emqx/emqtt)](https://github.com/emqx/emqtt)|erlang
-|2|[tortoise](https://hex.pm/packages/tortoise)|1.0.0-rc.3|2026-12-08|A MQTT client for Elixir.|50xxxx|[![66029](https://img.shields.io/github/stars/gausby/tortoise)](https://github.com/gausby/tortoise)|elixir
+|2|[tortoise](https://hex.pm/packages/tortoise)|1.0.0-rc.4|2026-12-09|A MQTT client for Elixir.|50xxxx|[![66029](https://img.shields.io/github/stars/gausby/tortoise)](https://github.com/gausby/tortoise)|elixir
 |3|[tortoise311](https://hex.pm/packages/tortoise311)|0.12.3|2026-09-10|An MQTT 3.1.1 client for Elixir|24xxxx|[![66030](https://img.shields.io/github/stars/smartrent/tortoise311)](https://github.com/smartrent/tortoise311)|elixir
 |4|[mqtree](https://hex.pm/packages/mqtree)|1.0.20|2026-03-25|Index tree for MQTT topic filters|20xxxx|[![42997](https://img.shields.io/github/stars/processone/mqtree)](https://github.com/processone/mqtree)|erlang
 |5|[mqtt_packet_map](https://hex.pm/packages/mqtt_packet_map)|1.3.1|2026-07-10|MQTT v5 packet encoder and decoder|8xxxx|[![43003](https://img.shields.io/github/stars/zotonic/mqtt_packet_map)](https://github.com/zotonic/mqtt_packet_map)|erlang
@@ -88,7 +88,7 @@
 |3|[mdns_lite](https://hex.pm/packages/mdns_lite)|0.9.3|2026-11-23|A simple, no frills mDNS implementation in Elixir|43xxxx|[![42244](https://img.shields.io/github/stars/nerves-networking/mdns_lite)](https://github.com/nerves-networking/mdns_lite)|elixir
 |4|[dns_erlang](https://hex.pm/packages/dns_erlang)|6.1.0|2026-11-27|An Erlang DNS message library that supports most common record types, TSIG authenticated messages, EDNS0 and DNSSEC.|3xxxx|[![33953](https://img.shields.io/github/stars/dnsimple/dns_erlang)](https://github.com/dnsimple/dns_erlang)|erlang
 |5|[acme_client](https://hex.pm/packages/acme_client)|2.0.7|2026-12-05|ACME client, supports HTTP-01 and DNS-01 challenges|1xxxx|[![1326](https://img.shields.io/github/stars/emqx/acme-erlang-client)](https://github.com/emqx/acme-erlang-client)|erlang
-|6|[erldns](https://hex.pm/packages/erldns)|13.4.0|2026-12-03|Erlang Authoritative DNS Server|1xxxx|[![35235](https://img.shields.io/github/stars/dnsimple/erldns)](https://github.com/dnsimple/erldns)|erlang
+|6|[erldns](https://hex.pm/packages/erldns)|13.5.1|2026-12-09|Erlang Authoritative DNS Server|1xxxx|[![35235](https://img.shields.io/github/stars/dnsimple/erldns)](https://github.com/dnsimple/erldns)|erlang
 |7|[nessie_cluster](https://hex.pm/packages/nessie_cluster)|0.3.0|2025-01-27|A small DNS clustering library for Gleam applications.|1xxx|[![43439](https://img.shields.io/github/stars/ckreiling/nessie_cluster)](https://github.com/ckreiling/nessie_cluster)|gleam
 |8|[nessie](https://hex.pm/packages/nessie)|0.1.0|2024-04-07|Gleam bindings for Erlang&#039;s built-in DNS resolution modules.|6xx|[![43437](https://img.shields.io/github/stars/ckreiling/nessie)](https://github.com/ckreiling/nessie)|gleam
 |9|[esdee](https://hex.pm/packages/esdee)|1.0.1|2025-12-25|Gleam DNS-SD discovery on Erlang|5xx|[![35348](https://img.shields.io/github/stars/sbergen/esdee)](https://github.com/sbergen/esdee)|gleam
