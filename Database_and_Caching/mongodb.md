@@ -9,7 +9,7 @@
 |:-|-|-|-|:-|-|-
 |1|[mongodb_driver](https://hex.pm/packages/mongodb_driver)|1.6.4|2026-07-24|The MongoDB driver for Elixir|129xxxx|[![42903](https://img.shields.io/github/stars/zookzook/elixir-mongodb-driver)](https://github.com/zookzook/elixir-mongodb-driver)
 |2|[mongodb](https://hex.pm/packages/mongodb)|1.0.1|2025-03-12|MongoDB driver for Elixir|88xxxx|[![42901](https://img.shields.io/github/stars/elixir-mongo/mongodb)](https://github.com/elixir-mongo/mongodb)
-|3|[mongodb_ecto](https://hex.pm/packages/mongodb_ecto)|2.1.1|2025-03-12|MongoDB adapter for Ecto|13xxxx|[![42904](https://img.shields.io/github/stars/elixir-mongo/mongodb_ecto)](https://github.com/elixir-mongo/mongodb_ecto)
+|3|[mongodb_ecto](https://hex.pm/packages/mongodb_ecto)|2.1.1|2026-12-08|MongoDB adapter for Ecto|13xxxx|[![42904](https://img.shields.io/github/stars/elixir-mongo/mongodb_ecto)](https://github.com/elixir-mongo/mongodb_ecto)
 |4|[opentelemetry_mongodb_dri ver ](https://hex.pm/packages/opentelemetry_mongodb_driver)|0.1.0|2023-08-23|Trace MongoDB queries with OpenTelemetry.|3xxxx|[![44167](https://img.shields.io/github/stars/open-telemetry/opentelemetry-erlang-contrib)](https://github.com/open-telemetry/opentelemetry-erlang-contrib)
 |5|[mongo](https://hex.pm/packages/mongo)|0.5.4|2015-12-01|MongoDB driver for Elixir|6xxx|[![42899](https://img.shields.io/github/stars/checkiz/elixir-mongo)](https://github.com/checkiz/elixir-mongo)
 |6|[eidetic_eventstore_mongod b ](https://hex.pm/packages/eidetic_eventstore_mongodb)|1.0.0-alpha1|2018-04-02|A MongoDB EventStore for the Eidetic EventSourcing library|5xxx|
@@ -27,7 +27,7 @@
 |18|[ex_sift](https://hex.pm/packages/ex_sift)|0.2.0|2026-04-15|MongoDB-style query filtering for Elixir collections|6xx|[![36845](https://img.shields.io/github/stars/sahilpohare/ex_sift)](https://github.com/sahilpohare/ex_sift)
 |19|[raven_integration_mongo_d b ](https://hex.pm/packages/raven_integration_mongo_db)|0.3.3|2026-07-24|MongoDB server monitor, with its dashboard panel bundled in the same package as a separate module (Integrations.MongoDb.Display, #299) — one install, both halves; a release without raven_web simply runs the monitor headless.|4xx|
 |20|[mjolnir_mongo_datasource](https://hex.pm/packages/mjolnir_mongo_datasource)|0.1.0|2021-08-18|Provides connectivity to MongoDB for the Mjolnir MUD Engine|3xx|
-|21|[hibana_ecto](https://hex.pm/packages/hibana_ecto)|0.1.0|2026-03-24|Ecto database integration for the Hibana web framework (MySQL, PostgreSQL, MongoDB).|1xx|[![39558](https://img.shields.io/github/stars/greentornado/hibana)](https://github.com/greentornado/hibana)
+|21|[hibana_ecto](https://hex.pm/packages/hibana_ecto)|0.1.0|2026-03-24|Ecto database integration for the Hibana web framework (MySQL, PostgreSQL, MongoDB).|2xx|[![39558](https://img.shields.io/github/stars/greentornado/hibana)](https://github.com/greentornado/hibana)
 # Gleam MongoDB
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

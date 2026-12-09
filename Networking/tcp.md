@@ -1,13 +1,13 @@
 # Erlang TCP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[ranch](https://hex.pm/packages/ranch)|2.4.0|2026-11-09|Socket acceptor pool for TCP protocols.|16781xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)
+|1|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16798xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)
 |2|[eredis_sync](https://hex.pm/packages/eredis_sync)|0.1.4|2020-11-17|A direct Redis client operating on a TCP socket|2xxxx|[![35175](https://img.shields.io/github/stars/funbox/eredis_sync)](https://github.com/funbox/eredis_sync)
 |3|[cloudi_service_tcp](https://hex.pm/packages/cloudi_service_tcp)|2.0.7|2023-10-26|Erlang/Elixir Cloud Framework TCP Service|9xxx|[![32635](https://img.shields.io/github/stars/CloudI/cloudi_service_tcp)](https://github.com/CloudI/cloudi_service_tcp)
 |4|[teacup](https://hex.pm/packages/teacup)|0.3.4|2016-04-15|Simple TCP client library for Erlang|8xxx|
 |5|[sockerl](https://hex.pm/packages/sockerl)|17.9.10|2017-09-10|Advanced Erlang socket library for TCP protocols and provides fast, useful and simple API for implementing server, client and connection pool.|2xxx|[![64553](https://img.shields.io/github/stars/Pouriya-Jahanbakhsh/sockerl)](https://github.com/Pouriya-Jahanbakhsh/sockerl)
 |6|[gen_listener_tcp](https://hex.pm/packages/gen_listener_tcp)|0.3.2|2015-09-04|Generic TCP Server|1xxx|[![38072](https://img.shields.io/github/stars/travelping/gen_listener_tcp)](https://github.com/travelping/gen_listener_tcp)
-|7|[tcp_client](https://hex.pm/packages/tcp_client)|0.3.0|2021-06-27|A simple LFE TCP client connection manager|7xx|[![65491](https://img.shields.io/github/stars/lfex/tcp-client)](https://github.com/lfex/tcp-client)
+|7|[tcp_client](https://hex.pm/packages/tcp_client)|0.3.0|2021-06-27|A simple LFE TCP client connection manager|8xx|[![65491](https://img.shields.io/github/stars/lfex/tcp-client)](https://github.com/lfex/tcp-client)
 |8|[elogstash](https://hex.pm/packages/elogstash)|1.0.0|2017-09-13|Logstash library to send information using UDP or TCP avoiding bottlenecks|6xx|[![34953](https://img.shields.io/github/stars/manuel-rubio/elogstash)](https://github.com/manuel-rubio/elogstash)
 |9|[etcp](https://hex.pm/packages/etcp)|17.9.10|2017-12-23|Advanced Erlang socket library for TCP protocols which provides fast, efficient and simple API for implementing servers, clients and connection pools.|6xx|[![35405](https://img.shields.io/github/stars/Pouriya-Jahanbakhsh/etcp)](https://github.com/Pouriya-Jahanbakhsh/etcp)
 # Elixir TCP
@@ -32,7 +32,7 @@
 |17|[joker](https://hex.pm/packages/joker)|0.2.0|2016-07-27|Socket acceptor pool for TCP protocol written in Elixir.|9xx|[![40474](https://img.shields.io/github/stars/0x00evil/joker)](https://github.com/0x00evil/joker)
 |18|[rodeo_tcp](https://hex.pm/packages/rodeo_tcp)|0.2.0|2019-02-15|Rodeo provides a convenient way for creating a plain TCP mock server. This is useful for testing integrations with simple, proprietary TCP servers.|8xx|[![63429](https://img.shields.io/github/stars/suitepad-gmbh/rodeo)](https://github.com/suitepad-gmbh/rodeo)
 |19|[routeros_api](https://hex.pm/packages/routeros_api)|0.5.0|2026-12-02|Elixir client for MikroTik RouterOS binary API with connection pooling, telemetry,and helper functions. Supports RouterOS 6.x and 7.x with both MD5 and plain textauthentication over TCP and TLS.|7xx|[![63476](https://img.shields.io/github/stars/jlbyh2o/routeros_api)](https://github.com/jlbyh2o/routeros_api)
-|20|[modbuv](https://hex.pm/packages/modbuv)|0.1.14|2026-12-03|A numeric function code-driven Modbus TCP Client/Server and RTU Master/Slave library for Elixir/OTP.|7xx|
+|20|[modbuv](https://hex.pm/packages/modbuv)|0.1.16|2026-12-08|A numeric function code-driven Modbus TCP Client/Server and RTU Master/Slave library for Elixir/OTP.|7xx|
 |21|[transport](https://hex.pm/packages/transport)|0.1.0|2020-05-08|an abstraction api and helpers for TCP and TLS|6xx|[![66131](https://img.shields.io/github/stars/ityonemo/transport)](https://github.com/ityonemo/transport)
 |22|[yamodbus](https://hex.pm/packages/yamodbus)|0.1.0|2026-10-05|Modbus in pure Elixir: TCP, TLS (Modbus/TCP Security), RTU and ASCII clients and servers, with many requests at once on one TCP connection, for talking to PLCs, drives and meters.|5xx|[![8975464](https://img.shields.io/github/stars/tallakt/yamodbus)](https://github.com/tallakt/yamodbus)
 |23|[nexus](https://hex.pm/packages/nexus)|0.1.0|2018-09-05|A lightweight and functional TCP socket pool acceptor for use with flux.|4xx|[![43523](https://img.shields.io/github/stars/cjfreeze/nexus)](https://github.com/cjfreeze/nexus)
@@ -43,7 +43,7 @@
 |28|[yaads](https://hex.pm/packages/yaads)|0.1.2|2026-11-10|Beckhoff ADS in pure Elixir: a client for TwinCAT PLCs that reads, writes and watches variables by name, over TCP or Secure ADS (TLS), and finds PLCs and adds and deletes routes over UDP, without C in the BEAM.|2xx|[![10031630](https://img.shields.io/github/stars/tallakt/yaads)](https://github.com/tallakt/yaads)
 |29|[avmodbus](https://hex.pm/packages/avmodbus)|0.1.0|2026-10-28|Modbus RTU, ASCII, and TCP library designed for AtomVM|1xx|[![9776579](https://img.shields.io/github/stars/piyopiyoex/avmodbus)](https://github.com/piyopiyoex/avmodbus)
 |30|[meshcore](https://hex.pm/packages/meshcore)|0.1.0|2026-11-09|Elixir client for MeshCore companion radios over serial, TCP and BLE. A port of the meshcore_py library.|1xx|[![10346006](https://img.shields.io/github/stars/nyannus/meshcore_ex)](https://github.com/nyannus/meshcore_ex)
-|31|[nbpr_socketcand](https://hex.pm/packages/nbpr_socketcand)|0.1.1|2026-11-25|Daemon providing access to CAN interfaces over TCP (socketcand), packaged for Nerves|7x|[![11067872](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
+|31|[nbpr_socketcand](https://hex.pm/packages/nbpr_socketcand)|0.1.1|2026-11-25|Daemon providing access to CAN interfaces over TCP (socketcand), packaged for Nerves|8x|[![11067872](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
 # Gleam TCP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
