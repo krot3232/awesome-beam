@@ -6,7 +6,7 @@
 |3|[nats_msg](https://hex.pm/packages/nats_msg)|0.4.1|2016-03-23|Pure Erlang NATS Protocol Message Encoder/Decoder|7xxx|[![43209](https://img.shields.io/github/stars/yuce/nats_msg)](https://github.com/yuce/nats_msg)
 |4|[teacup_nats](https://hex.pm/packages/teacup_nats)|0.4.1|2017-03-10|Teacup based NATS Client for Erlang|7xxx|[![65511](https://img.shields.io/github/stars/yuce/teacup_nats)](https://github.com/yuce/teacup_nats)
 |5|[natserl](https://hex.pm/packages/natserl)|0.1.3|2022-07-19|A simple NATS client for Erlang/OTP|9xx|[![43204](https://img.shields.io/github/stars/wmnsk/nats.erl)](https://github.com/wmnsk/nats.erl)
-|6|[weida_nats](https://hex.pm/packages/weida_nats)|0.1.0-alpha.21|2026-12-08|Core NATS for Erlang and Elixir: a NIF over libweida_nats, the C ABI of weida&#039;s Core NATS client|4x|
+|6|[weida_nats](https://hex.pm/packages/weida_nats)|0.1.0-alpha.21|2026-12-08|Core NATS for Erlang and Elixir: a NIF over libweida_nats, the C ABI of weida&#039;s Core NATS client|5x|
 # Elixir NATS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -15,7 +15,7 @@
 |3|[natsio](https://hex.pm/packages/natsio)|0.1.6|2017-12-27|NATS framework for Elixir|2xxx|[![43208](https://img.shields.io/github/stars/nats-io/elixir-nats)](https://github.com/nats-io/elixir-nats)
 |4|[nats](https://hex.pm/packages/nats)|0.0.1|2015-09-08|A NATS client written in elixir supporting pub/sub for microservices|7xx|[![43203](https://img.shields.io/github/stars/aforward/elixir_nats)](https://github.com/aforward/elixir_nats)
 |5|[ankusa_nats](https://hex.pm/packages/ankusa_nats)|0.8.0|2026-12-07|Ankusa.Sink adapter publishing delivered hooks to a NATS JetStream subject.|6xx|[![8750757](https://img.shields.io/github/stars/jamescarr/ankusa)](https://github.com/jamescarr/ankusa)
-|6|[jetway](https://hex.pm/packages/jetway)|0.1.0|2026-11-18|A NATS JetStream producer for Broadway, built on gnat|2xx|[![10761393](https://img.shields.io/github/stars/jamescarr/jetway)](https://github.com/jamescarr/jetway)
+|6|[jetway](https://hex.pm/packages/jetway)|0.1.0|2026-11-18|A NATS JetStream producer for Broadway, built on gnat|3xx|[![10761393](https://img.shields.io/github/stars/jamescarr/jetway)](https://github.com/jamescarr/jetway)
 # Gleam NATS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

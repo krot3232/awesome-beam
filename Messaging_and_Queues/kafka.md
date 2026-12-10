@@ -1,10 +1,10 @@
 # Erlang Kafka
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.3.9|2026-11-29|Kafka protocol library for Erlang/Elixir|1165xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)
-|2|[brod](https://hex.pm/packages/brod)|4.7.1|2026-11-24|Apache Kafka Erlang client library|1152xxxx|[![31833](https://img.shields.io/github/stars/kafka4beam/brod)](https://github.com/kafka4beam/brod)
+|1|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.3.9|2026-11-29|Kafka protocol library for Erlang/Elixir|1166xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)
+|2|[brod](https://hex.pm/packages/brod)|4.7.1|2026-11-24|Apache Kafka Erlang client library|1153xxxx|[![31833](https://img.shields.io/github/stars/kafka4beam/brod)](https://github.com/kafka4beam/brod)
 |3|[wolff](https://hex.pm/packages/wolff)|4.2.3|2026-11-10|Kafka&#039;s publisher|32xxxx|
-|4|[erlkaf](https://hex.pm/packages/erlkaf)|2.2.2|2026-09-15|erlkaf - Erlang Kafka library based on librdkafka|12xxxx|[![35261](https://img.shields.io/github/stars/silviucpp/erlkaf)](https://github.com/silviucpp/erlkaf)
+|4|[erlkaf](https://hex.pm/packages/erlkaf)|2.2.2|2026-09-15|erlkaf - Erlang Kafka library based on librdkafka|13xxxx|[![35261](https://img.shields.io/github/stars/silviucpp/erlkaf)](https://github.com/silviucpp/erlkaf)
 |5|[kafe](https://hex.pm/packages/kafe)|2.2.3|2018-05-15|A Kafka client for Erlang and Elixir|2xxxx|[![40658](https://img.shields.io/github/stars/G-Corp/kafe)](https://github.com/G-Corp/kafe)
 |6|[claws_kafka](https://hex.pm/packages/claws_kafka)|0.4.1|2018-08-08|Kafka Client for Snatch|3xxx|[![32512](https://img.shields.io/github/stars/snatch-xmpp/claws_kafka)](https://github.com/snatch-xmpp/claws_kafka)
 |7|[kafkerl](https://hex.pm/packages/kafkerl)|2.1.0|2016-08-16|Apache Kafka 0.8.2 high performance producer/consumer for erlang.|1xxx|[![40678](https://img.shields.io/github/stars/hernanrivasacosta/kafkerl)](https://github.com/hernanrivasacosta/kafkerl)
@@ -13,7 +13,7 @@
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
 |1|[kayrock](https://hex.pm/packages/kayrock)|1.1.0|2026-11-07|Elixir interface to the Kafka protocol|3737xxxx|[![40726](https://img.shields.io/github/stars/kafkaex/kayrock)](https://github.com/kafkaex/kayrock)
-|2|[kafka_ex](https://hex.pm/packages/kafka_ex)|1.2.0|2026-11-09|Elixir client for Apache Kafka with automatic API version negotiation, SASL authentication (PLAIN, SCRAM, OAuth, MSK IAM), consumer groups, compression, and telemetry support.|3251xxxx|[![40667](https://img.shields.io/github/stars/kafkaex/kafka_ex)](https://github.com/kafkaex/kafka_ex)
+|2|[kafka_ex](https://hex.pm/packages/kafka_ex)|1.2.0|2026-11-09|Elixir client for Apache Kafka with automatic API version negotiation, SASL authentication (PLAIN, SCRAM, OAuth, MSK IAM), consumer groups, compression, and telemetry support.|3252xxxx|[![40667](https://img.shields.io/github/stars/kafkaex/kafka_ex)](https://github.com/kafkaex/kafka_ex)
 |3|[broadway_kafka](https://hex.pm/packages/broadway_kafka)|0.7.2|2026-11-20|A Kafka connector for Broadway|307xxxx|[![31827](https://img.shields.io/github/stars/dashbitco/broadway_kafka)](https://github.com/dashbitco/broadway_kafka)
 |4|[kaffe](https://hex.pm/packages/kaffe)|2.2.0|2026-07-22|An opinionated Elixir wrapper around brod, the Erlang Kafka client, that supports encrypted connections to Heroku Kafka out of the box.|121xxxx|[![40660](https://img.shields.io/github/stars/spreedly/kaffe)](https://github.com/spreedly/kaffe)
 |5|[elsa](https://hex.pm/packages/elsa)|1.0.0-rc.3|2021-11-22|Elsa is a full-featured Kafka library written in Elixir and extending the :brod library with additional support from the :kafka_protocol Erlang libraries to provide capabilities not available in :brod.|31xxxx|[![34960](https://img.shields.io/github/stars/bbalser/elsa)](https://github.com/bbalser/elsa)
@@ -47,12 +47,13 @@
 |33|[ktsllex](https://hex.pm/packages/ktsllex)|0.0.2|2018-09-17|Kafka Topic and Schema creator|7xx|[![40987](https://img.shields.io/github/stars/quiqupltd/ktsllex)](https://github.com/quiqupltd/ktsllex)
 |34|[salt_kafka](https://hex.pm/packages/salt_kafka)|0.1.1|2020-10-13|Build microservices with Kafka + Avro schemas.|5xx|
 |35|[kafka_logger_backend](https://hex.pm/packages/kafka_logger_backend)|0.1.10|2017-04-03|A backend for Logger that logs to Kafka using Brod|5xx|[![40674](https://img.shields.io/github/stars/jdalberg/logger_kafka_backend)](https://github.com/jdalberg/logger_kafka_backend)
-|36|[kolt](https://hex.pm/packages/kolt)|0.1.0|2019-06-13|Kolt: A Kafka Offset Lag Tracker|4xx|[![40948](https://img.shields.io/github/stars/moskyb/kolt)](https://github.com/moskyb/kolt)
-|37|[raven_integration_kafka](https://hex.pm/packages/raven_integration_kafka)|0.3.3|2026-07-24|Apache Kafka broker monitor, with its dashboard panel bundled in the same package as a separate module (Integrations.Kafka.Display) — one install, both halves; a release without raven_web simply runs the monitor headless.|4xx|
+|36|[raven_integration_kafka](https://hex.pm/packages/raven_integration_kafka)|0.3.3|2026-07-24|Apache Kafka broker monitor, with its dashboard panel bundled in the same package as a separate module (Integrations.Kafka.Display) — one install, both halves; a release without raven_web simply runs the monitor headless.|4xx|
+|37|[kolt](https://hex.pm/packages/kolt)|0.1.0|2019-06-13|Kolt: A Kafka Offset Lag Tracker|4xx|[![40948](https://img.shields.io/github/stars/moskyb/kolt)](https://github.com/moskyb/kolt)
 |38|[kafka_event_serializer](https://hex.pm/packages/kafka_event_serializer)|1.0.0|2018-11-04|Encode and decode events from Kafka|4xx|[![40666](https://img.shields.io/github/stars/quiqupltd/event_serializer)](https://github.com/quiqupltd/event_serializer)
 |39|[pulsarix](https://hex.pm/packages/pulsarix)|1.0.0|2025-10-30|A lightweight Kafka wrapper built on top of Brod,providing simple producer abstractions for Elixirapplications.|3xx|[![45853](https://img.shields.io/github/stars/GBMayombe/pulsarix)](https://github.com/GBMayombe/pulsarix)
 |40|[outboxer](https://hex.pm/packages/outboxer)|0.1.0|2026-11-14|Transactional outbox for Ecto (Postgres and SQLite) with ordered groups and pluggable relays for Kafka, SQS and Oban.|1xx|[![10579771](https://img.shields.io/github/stars/epinault/outboxer)](https://github.com/epinault/outboxer)
-|41|[grada](https://hex.pm/packages/grada)|0.2.3|2026-12-08|A simple and fast pure-Elixir Kafka client|6x|[![11698895](https://img.shields.io/github/stars/netkubes/grada)](https://github.com/netkubes/grada)
+|41|[grada](https://hex.pm/packages/grada)|0.2.3|2026-12-08|A simple and fast pure-Elixir Kafka client|8x|[![11698895](https://img.shields.io/github/stars/netkubes/grada)](https://github.com/netkubes/grada)
+|42|[altworx_acceptor_toolbox](https://hex.pm/packages/altworx_acceptor_toolbox)|0.3.0|2026-12-10|Acceptor Toolbox holds the infrastructure code Altworx acceptors have incommon, starting with sending messages to Kafka.|0|
 # Gleam Kafka
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
