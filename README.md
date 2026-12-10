@@ -17,7 +17,7 @@
 |1|[hackney](https://hex.pm/packages/hackney)|4.12.5|2026-11-30|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17611xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)|erlang
 |2|[httpoison](https://hex.pm/packages/httpoison)|3.0.1|2026-11-12|Yet Another HTTP client for Elixir powered by hackney|13457xxxx|[![39775](https://img.shields.io/github/stars/edgurgel/httpoison)](https://github.com/edgurgel/httpoison)|elixir
 |3|[tesla](https://hex.pm/packages/tesla)|1.23.0|2026-11-08|HTTP client library, with support for middleware and multiple adapters.|7653xxxx|[![65658](https://img.shields.io/github/stars/elixir-tesla/tesla)](https://github.com/elixir-tesla/tesla)|elixir
-|4|[mint](https://hex.pm/packages/mint)|1.11.0|2026-09-29|Small and composable HTTP client.|7292xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)|elixir
+|4|[mint](https://hex.pm/packages/mint)|1.11.0|2026-12-10|Small and composable HTTP client.|7292xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)|elixir
 |5|[ibrowse](https://hex.pm/packages/ibrowse)|4.5.0|2026-05-01|Erlang HTTP client application|5625xxxx|[![39902](https://img.shields.io/github/stars/cmullaparthi/ibrowse)](https://github.com/cmullaparthi/ibrowse)|erlang
 |6|[grpc_gun](https://hex.pm/packages/grpc_gun)|2.0.1|2022-07-27|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|5582xxxx|[![39191](https://img.shields.io/github/stars/elixir-grpc/gun)](https://github.com/elixir-grpc/gun)|erlang
 |7|[gleam_httpc](https://hex.pm/packages/gleam_httpc)|5.1.0|2026-12-06|Gleam bindings to Erlang&#039;s built in HTTP client, httpc|38xxxx|[![38378](https://img.shields.io/github/stars/gleam-lang/httpc)](https://github.com/gleam-lang/httpc)|gleam
@@ -88,7 +88,7 @@
 |3|[mdns_lite](https://hex.pm/packages/mdns_lite)|0.9.3|2026-11-23|A simple, no frills mDNS implementation in Elixir|43xxxx|[![42244](https://img.shields.io/github/stars/nerves-networking/mdns_lite)](https://github.com/nerves-networking/mdns_lite)|elixir
 |4|[dns_erlang](https://hex.pm/packages/dns_erlang)|6.1.0|2026-11-27|An Erlang DNS message library that supports most common record types, TSIG authenticated messages, EDNS0 and DNSSEC.|3xxxx|[![33953](https://img.shields.io/github/stars/dnsimple/dns_erlang)](https://github.com/dnsimple/dns_erlang)|erlang
 |5|[acme_client](https://hex.pm/packages/acme_client)|2.0.7|2026-12-05|ACME client, supports HTTP-01 and DNS-01 challenges|1xxxx|[![1326](https://img.shields.io/github/stars/emqx/acme-erlang-client)](https://github.com/emqx/acme-erlang-client)|erlang
-|6|[erldns](https://hex.pm/packages/erldns)|13.5.1|2026-12-09|Erlang Authoritative DNS Server|1xxxx|[![35235](https://img.shields.io/github/stars/dnsimple/erldns)](https://github.com/dnsimple/erldns)|erlang
+|6|[erldns](https://hex.pm/packages/erldns)|13.5.2|2026-12-10|Erlang Authoritative DNS Server|1xxxx|[![35235](https://img.shields.io/github/stars/dnsimple/erldns)](https://github.com/dnsimple/erldns)|erlang
 |7|[nessie_cluster](https://hex.pm/packages/nessie_cluster)|0.3.0|2025-01-27|A small DNS clustering library for Gleam applications.|1xxx|[![43439](https://img.shields.io/github/stars/ckreiling/nessie_cluster)](https://github.com/ckreiling/nessie_cluster)|gleam
 |8|[nessie](https://hex.pm/packages/nessie)|0.1.0|2024-04-07|Gleam bindings for Erlang&#039;s built-in DNS resolution modules.|6xx|[![43437](https://img.shields.io/github/stars/ckreiling/nessie)](https://github.com/ckreiling/nessie)|gleam
 |9|[esdee](https://hex.pm/packages/esdee)|1.0.1|2025-12-25|Gleam DNS-SD discovery on Erlang|5xx|[![35348](https://img.shields.io/github/stars/sbergen/esdee)](https://github.com/sbergen/esdee)|gleam
@@ -207,7 +207,7 @@
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
 |1|[csv](https://hex.pm/packages/csv)|3.2.2|2025-01-02|CSV Decoding and Encoding for Elixir|5946xxxx|[![33314](https://img.shields.io/github/stars/beatrichartz/csv)](https://github.com/beatrichartz/csv)|elixir
-|2|[nimble_csv](https://hex.pm/packages/nimble_csv)|1.3.0|2026-09-19|A simple and fast CSV parsing and dumping library|2041xxxx|[![43552](https://img.shields.io/github/stars/dashbitco/nimble_csv)](https://github.com/dashbitco/nimble_csv)|elixir
+|2|[nimble_csv](https://hex.pm/packages/nimble_csv)|1.3.1|2026-12-10|A simple and fast CSV parsing and dumping library|2041xxxx|[![43552](https://img.shields.io/github/stars/dashbitco/nimble_csv)](https://github.com/dashbitco/nimble_csv)|elixir
 |3|[csvlixir](https://hex.pm/packages/csvlixir)|2.0.4|2019-07-10|CSVLixir is a CSV reader/writer for Elixir.Reading from files returns a stream of lists. Reading from strings returns alist of lists.The writer transforms a (possibly lazy) list of lists into a stream of CSVstrings. It can also take a single list and return a single CSV string.|54xxxx|[![33321](https://img.shields.io/github/stars/jimm/csvlixir)](https://github.com/jimm/csvlixir)|elixir
 ## Protocol Buffers
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
@@ -246,7 +246,7 @@
 ## Web Framework
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[phoenix](https://hex.pm/packages/phoenix)|1.8.17|2026-11-24|Productive. Reliable. Fast. A productive web framework thatdoes not compromise speed or maintainability.|16266xxxx|[![44751](https://img.shields.io/github/stars/phoenixframework/phoenix)](https://github.com/phoenixframework/phoenix)|elixir
+|1|[phoenix](https://hex.pm/packages/phoenix)|1.8.18|2026-12-10|Productive. Reliable. Fast. A productive web framework thatdoes not compromise speed or maintainability.|16266xxxx|[![44751](https://img.shields.io/github/stars/phoenixframework/phoenix)](https://github.com/phoenixframework/phoenix)|elixir
 |2|[phoenix_swagger](https://hex.pm/packages/phoenix_swagger)|0.8.5|2025-08-25|PhoenixSwagger is the library that provides swagger integration to the phoenix web framework.|327xxxx|[![44955](https://img.shields.io/github/stars/xerions/phoenix_swagger)](https://github.com/xerions/phoenix_swagger)|elixir
 |3|[raxx](https://hex.pm/packages/raxx)|1.1.0|2019-09-04|Interface for HTTP webservers, frameworks and clients.|83xxxx|[![46220](https://img.shields.io/github/stars/crowdhailer/raxx)](https://github.com/crowdhailer/raxx)|elixir
 |4|[wisp](https://hex.pm/packages/wisp)|2.2.2|2026-03-27|A practical web framework for Gleam|39xxxx|[![67219](https://img.shields.io/github/stars/gleam-wisp/wisp)](https://github.com/gleam-wisp/wisp)|gleam
@@ -274,7 +274,7 @@
 |-|-|-|-|:-|-|-|-
 |1|[amqp_client](https://hex.pm/packages/amqp_client)|4.3.8|2026-11-23|RabbitMQ AMQP Client|2251xxxx|[![1667](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server)](https://github.com/rabbitmq/rabbitmq-server)|erlang
 |2|[amqp](https://hex.pm/packages/amqp)|4.3.0|2026-10-06|Idiomatic Elixir client for RabbitMQ.|1801xxxx|[![1662](https://img.shields.io/github/stars/pma/amqp)](https://github.com/pma/amqp)|elixir
-|3|[broadway_rabbitmq](https://hex.pm/packages/broadway_rabbitmq)|0.8.2|2024-11-12|A RabbitMQ connector for Broadway|375xxxx|[![31828](https://img.shields.io/github/stars/dashbitco/broadway_rabbitmq)](https://github.com/dashbitco/broadway_rabbitmq)|elixir
+|3|[broadway_rabbitmq](https://hex.pm/packages/broadway_rabbitmq)|0.8.3|2026-12-10|A RabbitMQ connector for Broadway|375xxxx|[![31828](https://img.shields.io/github/stars/dashbitco/broadway_rabbitmq)](https://github.com/dashbitco/broadway_rabbitmq)|elixir
 |4|[amqp10_client](https://hex.pm/packages/amqp10_client)|4.3.7|2026-10-25|AMQP 1.0 client|211xxxx|[![1663](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server)](https://github.com/rabbitmq/rabbitmq-server)|erlang
 |5|[amqpx](https://hex.pm/packages/amqpx)|7.2.0|2025-10-16|Fork of the AMQP library with some improvements and facilities|105xxxx|[![1673](https://img.shields.io/github/stars/primait/amqpx)](https://github.com/primait/amqpx)|elixir
 |6|[amqp_director](https://hex.pm/packages/amqp_director)|1.6.0|2022-05-20|A simplistic embeddable RPC Client/Server library for AMQP/RabbitMQ.|25xxxx|[![1668](https://img.shields.io/github/stars/issuu/amqp_director)](https://github.com/issuu/amqp_director)|erlang
@@ -410,7 +410,7 @@
 |4|[req_llm](https://hex.pm/packages/req_llm)|1.32.0|2026-12-05|Composable Elixir library for LLM interactions built on Req &amp; Finch|107xxxx|[![63208](https://img.shields.io/github/stars/agentjido/req_llm)](https://github.com/agentjido/req_llm)|elixir
 |5|[nakai](https://hex.pm/packages/nakai)|1.1.2|2025-06-22|HTML generation for Gleam, on the server or anywhere else|2xxxx|[![43167](https://img.shields.io/github/stars/aslilac/nakai)](https://github.com/aslilac/nakai)|gleam
 |6|[assemblyai](https://hex.pm/packages/assemblyai)|1.0.0|2026-02-25|API client for assembly.ai API.|4xxx|[![7663](https://img.shields.io/github/stars/iindyverse/assemblyai)](https://github.com/iindyverse/assemblyai)|gleam
-|7|[fabric](https://hex.pm/packages/fabric)|0.8.1|2026-12-08|A bounded, typed LLM agent runtime for Gleam: typed tools, an explicit policy gate, a pure controller, and a thin OTP runner with cancellation.|3xxx|[![9714175](https://img.shields.io/github/stars/gleam-dream/fabric)](https://github.com/gleam-dream/fabric)|gleam
+|7|[fabric](https://hex.pm/packages/fabric)|0.9.0|2026-12-10|A bounded, typed LLM agent runtime for Gleam: typed tools, an explicit policy gate, a pure controller, and a thin OTP runner with cancellation.|3xxx|[![9714175](https://img.shields.io/github/stars/gleam-dream/fabric)](https://github.com/gleam-dream/fabric)|gleam
 |8|[erlangchain](https://hex.pm/packages/erlangchain)|4.2.4|2026-10-03|Minimal LLM and image-generation client with datasource support|1xxx|[![3700011](https://img.shields.io/github/stars/abhavk/erlangchain)](https://github.com/abhavk/erlangchain)|erlang
 |9|[hayata](https://hex.pm/packages/hayata)|2.3.0|2026-12-04|An Erlang/OTP framework for building AI agents.|1xxx|[![9487442](https://img.shields.io/github/stars/zgbjgg/hayata)](https://github.com/zgbjgg/hayata)|erlang
 ## NLP
