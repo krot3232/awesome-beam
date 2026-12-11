@@ -6,7 +6,7 @@
 |3|[nats_msg](https://hex.pm/packages/nats_msg)|0.4.1|2016-03-23|Pure Erlang NATS Protocol Message Encoder/Decoder|7xxx|[![43209](https://img.shields.io/github/stars/yuce/nats_msg)](https://github.com/yuce/nats_msg)
 |4|[teacup_nats](https://hex.pm/packages/teacup_nats)|0.4.1|2017-03-10|Teacup based NATS Client for Erlang|7xxx|[![65511](https://img.shields.io/github/stars/yuce/teacup_nats)](https://github.com/yuce/teacup_nats)
 |5|[natserl](https://hex.pm/packages/natserl)|0.1.3|2022-07-19|A simple NATS client for Erlang/OTP|9xx|[![43204](https://img.shields.io/github/stars/wmnsk/nats.erl)](https://github.com/wmnsk/nats.erl)
-|6|[weida_nats](https://hex.pm/packages/weida_nats)|0.1.0-alpha.21|2026-12-08|Core NATS for Erlang and Elixir: a NIF over libweida_nats, the C ABI of weida&#039;s Core NATS client|5x|
+|6|[weida_nats](https://hex.pm/packages/weida_nats)|0.1.0-alpha.21|2026-12-08|Core NATS for Erlang and Elixir: a NIF over libweida_nats, the C ABI of weida&#039;s Core NATS client|6x|
 # Elixir NATS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

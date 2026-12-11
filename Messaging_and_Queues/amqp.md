@@ -1,7 +1,7 @@
 # Erlang AMQP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[amqp_client](https://hex.pm/packages/amqp_client)|4.3.8|2026-11-23|RabbitMQ AMQP Client|2251xxxx|[![1667](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server)](https://github.com/rabbitmq/rabbitmq-server)
+|1|[amqp_client](https://hex.pm/packages/amqp_client)|4.3.8|2026-11-23|RabbitMQ AMQP Client|2252xxxx|[![1667](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server)](https://github.com/rabbitmq/rabbitmq-server)
 |2|[amqp10_client](https://hex.pm/packages/amqp10_client)|4.3.7|2026-10-25|AMQP 1.0 client|211xxxx|[![1663](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server)](https://github.com/rabbitmq/rabbitmq-server)
 |3|[amqp_director](https://hex.pm/packages/amqp_director)|1.6.0|2022-05-20|A simplistic embeddable RPC Client/Server library for AMQP/RabbitMQ.|25xxxx|[![1668](https://img.shields.io/github/stars/issuu/amqp_director)](https://github.com/issuu/amqp_director)
 |4|[broen](https://hex.pm/packages/broen)|3.1.2|2025-01-09|broen provides a bridge between HTTP and AMQP|3xxxx|[![31838](https://img.shields.io/github/stars/issuu/broen)](https://github.com/issuu/broen)
@@ -13,13 +13,13 @@
 |10|[claws_rabbitmq](https://hex.pm/packages/claws_rabbitmq)|0.1.0|2017-12-10|AMQP Client for Snatch|7xx|[![32513](https://img.shields.io/github/stars/snatch-xmpp/claws_rabbitmq)](https://github.com/snatch-xmpp/claws_rabbitmq)
 |11|[conduit_rabbit_common](https://hex.pm/packages/conduit_rabbit_common)|2.7.1|2016-12-12|RabbitMQ Common Libraries|6xx|
 |12|[erlang_notifier](https://hex.pm/packages/erlang_notifier)|0.2.1|2026-12-07|Push gateway: REST / RabbitMQ events to FCM and APNs VoIP pushes|2xx|[![11600210](https://img.shields.io/github/stars/jaspreet-android/erlang-notifier)](https://github.com/jaspreet-android/erlang-notifier)
-|13|[weida_amqp](https://hex.pm/packages/weida_amqp)|0.1.0-alpha.21|2026-12-08|AMQP 1.0 for Erlang and Elixir: a NIF over libweida_amqp, the C ABI of weida&#039;s AMQP 1.0 client|6x|
+|13|[weida_amqp](https://hex.pm/packages/weida_amqp)|0.1.0-alpha.21|2026-12-08|AMQP 1.0 for Erlang and Elixir: a NIF over libweida_amqp, the C ABI of weida&#039;s AMQP 1.0 client|7x|
 # Elixir AMQP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[amqp](https://hex.pm/packages/amqp)|4.3.0|2026-10-06|Idiomatic Elixir client for RabbitMQ.|1801xxxx|[![1662](https://img.shields.io/github/stars/pma/amqp)](https://github.com/pma/amqp)
-|2|[broadway_rabbitmq](https://hex.pm/packages/broadway_rabbitmq)|0.8.3|2026-12-10|A RabbitMQ connector for Broadway|375xxxx|[![31828](https://img.shields.io/github/stars/dashbitco/broadway_rabbitmq)](https://github.com/dashbitco/broadway_rabbitmq)
-|3|[amqpx](https://hex.pm/packages/amqpx)|7.2.0|2025-10-16|Fork of the AMQP library with some improvements and facilities|105xxxx|[![1673](https://img.shields.io/github/stars/primait/amqpx)](https://github.com/primait/amqpx)
+|1|[amqp](https://hex.pm/packages/amqp)|4.3.0|2026-10-06|Idiomatic Elixir client for RabbitMQ.|1802xxxx|[![1662](https://img.shields.io/github/stars/pma/amqp)](https://github.com/pma/amqp)
+|2|[broadway_rabbitmq](https://hex.pm/packages/broadway_rabbitmq)|0.8.3|2026-12-10|A RabbitMQ connector for Broadway|376xxxx|[![31828](https://img.shields.io/github/stars/dashbitco/broadway_rabbitmq)](https://github.com/dashbitco/broadway_rabbitmq)
+|3|[amqpx](https://hex.pm/packages/amqpx)|7.2.0|2025-10-16|Fork of the AMQP library with some improvements and facilities|106xxxx|[![1673](https://img.shields.io/github/stars/primait/amqpx)](https://github.com/primait/amqpx)
 |4|[gen_rmq](https://hex.pm/packages/gen_rmq)|4.0.0|2022-03-16|Set of behaviours meant to be used to create RabbitMQ consumers and publishers.|59xxxx|[![38104](https://img.shields.io/github/stars/meltwater/gen_rmq)](https://github.com/meltwater/gen_rmq)
 |5|[rabbit](https://hex.pm/packages/rabbit)|0.21.0|2024-12-13|A set of tools for building robust applications with RabbitMQ.|32xxxx|[![46052](https://img.shields.io/github/stars/nsweeting/rabbit)](https://github.com/nsweeting/rabbit)
 |6|[ex_rabbit_pool](https://hex.pm/packages/ex_rabbit_pool)|1.0.3|2019-09-26|RabbitMQ connection pool library|22xxxx|[![36708](https://img.shields.io/github/stars/esl/ex_rabbit_pool)](https://github.com/esl/ex_rabbit_pool)
@@ -69,7 +69,7 @@
 |50|[logger_amqp_backend](https://hex.pm/packages/logger_amqp_backend)|0.1.7|2023-05-22|Elixir Logger backend to send logs to an AMQP broker (eg: RabbitMQ)|2xxx|[![41632](https://img.shields.io/github/stars/denvera/logger_amqp_backend)](https://github.com/denvera/logger_amqp_backend)
 |51|[flux_amqp](https://hex.pm/packages/flux_amqp)|0.0.5|2020-02-20|AMQP Interface for message consumption and delivery.|2xxx|
 |52|[rabbit_mq_ex](https://hex.pm/packages/rabbit_mq_ex)|1.0.0-1.0.5|2020-05-01|🐇 The missing Elixir client for RabbitMQ|2xxx|[![46058](https://img.shields.io/github/stars/hqoss/rabbit_mq)](https://github.com/hqoss/rabbit_mq)
-|53|[cottontail](https://hex.pm/packages/cottontail)|0.1.4|2018-09-04|A simple helper library for using AMQP with Elixir|1xxx|[![33067](https://img.shields.io/github/stars/expert360/cottontail)](https://github.com/expert360/cottontail)
+|53|[cottontail](https://hex.pm/packages/cottontail)|0.1.4|2018-09-04|A simple helper library for using AMQP with Elixir|2xxx|[![33067](https://img.shields.io/github/stars/expert360/cottontail)](https://github.com/expert360/cottontail)
 |54|[rabbitmq_receiver](https://hex.pm/packages/rabbitmq_receiver)|0.1.6|2018-02-22|This is a GenServer-ish implementation RabbitMQ Receiver.|1xxx|
 |55|[shell_executor](https://hex.pm/packages/shell_executor)|0.1.5|2018-02-22|This is a GenServer-ish implementation RabbitMQ Receiver.|1xxx|
 |56|[ra_registry](https://hex.pm/packages/ra_registry)|0.1.2|2025-04-12|A distributed registry for Elixir GenServers using Ra (RabbitMQ&#039;s Raft implementation)|1xxx|[![46168](https://img.shields.io/github/stars/eliasdarruda/ra-registry)](https://github.com/eliasdarruda/ra-registry)
@@ -83,11 +83,11 @@
 |64|[errol](https://hex.pm/packages/errol)|0.2.0|2018-04-26|Opinionated RabbitMQ framework for Elixir|9xx|[![35321](https://img.shields.io/github/stars/uesteibar/errol)](https://github.com/uesteibar/errol)
 |65|[rbmq19](https://hex.pm/packages/rbmq19)|0.4.0|2017-08-03|Simple API for spawning RabbitMQ Producers and Consumers.|9xx|[![46242](https://img.shields.io/github/stars/audaxion/rbmq)](https://github.com/audaxion/rbmq)
 |66|[phoenix_pubsub_rabbitmq](https://hex.pm/packages/phoenix_pubsub_rabbitmq)|0.0.1|2015-03-24|RabbitMQ adapter for the Phoenix framework PubSub layer.|8xx|[![44913](https://img.shields.io/github/stars/pma/phoenix_pubsub_rabbitmq)](https://github.com/pma/phoenix_pubsub_rabbitmq)
-|67|[faux_mq](https://hex.pm/packages/faux_mq)|1.0.0|2026-04-06|Dummy AMQP 0-9-1 broker for integration testing with powerful mocking API.|7xx|[![37312](https://img.shields.io/github/stars/aszymanskiit/faux-mq)](https://github.com/aszymanskiit/faux-mq)
-|68|[ankusa_rabbitmq](https://hex.pm/packages/ankusa_rabbitmq)|0.8.0|2026-12-07|Ankusa.Sink adapter publishing delivered hooks to a RabbitMQ exchange.|7xx|[![8570920](https://img.shields.io/github/stars/jamescarr/ankusa)](https://github.com/jamescarr/ankusa)
+|67|[ankusa_rabbitmq](https://hex.pm/packages/ankusa_rabbitmq)|0.8.0|2026-12-07|Ankusa.Sink adapter publishing delivered hooks to a RabbitMQ exchange.|7xx|[![8570920](https://img.shields.io/github/stars/jamescarr/ankusa)](https://github.com/jamescarr/ankusa)
+|68|[faux_mq](https://hex.pm/packages/faux_mq)|1.0.0|2026-04-06|Dummy AMQP 0-9-1 broker for integration testing with powerful mocking API.|7xx|[![37312](https://img.shields.io/github/stars/aszymanskiit/faux-mq)](https://github.com/aszymanskiit/faux-mq)
 |69|[rabbitex](https://hex.pm/packages/rabbitex)|0.1.1|2019-10-18|rabbitex contains a set of tools that make working with RabbitMQ consume/produce pipelines easier|6xx|[![46055](https://img.shields.io/github/stars/qworks-io/rabbitex)](https://github.com/qworks-io/rabbitex)
-|70|[rabbitmq_fabric](https://hex.pm/packages/rabbitmq_fabric)|0.0.1|2017-03-08|a DSL and some helpers to build reliable and solid RabbitMQ consumers|4xx|
-|71|[white_rabbit](https://hex.pm/packages/white_rabbit)|0.2.1|2025-09-30|Library to handle all consuming, producing, and exchanging of RabbitMQ messages via AMQP 0-9-1 protocol. Also enables RPC across independent OTP apps over RabbitMQ queues.|4xx|[![67193](https://img.shields.io/github/stars/phillipjhl/white_rabbit)](https://github.com/phillipjhl/white_rabbit)
+|70|[rabbitmq_fabric](https://hex.pm/packages/rabbitmq_fabric)|0.0.1|2017-03-08|a DSL and some helpers to build reliable and solid RabbitMQ consumers|5xx|
+|71|[white_rabbit](https://hex.pm/packages/white_rabbit)|0.2.1|2025-09-30|Library to handle all consuming, producing, and exchanging of RabbitMQ messages via AMQP 0-9-1 protocol. Also enables RPC across independent OTP apps over RabbitMQ queues.|5xx|[![67193](https://img.shields.io/github/stars/phillipjhl/white_rabbit)](https://github.com/phillipjhl/white_rabbit)
 |72|[raven_integration_rabbit_ mq ](https://hex.pm/packages/raven_integration_rabbit_mq)|0.3.3|2026-07-24|RabbitMQ broker monitor, with its dashboard panel bundled in the same package as a separate module (Integrations.RabbitMq.Display) — one install, both halves; a release without raven_web simply runs the monitor headless.|4xx|
 |73|[remote_shell_executor](https://hex.pm/packages/remote_shell_executor)|0.1.1|2018-02-26|This is a GenServer-ish implementation of a remote shell execution agent.A process that waits for the message to arrive on the RabbitMQ queue, tries to process (via shell execute) the request and send response back via RabbitMQ queue.|4xx|
 |74|[phoenix_pubsub_conduit_am qp ](https://hex.pm/packages/phoenix_pubsub_conduit_amqp)|0.1.0|2018-01-23|AMQP adapter for Conduit.|4xx|[![44908](https://img.shields.io/github/stars/conduitframework/phoenix_pubsub_conduit_amqp)](https://github.com/conduitframework/phoenix_pubsub_conduit_amqp)

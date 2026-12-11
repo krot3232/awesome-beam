@@ -16,7 +16,7 @@
 # Elixir UDP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[peerage](https://hex.pm/packages/peerage)|1.0.3|2019-02-07|Easy clustering, pluggable discovery: via DNS (for Kubernetes, Weave, discoverd, Swarm and others), UDP multicast, or a plain list of nodes. Easy extensibility for custom Providers.|68xxxx|[![44613](https://img.shields.io/github/stars/mrluc/peerage)](https://github.com/mrluc/peerage)
+|1|[peerage](https://hex.pm/packages/peerage)|1.0.3|2019-02-07|Easy clustering, pluggable discovery: via DNS (for Kubernetes, Weave, discoverd, Swarm and others), UDP multicast, or a plain list of nodes. Easy extensibility for custom Providers.|69xxxx|[![44613](https://img.shields.io/github/stars/mrluc/peerage)](https://github.com/mrluc/peerage)
 |2|[logger_logstash_backend](https://hex.pm/packages/logger_logstash_backend)|5.0.0|2017-11-04|Logstash UDP producer backend for Logger.|32xxxx|[![41666](https://img.shields.io/github/stars/marcelog/logger_logstash_backend)](https://github.com/marcelog/logger_logstash_backend)
 |3|[abyss](https://hex.pm/packages/abyss)|1.0.1|2026-12-01|Abyss is a pure Elixir UDP server|16xxxx|[![95](https://img.shields.io/github/stars/gsmlg-dev/http_fetch)](https://github.com/gsmlg-dev/http_fetch)
 |4|[riemannx](https://hex.pm/packages/riemannx)|4.2.0|2020-04-02|A riemann client for elixir with UDP/TCP/TLS support.|10xxxx|[![63354](https://img.shields.io/github/stars/hazardfn/riemannx)](https://github.com/hazardfn/riemannx)

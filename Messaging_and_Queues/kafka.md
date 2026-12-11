@@ -1,8 +1,8 @@
 # Erlang Kafka
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.3.9|2026-11-29|Kafka protocol library for Erlang/Elixir|1166xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)
-|2|[brod](https://hex.pm/packages/brod)|4.7.1|2026-11-24|Apache Kafka Erlang client library|1153xxxx|[![31833](https://img.shields.io/github/stars/kafka4beam/brod)](https://github.com/kafka4beam/brod)
+|1|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.3.9|2026-11-29|Kafka protocol library for Erlang/Elixir|1167xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)
+|2|[brod](https://hex.pm/packages/brod)|4.7.1|2026-11-24|Apache Kafka Erlang client library|1154xxxx|[![31833](https://img.shields.io/github/stars/kafka4beam/brod)](https://github.com/kafka4beam/brod)
 |3|[wolff](https://hex.pm/packages/wolff)|4.2.3|2026-11-10|Kafka&#039;s publisher|32xxxx|
 |4|[erlkaf](https://hex.pm/packages/erlkaf)|2.2.2|2026-09-15|erlkaf - Erlang Kafka library based on librdkafka|13xxxx|[![35261](https://img.shields.io/github/stars/silviucpp/erlkaf)](https://github.com/silviucpp/erlkaf)
 |5|[kafe](https://hex.pm/packages/kafe)|2.2.3|2018-05-15|A Kafka client for Erlang and Elixir|2xxxx|[![40658](https://img.shields.io/github/stars/G-Corp/kafe)](https://github.com/G-Corp/kafe)
@@ -52,8 +52,8 @@
 |38|[kafka_event_serializer](https://hex.pm/packages/kafka_event_serializer)|1.0.0|2018-11-04|Encode and decode events from Kafka|4xx|[![40666](https://img.shields.io/github/stars/quiqupltd/event_serializer)](https://github.com/quiqupltd/event_serializer)
 |39|[pulsarix](https://hex.pm/packages/pulsarix)|1.0.0|2025-10-30|A lightweight Kafka wrapper built on top of Brod,providing simple producer abstractions for Elixirapplications.|3xx|[![45853](https://img.shields.io/github/stars/GBMayombe/pulsarix)](https://github.com/GBMayombe/pulsarix)
 |40|[outboxer](https://hex.pm/packages/outboxer)|0.1.0|2026-11-14|Transactional outbox for Ecto (Postgres and SQLite) with ordered groups and pluggable relays for Kafka, SQS and Oban.|1xx|[![10579771](https://img.shields.io/github/stars/epinault/outboxer)](https://github.com/epinault/outboxer)
-|41|[grada](https://hex.pm/packages/grada)|0.2.3|2026-12-08|A simple and fast pure-Elixir Kafka client|8x|[![11698895](https://img.shields.io/github/stars/netkubes/grada)](https://github.com/netkubes/grada)
-|42|[altworx_acceptor_toolbox](https://hex.pm/packages/altworx_acceptor_toolbox)|0.3.0|2026-12-10|Acceptor Toolbox holds the infrastructure code Altworx acceptors have incommon, starting with sending messages to Kafka.|0|
+|41|[altworx_acceptor_toolbox](https://hex.pm/packages/altworx_acceptor_toolbox)|0.3.0|2026-12-10|Acceptor Toolbox holds the infrastructure code Altworx acceptors have incommon, starting with sending messages to Kafka.|1xx|
+|42|[grada](https://hex.pm/packages/grada)|0.2.3|2026-12-08|A simple and fast pure-Elixir Kafka client|9x|[![11698895](https://img.shields.io/github/stars/netkubes/grada)](https://github.com/netkubes/grada)
 # Gleam Kafka
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

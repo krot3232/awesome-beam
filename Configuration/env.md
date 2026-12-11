@@ -3,6 +3,7 @@
 |:-|-|-|-|:-|-|-
 |1|[stillir](https://hex.pm/packages/stillir)|1.1.0|2019-01-12|Read Unix env vars into application config|37xxxx|[![65001](https://img.shields.io/github/stars/heroku/stillir)](https://github.com/heroku/stillir)
 |2|[macula_envy](https://hex.pm/packages/macula_envy)|0.1.1|2025-12-24|Environment variable wrapper prefixing with application name|6xxx|[![41874](https://img.shields.io/github/stars/macula-io/macula-envy)](https://github.com/macula-io/macula-envy)
+|3|[envolve](https://hex.pm/packages/envolve)|1.0.0|2026-12-08|Typed environment variables and dotenv files for Pooka|1xx|[![11694682](https://img.shields.io/github/stars/peregrinefinch/envolve)](https://github.com/peregrinefinch/envolve)
 # Elixir env
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
