@@ -7,7 +7,7 @@
 |4|[roadrunner](https://hex.pm/packages/roadrunner)|0.17.0-rc.1|2026-11-25|Pure-Erlang HTTP/1.1, HTTP/2, HTTP/3, and WebSocket server. Beep beep.|1xxxx|[![3002014](https://img.shields.io/github/stars/arizona-framework/roadrunner)](https://github.com/arizona-framework/roadrunner)
 |5|[livery_grpc](https://hex.pm/packages/livery_grpc)|0.2.5|2026-11-14|gRPC for Erlang on the livery HTTP/2 stack: server and client|8xxx|[![4085806](https://img.shields.io/github/stars/benoitc/livery_grpc)](https://github.com/benoitc/livery_grpc)
 |6|[brunhilde](https://hex.pm/packages/brunhilde)|2.0.1|2022-10-25|Brunhilde is a minimal HTTP server.|7xxx|
-|7|[nhttp](https://hex.pm/packages/nhttp)|1.5.0|2026-12-01|HTTP/1.1, HTTP/2, and HTTP/3 server for Erlang/OTP 27+|6xxx|[![5094709](https://img.shields.io/github/stars/nomasystems/nhttp)](https://github.com/nomasystems/nhttp)
+|7|[nhttp](https://hex.pm/packages/nhttp)|2.0.0|2026-12-11|HTTP/1.1, HTTP/2, and HTTP/3 server for Erlang/OTP 27+|6xxx|[![5094709](https://img.shields.io/github/stars/nomasystems/nhttp)](https://github.com/nomasystems/nhttp)
 |8|[simple_bridge](https://hex.pm/packages/simple_bridge)|2.3.2|2026-07-27|Common Interface to Erlang HTTP Servers|6xxx|[![64214](https://img.shields.io/github/stars/nitrogen/simple_bridge)](https://github.com/nitrogen/simple_bridge)
 |9|[lmug](https://hex.pm/packages/lmug)|0.2.8|2024-02-18|LFE HTTP Server Abstraction and Web Application Middleware Infrastructure|3xxx|[![41566](https://img.shields.io/github/stars/lfe-mug/lmug)](https://github.com/lfe-mug/lmug)
 |10|[whitecap](https://hex.pm/packages/whitecap)|0.3.0|2026-12-09|High-Performance Erlang HTTP 1.1 Server|1xxx|[![2382463](https://img.shields.io/github/stars/lpgauth/whitecap)](https://github.com/lpgauth/whitecap)
@@ -18,7 +18,7 @@
 # Elixir HTTP server
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[bandit](https://hex.pm/packages/bandit)|1.15.0|2026-11-17|A pure-Elixir HTTP server built for Plug &amp; WebSock apps|2007xxxx|[![31175](https://img.shields.io/github/stars/mtrudel/bandit)](https://github.com/mtrudel/bandit)
+|1|[bandit](https://hex.pm/packages/bandit)|1.16.0|2026-12-11|A pure-Elixir HTTP server built for Plug &amp; WebSock apps|2007xxxx|[![31175](https://img.shields.io/github/stars/mtrudel/bandit)](https://github.com/mtrudel/bandit)
 |2|[bypass](https://hex.pm/packages/bypass)|2.1.0|2020-11-13|Bypass provides a quick way to create a custom plug that can be put in place instead of anactual HTTP server to return prebaked responses to client requests. This is helpful when youwant to create a mock HTTP server and test how your HTTP client handles different types ofserver responses.|1363xxxx|[![31998](https://img.shields.io/github/stars/PSPDFKit-labs/bypass)](https://github.com/PSPDFKit-labs/bypass)
 |3|[ace](https://hex.pm/packages/ace)|0.19.0|2020-11-21|HTTP web server and client, supports http1 and http2|215xxxx|[![1317](https://img.shields.io/github/stars/crowdhailer/ace)](https://github.com/crowdhailer/ace)
 |4|[plug_signature](https://hex.pm/packages/plug_signature)|0.11.0|2023-03-07|Server side implementation of IETF HTTP signature draft as a reusable Plug|75xxxx|[![45356](https://img.shields.io/github/stars/voltone/plug_signature)](https://github.com/voltone/plug_signature)
@@ -76,7 +76,7 @@
 |56|[frostlake](https://hex.pm/packages/frostlake)|0.2.0|2026-10-01|Zero-dependency Elixir driver for the Frostlake SQL engine, speaking its HTTP protocol against a running DatabaseHttpServer.|2xx|[![8288762](https://img.shields.io/github/stars/Frostlake-DB/frostlake-elixir)](https://github.com/Frostlake-DB/frostlake-elixir)
 |57|[elixir_server_core](https://hex.pm/packages/elixir_server_core)|0.1.1|2026-06-05|A minimal, forkable Elixir server with HTTP routing, background job queueing, and pluggable persistence.|2xx|[![3786207](https://img.shields.io/github/stars/DarynOngera/ElixirServerCore)](https://github.com/DarynOngera/ElixirServerCore)
 |58|[ex_kamailio](https://hex.pm/packages/ex_kamailio)|0.1.0|2026-10-27|Elixir integration for the Kamailio SIP server via the rtpengine WebSocket control protocol.|1xx|[![9736178](https://img.shields.io/github/stars/membraneframework/ex_kamailio)](https://github.com/membraneframework/ex_kamailio)
-|59|[skir_elixir_rpc](https://hex.pm/packages/skir_elixir_rpc)|1.0.0|2026-12-10|Full HTTP/2 and streaming SkirRPC server and client for Elixir|3x|[![11827430](https://img.shields.io/github/stars/gepheum/skir)](https://github.com/gepheum/skir)
+|59|[skir_elixir_rpc](https://hex.pm/packages/skir_elixir_rpc)|1.0.1|2026-12-11|Full HTTP/2 and streaming SkirRPC server and client for Elixir|3x|[![11827430](https://img.shields.io/github/stars/gepheum/skir)](https://github.com/gepheum/skir)
 # Gleam HTTP server
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -97,4 +97,4 @@
 |15|[roadrunner_gleam](https://hex.pm/packages/roadrunner_gleam)|0.2.1|2026-11-12|Run Gleam web apps on Roadrunner, the pure-Erlang HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server|3xx|[![10466530](https://img.shields.io/github/stars/arizona-framework/roadrunner_gleam)](https://github.com/arizona-framework/roadrunner_gleam)
 |16|[wisp_roadrunner](https://hex.pm/packages/wisp_roadrunner)|0.2.0|2026-11-12|Run Wisp apps on Roadrunner, the pure-Erlang HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server|2xx|[![10470699](https://img.shields.io/github/stars/arizona-framework/wisp_roadrunner)](https://github.com/arizona-framework/wisp_roadrunner)
 |17|[beap](https://hex.pm/packages/beap)|1.0.0|2026-10-27|A simple HTTP fileserver with upload support.|1xx|[![9731004](https://img.shields.io/github/stars/the-bea-project/beap)](https://github.com/the-bea-project/beap)
-|18|[skir_gleam_rpc](https://hex.pm/packages/skir_gleam_rpc)|1.0.1|2026-12-10|Full HTTP/2 streaming SkirRPC server and client for Gleam with zero third-party networking dependencies.|6x|[![11827431](https://img.shields.io/github/stars/gepheum/skir)](https://github.com/gepheum/skir)
+|18|[skir_gleam_rpc](https://hex.pm/packages/skir_gleam_rpc)|1.0.2|2026-12-11|Full HTTP/2 streaming SkirRPC server and client for Gleam with zero third-party networking dependencies.|6x|[![11827431](https://img.shields.io/github/stars/gepheum/skir)](https://github.com/gepheum/skir)

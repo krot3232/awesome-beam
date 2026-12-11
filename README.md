@@ -3,7 +3,7 @@
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
 |1|[cowboy](https://hex.pm/packages/cowboy)|2.22.0|2026-12-07|Small, fast, modern HTTP server.|15375xxxx|[![33105](https://img.shields.io/github/stars/ninenines/cowboy)](https://github.com/ninenines/cowboy)|erlang
-|2|[bandit](https://hex.pm/packages/bandit)|1.15.0|2026-11-17|A pure-Elixir HTTP server built for Plug &amp; WebSock apps|2007xxxx|[![31175](https://img.shields.io/github/stars/mtrudel/bandit)](https://github.com/mtrudel/bandit)|elixir
+|2|[bandit](https://hex.pm/packages/bandit)|1.16.0|2026-12-11|A pure-Elixir HTTP server built for Plug &amp; WebSock apps|2007xxxx|[![31175](https://img.shields.io/github/stars/mtrudel/bandit)](https://github.com/mtrudel/bandit)|elixir
 |3|[bypass](https://hex.pm/packages/bypass)|2.1.0|2020-11-13|Bypass provides a quick way to create a custom plug that can be put in place instead of anactual HTTP server to return prebaked responses to client requests. This is helpful when youwant to create a mock HTTP server and test how your HTTP client handles different types ofserver responses.|1363xxxx|[![31998](https://img.shields.io/github/stars/PSPDFKit-labs/bypass)](https://github.com/PSPDFKit-labs/bypass)|elixir
 |4|[ace](https://hex.pm/packages/ace)|0.19.0|2020-11-21|HTTP web server and client, supports http1 and http2|215xxxx|[![1317](https://img.shields.io/github/stars/crowdhailer/ace)](https://github.com/crowdhailer/ace)|elixir
 |5|[gleam_http](https://hex.pm/packages/gleam_http)|4.5.0|2026-10-09|Types and functions for Gleam HTTP clients and servers|85xxxx|[![38377](https://img.shields.io/github/stars/gleam-lang/http)](https://github.com/gleam-lang/http)|gleam
@@ -62,7 +62,7 @@
 ## WebSocket
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[websock](https://hex.pm/packages/websock)|0.5.3|2023-08-15|A specification for WebSocket connections|4242xxxx|[![67126](https://img.shields.io/github/stars/phoenixframework/websock)](https://github.com/phoenixframework/websock)|elixir
+|1|[websock](https://hex.pm/packages/websock)|0.5.4|2026-12-11|A specification for WebSocket connections|4242xxxx|[![67126](https://img.shields.io/github/stars/phoenixframework/websock)](https://github.com/phoenixframework/websock)|elixir
 |2|[mint_web_socket](https://hex.pm/packages/mint_web_socket)|1.0.6|2026-08-12|HTTP/1 and HTTP/2 WebSocket support for Mint|295xxxx|[![42651](https://img.shields.io/github/stars/elixir-mint/mint_web_socket)](https://github.com/elixir-mint/mint_web_socket)|elixir
 |3|[absinthe_graphql_ws](https://hex.pm/packages/absinthe_graphql_ws)|0.3.6|2022-07-29|Add graphql-ws websocket transport for Absinthe|181xxxx|[![64](https://img.shields.io/github/stars/geometerio/absinthe_graphql_ws)](https://github.com/geometerio/absinthe_graphql_ws)|elixir
 |4|[gramps](https://hex.pm/packages/gramps)|6.0.1|2026-04-18|A Gleam HTTP and WebSocket helper library|46xxxx|[![39073](https://img.shields.io/github/stars/rawhat/gramps)](https://github.com/rawhat/gramps)|gleam
@@ -410,7 +410,7 @@
 |4|[req_llm](https://hex.pm/packages/req_llm)|1.32.0|2026-12-05|Composable Elixir library for LLM interactions built on Req &amp; Finch|107xxxx|[![63208](https://img.shields.io/github/stars/agentjido/req_llm)](https://github.com/agentjido/req_llm)|elixir
 |5|[nakai](https://hex.pm/packages/nakai)|1.1.2|2025-06-22|HTML generation for Gleam, on the server or anywhere else|2xxxx|[![43167](https://img.shields.io/github/stars/aslilac/nakai)](https://github.com/aslilac/nakai)|gleam
 |6|[assemblyai](https://hex.pm/packages/assemblyai)|1.0.0|2026-02-25|API client for assembly.ai API.|4xxx|[![7663](https://img.shields.io/github/stars/iindyverse/assemblyai)](https://github.com/iindyverse/assemblyai)|gleam
-|7|[fabric](https://hex.pm/packages/fabric)|0.9.0|2026-12-10|A bounded, typed LLM agent runtime for Gleam: typed tools, an explicit policy gate, a pure controller, and a thin OTP runner with cancellation.|3xxx|[![9714175](https://img.shields.io/github/stars/gleam-dream/fabric)](https://github.com/gleam-dream/fabric)|gleam
+|7|[fabric](https://hex.pm/packages/fabric)|0.10.0|2026-12-11|A bounded, typed LLM agent runtime for Gleam: typed tools, an explicit policy gate, a pure controller, and a thin OTP runner with cancellation.|3xxx|[![9714175](https://img.shields.io/github/stars/gleam-dream/fabric)](https://github.com/gleam-dream/fabric)|gleam
 |8|[erlangchain](https://hex.pm/packages/erlangchain)|4.2.4|2026-10-03|Minimal LLM and image-generation client with datasource support|1xxx|[![3700011](https://img.shields.io/github/stars/abhavk/erlangchain)](https://github.com/abhavk/erlangchain)|erlang
 |9|[hayata](https://hex.pm/packages/hayata)|2.3.0|2026-12-04|An Erlang/OTP framework for building AI agents.|1xxx|[![9487442](https://img.shields.io/github/stars/zgbjgg/hayata)](https://github.com/zgbjgg/hayata)|erlang
 ## NLP
