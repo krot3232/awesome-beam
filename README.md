@@ -14,10 +14,10 @@
 ## HTTP client
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[hackney](https://hex.pm/packages/hackney)|4.12.5|2026-11-30|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17622xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)|erlang
+|1|[hackney](https://hex.pm/packages/hackney)|4.13.1|2026-12-12|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17622xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)|erlang
 |2|[httpoison](https://hex.pm/packages/httpoison)|3.0.1|2026-11-12|Yet Another HTTP client for Elixir powered by hackney|13463xxxx|[![39775](https://img.shields.io/github/stars/edgurgel/httpoison)](https://github.com/edgurgel/httpoison)|elixir
 |3|[tesla](https://hex.pm/packages/tesla)|1.23.0|2026-11-08|HTTP client library, with support for middleware and multiple adapters.|7661xxxx|[![65658](https://img.shields.io/github/stars/elixir-tesla/tesla)](https://github.com/elixir-tesla/tesla)|elixir
-|4|[mint](https://hex.pm/packages/mint)|1.11.0|2026-12-10|Small and composable HTTP client.|7316xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)|elixir
+|4|[mint](https://hex.pm/packages/mint)|1.12.0|2026-12-12|Small and composable HTTP client.|7316xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)|elixir
 |5|[ibrowse](https://hex.pm/packages/ibrowse)|4.5.0|2026-05-01|Erlang HTTP client application|5625xxxx|[![39902](https://img.shields.io/github/stars/cmullaparthi/ibrowse)](https://github.com/cmullaparthi/ibrowse)|erlang
 |6|[grpc_gun](https://hex.pm/packages/grpc_gun)|2.0.1|2022-07-27|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|5582xxxx|[![39191](https://img.shields.io/github/stars/elixir-grpc/gun)](https://github.com/elixir-grpc/gun)|erlang
 |7|[gleam_httpc](https://hex.pm/packages/gleam_httpc)|5.1.0|2026-12-06|Gleam bindings to Erlang&#039;s built in HTTP client, httpc|39xxxx|[![38378](https://img.shields.io/github/stars/gleam-lang/httpc)](https://github.com/gleam-lang/httpc)|gleam
@@ -66,7 +66,7 @@
 |2|[mint_web_socket](https://hex.pm/packages/mint_web_socket)|1.0.6|2026-08-12|HTTP/1 and HTTP/2 WebSocket support for Mint|296xxxx|[![42651](https://img.shields.io/github/stars/elixir-mint/mint_web_socket)](https://github.com/elixir-mint/mint_web_socket)|elixir
 |3|[absinthe_graphql_ws](https://hex.pm/packages/absinthe_graphql_ws)|0.3.6|2022-07-29|Add graphql-ws websocket transport for Absinthe|181xxxx|[![64](https://img.shields.io/github/stars/geometerio/absinthe_graphql_ws)](https://github.com/geometerio/absinthe_graphql_ws)|elixir
 |4|[gramps](https://hex.pm/packages/gramps)|6.0.1|2026-04-18|A Gleam HTTP and WebSocket helper library|46xxxx|[![39073](https://img.shields.io/github/stars/rawhat/gramps)](https://github.com/rawhat/gramps)|gleam
-|5|[erlang_ws](https://hex.pm/packages/erlang_ws)|0.5.0|2026-08-10|WebSocket protocol library for Erlang (RFC 6455 / RFC 8441 / RFC 9220)|2xxxx|[![35211](https://img.shields.io/github/stars/benoitc/erlang_ws)](https://github.com/benoitc/erlang_ws)|erlang
+|5|[erlang_ws](https://hex.pm/packages/erlang_ws)|0.6.0|2026-12-12|WebSocket protocol library for Erlang (RFC 6455 / RFC 8441 / RFC 9220)|2xxxx|[![35211](https://img.shields.io/github/stars/benoitc/erlang_ws)](https://github.com/benoitc/erlang_ws)|erlang
 |6|[websocks](https://hex.pm/packages/websocks)|4.0.1|2026-07-29|🧦 WebSocket protocol in Gleam|2xxxx|[![67136](https://img.shields.io/github/stars/vshakitskiy/websocks)](https://github.com/vshakitskiy/websocks)|gleam
 |7|[elli_websocket](https://hex.pm/packages/elli_websocket)|0.1.1|2018-10-24|Elli WebSocket Handler.|1xxxx|[![34937](https://img.shields.io/github/stars/elli-lib/elli_websocket)](https://github.com/elli-lib/elli_websocket)|erlang
 |8|[elli_ws_undertone](https://hex.pm/packages/elli_ws_undertone)|0.1.2|2021-07-10|Elli WebSocket Handler.|9xxx|[![34938](https://img.shields.io/github/stars/ut-proj/elli_websocket)](https://github.com/ut-proj/elli_websocket)|erlang
@@ -78,8 +78,9 @@
 |2|[grpc_mock](https://hex.pm/packages/grpc_mock)|0.3.0|2018-12-20|GrpcMock is mocking library for [Elixir gRPC implementation](https://github.com/tony612/grpc-elixir).It provides seamless mock creation based on pb.ex definition andusual mocking &quot;expect&quot; - &quot;verify&quot; mechanisms.|83xxxx|[![39193](https://img.shields.io/github/stars/renderedtext/grpc-mock)](https://github.com/renderedtext/grpc-mock)|elixir
 |3|[grpc_fresha](https://hex.pm/packages/grpc_fresha)|0.6.7|2025-07-28|The Elixir implementation of gRPC|60xxxx|[![39190](https://img.shields.io/github/stars/surgeventures/grpc)](https://github.com/surgeventures/grpc)|elixir
 |4|[grpc_core](https://hex.pm/packages/grpc_core)|1.1.0|2026-11-13|Core gRPC types, codecs, and utilities for Elixir|42xxxx||elixir
-|5|[grpc_update](https://hex.pm/packages/grpc_update)|2.0.0|2022-06-22|The Elixir implementation of gRPC|7xx||erlang
-|6|[roadrunner_grpc_protobuf](https://hex.pm/packages/roadrunner_grpc_protobuf)|0.1.0-rc.1|2026-11-25|Protocol Buffers for Roadrunner&#039;s gRPC, with gpb.|1xx|[![11095284](https://img.shields.io/github/stars/arizona-framework/roadrunner_grpc_protobuf)](https://github.com/arizona-framework/roadrunner_grpc_protobuf)|erlang
+|5|[skir_client](https://hex.pm/packages/skir_client)|1.0.14|2026-12-12|Gleam runtime for Skir — schema language, JSON &amp; binary serialization, tagged unions, and HTTP RPCs as an alternative to Protocol Buffers and gRPC across 20 languages.|1xxx|[![64349](https://img.shields.io/github/stars/gepheum/skir)](https://github.com/gepheum/skir)|gleam
+|6|[grpc_update](https://hex.pm/packages/grpc_update)|2.0.0|2022-06-22|The Elixir implementation of gRPC|7xx||erlang
+|7|[roadrunner_grpc_protobuf](https://hex.pm/packages/roadrunner_grpc_protobuf)|0.1.0-rc.1|2026-11-25|Protocol Buffers for Roadrunner&#039;s gRPC, with gpb.|1xx|[![11095284](https://img.shields.io/github/stars/arizona-framework/roadrunner_grpc_protobuf)](https://github.com/arizona-framework/roadrunner_grpc_protobuf)|erlang
 ## DNS
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
@@ -253,7 +254,7 @@
 |5|[nova](https://hex.pm/packages/nova)|0.19.0|2026-12-04|Web framework for the BEAM: Erlang, Elixir and LFE|9xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)|erlang
 |6|[nitro](https://hex.pm/packages/nitro)|11.4.16|2026-05-18|NITRO Nitrogen Web Framework|6xxxx|[![43586](https://img.shields.io/github/stars/synrc/nitro)](https://github.com/synrc/nitro)|erlang
 |7|[arctic](https://hex.pm/packages/arctic)|11.0.10|2025-07-16|A friendly web framework for fast response times and a lightweight or serverless backend, written in Gleam!|3xxxx|[![7474](https://img.shields.io/github/stars/RyanBrewer317/arctic)](https://github.com/RyanBrewer317/arctic)|gleam
-|8|[livery](https://hex.pm/packages/livery)|0.16.0|2026-12-01|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|2xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)|erlang
+|8|[livery](https://hex.pm/packages/livery)|0.16.1|2026-12-12|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|2xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)|erlang
 |9|[glen](https://hex.pm/packages/glen)|2.2.3|2025-06-30|A peaceful web framework that targets JS.|1xxxx|[![38466](https://img.shields.io/github/stars/MystPi/glen)](https://github.com/MystPi/glen)|gleam
 # [Concurrency and Distributed Systems](./Concurrency_and_Distributed_Systems)
 ## pool
@@ -427,7 +428,7 @@
 |3|[hermes_mcp](https://hex.pm/packages/hermes_mcp)|0.14.1|2025-08-14|Model Context Protocol (MCP) implementation in Elixir with Phoenix integration|24xxxx|[![39515](https://img.shields.io/github/stars/cloudwalk/hermes-mcp)](https://github.com/cloudwalk/hermes-mcp)|elixir
 |4|[aide](https://hex.pm/packages/aide)|0.7.1|2026-02-23|Build Model Context Protocol (MCP) Servers (clients coming soon).|20xxxx|[![1468](https://img.shields.io/github/stars/crowdhailer/aide)](https://github.com/crowdhailer/aide)|gleam
 |5|[aide_generator](https://hex.pm/packages/aide_generator)|0.4.1|2026-02-23|Generate encoders and decoders for MCP tools |11xxxx|[![1469](https://img.shields.io/github/stars/crowdhailer/aide_generator)](https://github.com/crowdhailer/aide_generator)|gleam
-|6|[barrel_mcp](https://hex.pm/packages/barrel_mcp)|4.9.0|2026-11-30|MCP Protocol Library for Erlang|2xxxx|[![3243364](https://img.shields.io/github/stars/barrel-platform/barrel_mcp)](https://github.com/barrel-platform/barrel_mcp)|erlang
+|6|[barrel_mcp](https://hex.pm/packages/barrel_mcp)|4.9.1|2026-12-12|MCP Protocol Library for Erlang|2xxxx|[![3243364](https://img.shields.io/github/stars/barrel-platform/barrel_mcp)](https://github.com/barrel-platform/barrel_mcp)|erlang
 |7|[mcp_client](https://hex.pm/packages/mcp_client)|0.1.0|2026-04-23|MCP (Model Context Protocol) client for Gleam — connect to any MCP server via JSON-RPC 2.0 over STDIO|5xxx|[![42210](https://img.shields.io/github/stars/manelsen/mcp_client)](https://github.com/manelsen/mcp_client)|gleam
 |8|[erlmcp](https://hex.pm/packages/erlmcp)|0.5.1|2026-05-21|Erlang Model Context Protocol (MCP) SDK|8xx||erlang
 |9|[erlang_wasm_tools](https://hex.pm/packages/erlang_wasm_tools)|0.3.0|2026-12-04|Load WebAssembly components and call them as tools from Erlang, Elixir and MCP|3xx|[![11317228](https://img.shields.io/github/stars/benoitc/erlang_wasm_tools)](https://github.com/benoitc/erlang_wasm_tools)|erlang
