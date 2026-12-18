@@ -1,7 +1,7 @@
 # Erlang MQTT
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[emqtt](https://hex.pm/packages/emqtt)|1.16.2|2026-11-17|Erlang MQTT v5.0 Client|77xxxx|[![35024](https://img.shields.io/github/stars/emqx/emqtt)](https://github.com/emqx/emqtt)
+|1|[emqtt](https://hex.pm/packages/emqtt)|1.16.2|2026-11-17|Erlang MQTT v5.0 Client|78xxxx|[![35024](https://img.shields.io/github/stars/emqx/emqtt)](https://github.com/emqx/emqtt)
 |2|[mqtree](https://hex.pm/packages/mqtree)|1.0.20|2026-03-25|Index tree for MQTT topic filters|20xxxx|[![42997](https://img.shields.io/github/stars/processone/mqtree)](https://github.com/processone/mqtree)
 |3|[mqtt_packet_map](https://hex.pm/packages/mqtt_packet_map)|1.3.1|2026-07-10|MQTT v5 packet encoder and decoder|8xxxx|[![43003](https://img.shields.io/github/stars/zotonic/mqtt_packet_map)](https://github.com/zotonic/mqtt_packet_map)
 |4|[mqtt_sessions](https://hex.pm/packages/mqtt_sessions)|2.8.0|2026-07-10|MQTT v5 Sessions Manager|7xxxx|[![43004](https://img.shields.io/github/stars/zotonic/mqtt_sessions)](https://github.com/zotonic/mqtt_sessions)
@@ -13,7 +13,7 @@
 |10|[zotonic_mod_fileuploader](https://hex.pm/packages/zotonic_mod_fileuploader)|1.0.0-rc.17|2026-03-30|Upload files via MQTT|6xxx|[![67708](https://img.shields.io/github/stars/zotonic/zotonic)](https://github.com/zotonic/zotonic)
 |11|[zotonic_listen_mqtt](https://hex.pm/packages/zotonic_listen_mqtt)|1.0.0-rc.17|2026-03-30|Zotonic MQTT Listener|6xxx|[![67670](https://img.shields.io/github/stars/zotonic/zotonic)](https://github.com/zotonic/zotonic)
 |12|[mqtt_client](https://hex.pm/packages/mqtt_client)|1.0.5|2020-06-29|The MQTT client is written in Erlang and allows to connect to MQTT server and send/receive messages according to MQTT messaging protocol version 3.1.1|4xx|[![43001](https://img.shields.io/github/stars/alekras/mqtt_client)](https://github.com/alekras/mqtt_client)
-|13|[weida_mqtt](https://hex.pm/packages/weida_mqtt)|0.1.0-alpha.21|2026-12-08|MQTT 5 for Erlang and Elixir: a NIF over libweida_mqtt, the C ABI of weida&#039;s MQTT 5.0 client|7x|
+|13|[weida_mqtt](https://hex.pm/packages/weida_mqtt)|0.1.0-alpha.21|2026-12-08|MQTT 5 for Erlang and Elixir: a NIF over libweida_mqtt, the C ABI of weida&#039;s MQTT 5.0 client|9x|
 # Elixir MQTT
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -34,22 +34,22 @@
 |15|[control_packet](https://hex.pm/packages/control_packet)|1.1.1|2024-07-29|MQTT 5 packet decoder and encoder|1xxx|[![33004](https://img.shields.io/github/stars/TimisRobert/control_packet)](https://github.com/TimisRobert/control_packet)
 |16|[vmq_commons_fb](https://hex.pm/packages/vmq_commons_fb)|1.0.2|2017-11-02|OBSOLETE commons for MQTT|9xx|
 |17|[starflare_client](https://hex.pm/packages/starflare_client)|0.2.1|2024-07-29|MQTT 5 client|8xx|[![64898](https://img.shields.io/github/stars/TimisRobert/starflare_client)](https://github.com/TimisRobert/starflare_client)
-|18|[stem_mqtt](https://hex.pm/packages/stem_mqtt)|0.9.0|2026-11-14|MQTT 3.1.1/5.0 client and embeddable broker for Elixir and Erlang, in Rust (precompiled NIF)|6xx|[![10329339](https://img.shields.io/github/stars/sorinirimies/stem-mqtt)](https://github.com/sorinirimies/stem-mqtt)
-|19|[conduit_mqtt](https://hex.pm/packages/conduit_mqtt)|0.1.0|2018-10-29|MQTT adapter for Conduit.|5xx|[![32889](https://img.shields.io/github/stars/conduitframework/conduit_mqtt)](https://github.com/conduitframework/conduit_mqtt)
-|20|[mqtt_app](https://hex.pm/packages/mqtt_app)|0.1.2|2025-11-10|MQTT packet encoder/decoder|4xx|[![42999](https://img.shields.io/github/stars/Pepethefrogger/elixir_mqtt)](https://github.com/Pepethefrogger/elixir_mqtt)
-|21|[off_broadway_mqtt](https://hex.pm/packages/off_broadway_mqtt)|0.1.0|2019-06-03|A MQTT connector for Broadway|4xx|
-|22|[ex_mqtt_uv](https://hex.pm/packages/ex_mqtt_uv)|0.1.4|2026-12-10|Pure Elixir MQTT 3.1.1 and MQTT 5.0 client library supporting mqtt://, mqtts://, ws://, and wss:// with :telemetry instrumentation.|3xx|[![11318511](https://img.shields.io/github/stars/Ultraluv/ex_mqtt_uv)](https://github.com/Ultraluv/ex_mqtt_uv)
+|18|[stem_mqtt](https://hex.pm/packages/stem_mqtt)|0.9.0|2026-11-14|MQTT 3.1.1/5.0 client and embeddable broker for Elixir and Erlang, in Rust (precompiled NIF)|7xx|[![10329339](https://img.shields.io/github/stars/sorinirimies/stem-mqtt)](https://github.com/sorinirimies/stem-mqtt)
+|19|[conduit_mqtt](https://hex.pm/packages/conduit_mqtt)|0.1.0|2018-10-29|MQTT adapter for Conduit.|6xx|[![32889](https://img.shields.io/github/stars/conduitframework/conduit_mqtt)](https://github.com/conduitframework/conduit_mqtt)
+|20|[ex_mqtt_uv](https://hex.pm/packages/ex_mqtt_uv)|0.1.5|2026-12-14|Pure Elixir MQTT 3.1.1 and MQTT 5.0 client library supporting mqtt://, mqtts://, ws://, and wss:// with :telemetry instrumentation.|5xx|[![11318511](https://img.shields.io/github/stars/Ultraluv/ex_mqtt_uv)](https://github.com/Ultraluv/ex_mqtt_uv)
+|21|[mqtt_app](https://hex.pm/packages/mqtt_app)|0.1.2|2025-11-10|MQTT packet encoder/decoder|5xx|[![42999](https://img.shields.io/github/stars/Pepethefrogger/elixir_mqtt)](https://github.com/Pepethefrogger/elixir_mqtt)
+|22|[off_broadway_mqtt](https://hex.pm/packages/off_broadway_mqtt)|0.1.0|2019-06-03|A MQTT connector for Broadway|4xx|
 |23|[simple_mqtt](https://hex.pm/packages/simple_mqtt)|0.1.0|2021-01-02|A basic, single node pub-sub implementation where publishers and subscribers use topics and topics filters compatible with MQTT.|3xx|[![64246](https://img.shields.io/github/stars/kmiecikt/simple_mqtt)](https://github.com/kmiecikt/simple_mqtt)
 |24|[graviton_mq_mqtt](https://hex.pm/packages/graviton_mq_mqtt)|0.3.0|2026-11-08|Bounded, pure MQTT 5.0 codecs for GravitonMQ|3xx|[![9854105](https://img.shields.io/github/stars/gsmlg-dev/graviton_mq)](https://github.com/gsmlg-dev/graviton_mq)
-|25|[nipper](https://hex.pm/packages/nipper)|0.1.0|2025-08-13|Lightweight, embeddable MQTT broker for BEAM-based edge applications|2xx|
-|26|[graviton_mq_client](https://hex.pm/packages/graviton_mq_client)|0.3.0|2026-11-08|Independent AMQP 1.0 and MQTT 5.0 network clients for GravitonMQ|2xx|[![9854103](https://img.shields.io/github/stars/gsmlg-dev/graviton_mq)](https://github.com/gsmlg-dev/graviton_mq)
-|27|[graviton_mq](https://hex.pm/packages/graviton_mq)|0.3.0|2026-11-08|Embeddable GravitonMQ foundation with bounded AMQP 1.0 and MQTT codecs|2xx|[![9854101](https://img.shields.io/github/stars/gsmlg-dev/graviton_mq)](https://github.com/gsmlg-dev/graviton_mq)
+|25|[graviton_mq_client](https://hex.pm/packages/graviton_mq_client)|0.3.0|2026-11-08|Independent AMQP 1.0 and MQTT 5.0 network clients for GravitonMQ|3xx|[![9854103](https://img.shields.io/github/stars/gsmlg-dev/graviton_mq)](https://github.com/gsmlg-dev/graviton_mq)
+|26|[graviton_mq](https://hex.pm/packages/graviton_mq)|0.3.0|2026-11-08|Embeddable GravitonMQ foundation with bounded AMQP 1.0 and MQTT codecs|3xx|[![9854101](https://img.shields.io/github/stars/gsmlg-dev/graviton_mq)](https://github.com/gsmlg-dev/graviton_mq)
+|27|[nipper](https://hex.pm/packages/nipper)|0.1.0|2025-08-13|Lightweight, embeddable MQTT broker for BEAM-based edge applications|2xx|
 # Gleam MQTT
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
 |1|[spoke_packet](https://hex.pm/packages/spoke_packet)|1.0.1|2025-08-03|Encode and decode MQTT 3.1.1 packets to/from binary data.|1xxx|[![64765](https://img.shields.io/github/stars/sbergen/spoke)](https://github.com/sbergen/spoke)
 |2|[spoke_core](https://hex.pm/packages/spoke_core)|1.0.1|2026-01-04|Purely functional core logic for an MQTT 3.1.1 client, using drift.|9xx|[![64761](https://img.shields.io/github/stars/sbergen/spoke)](https://github.com/sbergen/spoke)
-|3|[spoke_mqtt_actor](https://hex.pm/packages/spoke_mqtt_actor)|1.1.1|2025-08-03|A Gleam MQTT 3.1.1 client for the Erlang runtime.|8xx|[![64763](https://img.shields.io/github/stars/sbergen/spoke)](https://github.com/sbergen/spoke)
+|3|[spoke_mqtt_actor](https://hex.pm/packages/spoke_mqtt_actor)|1.1.1|2025-08-03|A Gleam MQTT 3.1.1 client for the Erlang runtime.|9xx|[![64763](https://img.shields.io/github/stars/sbergen/spoke)](https://github.com/sbergen/spoke)
 |4|[spoke_mqtt](https://hex.pm/packages/spoke_mqtt)|1.0.0|2025-07-20|Types and functions for MQTT 3.1.1 clients.|8xx|[![64762](https://img.shields.io/github/stars/sbergen/spoke)](https://github.com/sbergen/spoke)
 |5|[spoke_tcp](https://hex.pm/packages/spoke_tcp)|2.0.0|2025-07-20|A TCP transport channel for the spoke MQTT client.|7xx|[![64766](https://img.shields.io/github/stars/sbergen/spoke)](https://github.com/sbergen/spoke)
 |6|[spoke](https://hex.pm/packages/spoke)|1.0.2|2025-12-07|A Gleam MQTT 3.1.1 client for the Erlang runtime.|6xx|[![64760](https://img.shields.io/github/stars/sbergen/spoke)](https://github.com/sbergen/spoke)
