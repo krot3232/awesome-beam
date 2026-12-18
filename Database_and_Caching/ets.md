@@ -1,24 +1,24 @@
 # Erlang ETS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[shards](https://hex.pm/packages/shards)|1.1.1|2024-05-25|Erlang/Elixir library for partitioned or sharded ETS tables.|479xxxx|[![64050](https://img.shields.io/github/stars/cabol/shards)](https://github.com/cabol/shards)
+|1|[shards](https://hex.pm/packages/shards)|1.1.1|2024-05-25|Erlang/Elixir library for partitioned or sharded ETS tables.|480xxxx|[![64050](https://img.shields.io/github/stars/cabol/shards)](https://github.com/cabol/shards)
 |2|[match_trie](https://hex.pm/packages/match_trie)|1.0.0|2026-03-13|MQTT-style topic matching trie using ETS|9xxx|[![42120](https://img.shields.io/github/stars/barrel-db/match_trie)](https://github.com/barrel-db/match_trie)
 |3|[erlpool](https://hex.pm/packages/erlpool)|1.4.5|2025-03-04|Erlang round-robin load balancer for Erlang processes based on ETS|6xxx|[![35277](https://img.shields.io/github/stars/silviucpp/erlpool)](https://github.com/silviucpp/erlpool)
-|4|[ecache](https://hex.pm/packages/ecache)|2.14.4|2026-04-17|ecache - Erlang ETS Based Cache|4xxx|[![34286](https://img.shields.io/github/stars/Ledest/ecache)](https://github.com/Ledest/ecache)
+|4|[ecache](https://hex.pm/packages/ecache)|2.14.4|2026-04-17|ecache - Erlang ETS Based Cache|5xxx|[![34286](https://img.shields.io/github/stars/Ledest/ecache)](https://github.com/Ledest/ecache)
 |5|[http_cache_store_memory](https://hex.pm/packages/http_cache_store_memory)|1.0.1|2026-05-17|A store for http_cache that uses ETS for in-memory caching|4xxx|[![39751](https://img.shields.io/github/stars/tanguilp/http_cache_store_memory)](https://github.com/tanguilp/http_cache_store_memory)
 |6|[etsmgr](https://hex.pm/packages/etsmgr)|0.4.0|2025-11-22|ETS Table Manager|2xxx|[![35451](https://img.shields.io/github/stars/fredyouhanaie/etsmgr)](https://github.com/fredyouhanaie/etsmgr)
 |7|[lpr](https://hex.pm/packages/lpr)|0.1.2|2019-11-14|An ETS-backed process registry with an API that&#039;s a subset of ostinelli/syn|1xxx|[![41755](https://img.shields.io/github/stars/marianoguerra/lpr)](https://github.com/marianoguerra/lpr)
 |8|[ets_cas](https://hex.pm/packages/ets_cas)|0.1.1|2017-10-12|handle CAS semantic to ETS on different OTP version|9xx|
 |9|[keep](https://hex.pm/packages/keep)|0.1.0|2024-12-07|An easy KV wrapper for ETS|4xx|
-|10|[gnomon](https://hex.pm/packages/gnomon)|1.0.1|2026-10-29|HTTP Date header value served from a persistent term instead of an ETS table|3xx|[![9418111](https://img.shields.io/github/stars/ninefx/gnomon)](https://github.com/ninefx/gnomon)
+|10|[gnomon](https://hex.pm/packages/gnomon)|1.0.1|2026-10-29|HTTP Date header value served from a persistent term instead of an ETS table|4xx|[![9418111](https://img.shields.io/github/stars/ninefx/gnomon)](https://github.com/ninefx/gnomon)
 |11|[kura_ets](https://hex.pm/packages/kura_ets)|0.0.1|2026-07-17|ETS backend for kura|2xx|[![5556378](https://img.shields.io/github/stars/longlene/kura_ets)](https://github.com/longlene/kura_ets)
 # Elixir ETS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[memoize](https://hex.pm/packages/memoize)|1.4.5|2026-04-04|A method caching macro for elixir using CAS on ETS|2474xxxx|[![42465](https://img.shields.io/github/stars/melpon/memoize)](https://github.com/melpon/memoize)
-|2|[eternal](https://hex.pm/packages/eternal)|1.2.2|2020-12-02|Make your ETS tables live forever|2148xxxx|[![35406](https://img.shields.io/github/stars/whitfin/eternal)](https://github.com/whitfin/eternal)
+|1|[memoize](https://hex.pm/packages/memoize)|1.4.5|2026-04-04|A method caching macro for elixir using CAS on ETS|2475xxxx|[![42465](https://img.shields.io/github/stars/melpon/memoize)](https://github.com/melpon/memoize)
+|2|[eternal](https://hex.pm/packages/eternal)|1.2.2|2020-12-02|Make your ETS tables live forever|2150xxxx|[![35406](https://img.shields.io/github/stars/whitfin/eternal)](https://github.com/whitfin/eternal)
 |3|[con_cache](https://hex.pm/packages/con_cache)|1.1.1|2025-01-30|ETS based key-value storage with support for row-level isolated writes,  TTL auto-purge, and modification callbacks.|529xxxx|[![32862](https://img.shields.io/github/stars/sasa1977/con_cache)](https://github.com/sasa1977/con_cache)
-|4|[semaphore](https://hex.pm/packages/semaphore)|1.3.0|2022-09-17|Fast semaphore using ETS.|239xxxx|[![63926](https://img.shields.io/github/stars/discordapp/semaphore)](https://github.com/discordapp/semaphore)
+|4|[semaphore](https://hex.pm/packages/semaphore)|1.3.0|2022-09-17|Fast semaphore using ETS.|240xxxx|[![63926](https://img.shields.io/github/stars/discordapp/semaphore)](https://github.com/discordapp/semaphore)
 |5|[event_bus](https://hex.pm/packages/event_bus)|1.7.0|2022-01-02|Traceable, extendable and minimalist event bus implementation for Elixirwith built-in event store and event watcher based on ETS|65xxxx|[![35486](https://img.shields.io/github/stars/otobus/event_bus)](https://github.com/otobus/event_bus)
 |6|[ets_owner](https://hex.pm/packages/ets_owner)|1.0.0|2019-05-25|A simple GenServer that owns your ETS tables and won&#039;t die, even if you do.|49xxxx|[![35453](https://img.shields.io/github/stars/meyercm/ets_owner)](https://github.com/meyercm/ets_owner)
 |7|[partitioned_buffer](https://hex.pm/packages/partitioned_buffer)|0.4.4|2026-10-02|ETS-based partitioned buffer for high-throughput data processing|34xxxx|[![44502](https://img.shields.io/github/stars/appcues/partitioned_buffer)](https://github.com/appcues/partitioned_buffer)
@@ -29,8 +29,8 @@
 |12|[logflare_etso](https://hex.pm/packages/logflare_etso)|1.1.2|2023-08-01|A forked ETS adapter for Ecto|16xxxx|[![41622](https://img.shields.io/github/stars/evadne/etso)](https://github.com/evadne/etso)
 |13|[quantum_storage_persisten t_ets ](https://hex.pm/packages/quantum_storage_persistent_ets)|1.0.0|2020-06-11|Quantum Storage Adapter based on Persistent ETS|14xxxx|[![45974](https://img.shields.io/github/stars/quantum-elixir/quantum-storage-persistent-ets)](https://github.com/quantum-elixir/quantum-storage-persistent-ets)
 |14|[lru_cache](https://hex.pm/packages/lru_cache)|0.1.3|2018-02-21|ETS-based LRU Cache|11xxxx|[![41759](https://img.shields.io/github/stars/arago/lru_cache)](https://github.com/arago/lru_cache)
-|15|[stash](https://hex.pm/packages/stash)|2.0.0|2026-01-04|Simple ETS backed key/value store for Elixir|5xxxx|[![64916](https://img.shields.io/github/stars/whitfin/stash)](https://github.com/whitfin/stash)
-|16|[tidefall](https://hex.pm/packages/tidefall)|1.0.0|2026-08-07|ETS-based buffer for high-throughput writes and batch processing|5xxxx|[![4093798](https://img.shields.io/github/stars/cabol/tidefall)](https://github.com/cabol/tidefall)
+|15|[tidefall](https://hex.pm/packages/tidefall)|1.0.0|2026-08-07|ETS-based buffer for high-throughput writes and batch processing|5xxxx|[![4093798](https://img.shields.io/github/stars/cabol/tidefall)](https://github.com/cabol/tidefall)
+|16|[stash](https://hex.pm/packages/stash)|2.0.0|2026-01-04|Simple ETS backed key/value store for Elixir|5xxxx|[![64916](https://img.shields.io/github/stars/whitfin/stash)](https://github.com/whitfin/stash)
 |17|[foretoken](https://hex.pm/packages/foretoken)|0.4.0|2026-07-18|An ETS-based implementation of the token bucket algorithm|3xxxx|
 |18|[cms](https://hex.pm/packages/cms)|0.11.1|2023-03-11|For fetching data from any headless CMS with an ETS cache for lightning fast response times.|2xxxx|[![32672](https://img.shields.io/github/stars/balexand/cms)](https://github.com/balexand/cms)
 |19|[vettore](https://hex.pm/packages/vettore)|0.3.8|2026-12-12|Adaptive vector search for Elixir with ETS storage and native acceleration|1xxxx|[![66859](https://img.shields.io/github/stars/elchemista/vettore)](https://github.com/elchemista/vettore)
@@ -43,8 +43,8 @@
 |26|[ets_helper](https://hex.pm/packages/ets_helper)|0.1.0|2017-09-18|ETS Wrapper to help in your Elixir projects.|3xxx|[![35446](https://img.shields.io/github/stars/mendrugory/ets_helper)](https://github.com/mendrugory/ets_helper)
 |27|[fakeredis](https://hex.pm/packages/fakeredis)|0.2.1|2020-04-26|FakeRedis recreates the Redis API using only native Erlang/Elixir features,especially ETS.|2xxx|[![37243](https://img.shields.io/github/stars/roryqueue/fakeredis)](https://github.com/roryqueue/fakeredis)
 |28|[ets_lock](https://hex.pm/packages/ets_lock)|0.2.1|2019-10-16|A lock handler for ETS data|2xxx|[![35448](https://img.shields.io/github/stars/appcues/ets_lock)](https://github.com/appcues/ets_lock)
-|29|[ets_deque](https://hex.pm/packages/ets_deque)|0.2.0|2020-01-27|A high-performance double-ended queue (deque) based on ETS|1xxx|[![35445](https://img.shields.io/github/stars/gamache/ets_deque)](https://github.com/gamache/ets_deque)
-|30|[rheo](https://hex.pm/packages/rheo)|1.0.0|2026-09-21|Durable, searchable, replayable consumer-group semantics over storage systems (MongoDB, Redis Streams, PostgreSQL/SQLite via Ecto, Mnesia, ETS): leases, fencing, partitions, frontier, lag, replay, ops inspect, and a GenStage/Broadway producer.|1xxx|[![8209330](https://img.shields.io/github/stars/thanos/rheo)](https://github.com/thanos/rheo)
+|29|[rheo](https://hex.pm/packages/rheo)|1.0.0|2026-09-21|Durable, searchable, replayable consumer-group semantics over storage systems (MongoDB, Redis Streams, PostgreSQL/SQLite via Ecto, Mnesia, ETS): leases, fencing, partitions, frontier, lag, replay, ops inspect, and a GenStage/Broadway producer.|2xxx|[![8209330](https://img.shields.io/github/stars/thanos/rheo)](https://github.com/thanos/rheo)
+|30|[ets_deque](https://hex.pm/packages/ets_deque)|0.2.0|2020-01-27|A high-performance double-ended queue (deque) based on ETS|2xxx|[![35445](https://img.shields.io/github/stars/gamache/ets_deque)](https://github.com/gamache/ets_deque)
 |31|[globals](https://hex.pm/packages/globals)|1.1.3|2025-12-21|Globals is a module that provides ETS backed global state storage with PubSub capabilities.|1xxx|[![38561](https://img.shields.io/github/stars/diodechain/globals)](https://github.com/diodechain/globals)
 |32|[leaderboard](https://hex.pm/packages/leaderboard)|0.2.2|2017-04-17|Leaderboard based on ETS tables|1xxx|[![41169](https://img.shields.io/github/stars/jur0/leaderboard)](https://github.com/jur0/leaderboard)
 |33|[event_cell](https://hex.pm/packages/event_cell)|0.6.1|2026-03-16|BEAM-native coordinate event store. Append-only segment files, ETS indexes, BLAKE3 hash chains.|1xxx|
@@ -87,7 +87,7 @@
 |70|[ecs_comb](https://hex.pm/packages/ecs_comb)|0.1.0|2026-04-20|A BEAM/ETS Entity-Component-System framework with fixed ticks and parallel system scheduling|2xx|[![34322](https://img.shields.io/github/stars/Moeblack/ECSComb)](https://github.com/Moeblack/ECSComb)
 |71|[slither](https://hex.pm/packages/slither)|0.1.0|2026-02-23|Low-level BEAM↔Python concurrency substrate. ETS-backed shared state withPython views, batched fan-out with real backpressure, and stage compositionover BEAM + Python steps. Built on SnakeBridge/Snakepit.|2xx|[![64410](https://img.shields.io/github/stars/nshkrdotcom/slither)](https://github.com/nshkrdotcom/slither)
 |72|[partitioned_ets](https://hex.pm/packages/partitioned_ets)|0.1.0|2026-04-13|A distributed, partitioned ETS table for Elixir.|2xx|[![44504](https://img.shields.io/github/stars/twinn/partitioned_ets)](https://github.com/twinn/partitioned_ets)
-|73|[ex_chat](https://hex.pm/packages/ex_chat)|0.1.0|2026-12-16|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|4x|
+|73|[ex_chat](https://hex.pm/packages/ex_chat)|0.1.0|2026-12-16|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|9x|
 # Gleam ETS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -102,5 +102,5 @@
 |9|[cell](https://hex.pm/packages/cell)|1.0.0|2025-10-07|Mutable references that can be concurrently accessed, based on ETS tables|1xxx|[![32240](https://img.shields.io/github/stars/lpil/cell)](https://github.com/lpil/cell)
 |10|[mala](https://hex.pm/packages/mala)|1.2.0|2026-04-30|ETS bags, an in-memory table where one key can have multiple values|1xxx|[![41989](https://img.shields.io/github/stars/lpil/mala)](https://github.com/lpil/mala)
 |11|[dream_ets](https://hex.pm/packages/dream_ets)|3.0.0|2026-11-24|Type-safe ETS (Erlang Term Storage) for Gleam|1xxx|[![34107](https://img.shields.io/github/stars/TrustBound/dream_ets)](https://github.com/TrustBound/dream_ets)
-|12|[glemo](https://hex.pm/packages/glemo)|1.0.1|2024-07-17|Simple function memoization over Erlang ETS / JavaScript Map for Gleam|6xx|[![38463](https://img.shields.io/github/stars/darky/glemo)](https://github.com/darky/glemo)
+|12|[glemo](https://hex.pm/packages/glemo)|1.0.1|2024-07-17|Simple function memoization over Erlang ETS / JavaScript Map for Gleam|7xx|[![38463](https://img.shields.io/github/stars/darky/glemo)](https://github.com/darky/glemo)
 |13|[wisp_kv_sessions_ets_stor e ](https://hex.pm/packages/wisp_kv_sessions_ets_store)|0.0.2|2024-12-19|Erlang Term Storage (ETS) driver for wisp_kv_sessions|3xx|
