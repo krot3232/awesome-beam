@@ -10,10 +10,10 @@
 # Elixir gRPC
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[grpc](https://hex.pm/packages/grpc)|1.1.0|2026-11-13|gRPC client implementation for Elixir|814xxxx|[![39181](https://img.shields.io/github/stars/elixir-grpc/grpc)](https://github.com/elixir-grpc/grpc)
+|1|[grpc](https://hex.pm/packages/grpc)|1.1.0|2026-11-13|gRPC client implementation for Elixir|816xxxx|[![39181](https://img.shields.io/github/stars/elixir-grpc/grpc)](https://github.com/elixir-grpc/grpc)
 |2|[grpc_mock](https://hex.pm/packages/grpc_mock)|0.3.0|2018-12-20|GrpcMock is mocking library for [Elixir gRPC implementation](https://github.com/tony612/grpc-elixir).It provides seamless mock creation based on pb.ex definition andusual mocking &quot;expect&quot; - &quot;verify&quot; mechanisms.|83xxxx|[![39193](https://img.shields.io/github/stars/renderedtext/grpc-mock)](https://github.com/renderedtext/grpc-mock)
 |3|[grpc_fresha](https://hex.pm/packages/grpc_fresha)|0.6.7|2025-07-28|The Elixir implementation of gRPC|60xxxx|[![39190](https://img.shields.io/github/stars/surgeventures/grpc)](https://github.com/surgeventures/grpc)
-|4|[grpc_core](https://hex.pm/packages/grpc_core)|1.1.0|2026-11-13|Core gRPC types, codecs, and utilities for Elixir|46xxxx|
+|4|[grpc_core](https://hex.pm/packages/grpc_core)|1.1.0|2026-11-13|Core gRPC types, codecs, and utilities for Elixir|47xxxx|
 |5|[grpc_server](https://hex.pm/packages/grpc_server)|1.1.0|2026-11-13|gRPC server implementation for Elixir|27xxxx|
 |6|[conn_grpc](https://hex.pm/packages/conn_grpc)|0.4.3|2026-03-17|Persistent channels, and channel pools for gRPC Elixir|26xxxx|[![32948](https://img.shields.io/github/stars/TheRealReal/conn_grpc)](https://github.com/TheRealReal/conn_grpc)
 |7|[grpc_reflection](https://hex.pm/packages/grpc_reflection)|0.5.1|2026-11-14|gRPC reflection server for Elixir|24xxxx|[![39196](https://img.shields.io/github/stars/elixir-grpc/grpc-reflection)](https://github.com/elixir-grpc/grpc-reflection)
@@ -27,7 +27,7 @@
 |15|[snakepit](https://hex.pm/packages/snakepit)|0.14.0|2026-09-25|High-performance pooler and session manager for external language integrations.Supports Python, Node.js, Ruby, and more with gRPC streaming, session management,and production-ready process cleanup.|8xxx|[![64491](https://img.shields.io/github/stars/nshkrdotcom/snakepit)](https://github.com/nshkrdotcom/snakepit)
 |16|[grpc_connection_pool](https://hex.pm/packages/grpc_connection_pool)|0.6.0|2026-12-13|A flexible and robust gRPC connection pooling library for Elixir.Features environment-agnostic configuration, connection warming, health monitoring,and automatic retry logic with exponential backoff and jitter.|7xxx|[![39187](https://img.shields.io/github/stars/nyo16/grpc_connection_pool)](https://github.com/nyo16/grpc_connection_pool)
 |17|[dlex](https://hex.pm/packages/dlex)|0.5.1|2020-06-12|Dlex is a gRPC based client for the Dgraph database.|7xxx|[![33944](https://img.shields.io/github/stars/liveforeverx/dlex)](https://github.com/liveforeverx/dlex)
-|18|[ex_google_stt](https://hex.pm/packages/ex_google_stt)|0.5.1|2024-08-09|Elixir client for Google Speech-to-Text streaming API using gRPC|6xxx|[![36155](https://img.shields.io/github/stars/luiz-pereira/ex_google_stt)](https://github.com/luiz-pereira/ex_google_stt)
+|18|[ex_google_stt](https://hex.pm/packages/ex_google_stt)|0.5.1|2024-08-09|Elixir client for Google Speech-to-Text streaming API using gRPC|7xxx|[![36155](https://img.shields.io/github/stars/luiz-pereira/ex_google_stt)](https://github.com/luiz-pereira/ex_google_stt)
 |19|[grpc_mock2](https://hex.pm/packages/grpc_mock2)|0.4.0|2023-03-08|GrpcMock is mocking library for [Elixir gRPC implementation](https://github.com/tony612/grpc-elixir).It provides seamless mock creation based on pb.ex definition andusual mocking &quot;expect&quot; - &quot;verify&quot; mechanisms.|4xxx|[![39194](https://img.shields.io/github/stars/renderedtext/grpc-mock)](https://github.com/renderedtext/grpc-mock)
 |20|[xai](https://hex.pm/packages/xai)|0.3.0|2026-10-13|Native Elixir gRPC client for the xAI API (Grok)|3xxx|
 |21|[pubsub_grpc](https://hex.pm/packages/pubsub_grpc)|0.8.4|2026-12-13|Efficient Google Cloud Pub/Sub client using gRPC with GrpcConnectionPool library|3xxx|[![45841](https://img.shields.io/github/stars/nyo16/gcp_grpc_pubsub)](https://github.com/nyo16/gcp_grpc_pubsub)
@@ -44,7 +44,7 @@
 |32|[huginn](https://hex.pm/packages/huginn)|0.6.0|2026-11-01|ClickHouse client for Elixir using gRPC with connection pooling.|7xx|[![39807](https://img.shields.io/github/stars/nyo16/huginn)](https://github.com/nyo16/huginn)
 |33|[vox_rtc_server](https://hex.pm/packages/vox_rtc_server)|0.2.5|2026-08-01|Elixir gRPC SDK for Vox-hosted WebRTC conversations|5xx|[![5521849](https://img.shields.io/github/stars/eleven-am/vox-sdks)](https://github.com/eleven-am/vox-sdks)
 |34|[betty_grpc](https://hex.pm/packages/betty_grpc)|0.6.0|2023-03-22|The Elixir implementation of gRPC|4xx|[![31431](https://img.shields.io/github/stars/elixir-grpc/grpc)](https://github.com/elixir-grpc/grpc)
-|35|[kubemq](https://hex.pm/packages/kubemq)|1.0.1|2026-05-31|KubeMQ Elixir SDK — Kubernetes-native messaging client for events, commands, queries, and queues via gRPC|3xx|
+|35|[kubemq](https://hex.pm/packages/kubemq)|1.0.1|2026-05-31|KubeMQ Elixir SDK — Kubernetes-native messaging client for events, commands, queries, and queues via gRPC|4xx|
 |36|[ada_sdk](https://hex.pm/packages/ada_sdk)|0.0.1|2026-07-24|Strictly typed Ada gRPC SDK for Elixir|2xx|
 |37|[ash_grpc](https://hex.pm/packages/ash_grpc)|0.1.0|2026-12-11|Ash extension: expose actions over gRPC, with messages, service and .proto derived.|1xx|[![11856053](https://img.shields.io/github/stars/Undeadlol1/ash_grpc)](https://github.com/Undeadlol1/ash_grpc)
 # Gleam gRPC

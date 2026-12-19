@@ -1,7 +1,7 @@
 # Erlang Mnesia
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[khepri_mnesia_migration](https://hex.pm/packages/khepri_mnesia_migration)|0.8.1|2026-01-08|Tools to migrate between Mnesia and Khepri|423xxxx|[![40790](https://img.shields.io/github/stars/rabbitmq/khepri_mnesia_migration)](https://github.com/rabbitmq/khepri_mnesia_migration)
+|1|[khepri_mnesia_migration](https://hex.pm/packages/khepri_mnesia_migration)|0.8.1|2026-01-08|Tools to migrate between Mnesia and Khepri|424xxxx|[![40790](https://img.shields.io/github/stars/rabbitmq/khepri_mnesia_migration)](https://github.com/rabbitmq/khepri_mnesia_migration)
 |2|[lbm_kv](https://hex.pm/packages/lbm_kv)|0.0.2|2016-08-03|A simple, distributed, Mnesia-based key-value-store.|1xxxx|[![41158](https://img.shields.io/github/stars/lindenbaum/lbm_kv)](https://github.com/lindenbaum/lbm_kv)
 |3|[tivan_rocksdb](https://hex.pm/packages/tivan_rocksdb)|1.0.0|2019-12-30|RocksDB backend plugin for Mnesia|2xxx|
 |4|[tivan](https://hex.pm/packages/tivan)|1.2.15|2019-12-31|Wrapper for mnesia with loaded functionality|6xx|
@@ -24,7 +24,7 @@
 |12|[ecto3_mnesia](https://hex.pm/packages/ecto3_mnesia)|0.3.0|2022-01-07|Mnesia adapter for Ecto 3|7xxx|
 |13|[pockets](https://hex.pm/packages/pockets)|1.6.0|2025-02-07|Pockets is an Elixir wrapper around Erlang :ets and :dets, a disk-basedterm storage. It offers a simple key/value store with a familiar interface.This is a simple alternative to :mnesia or Redis.|5xxx|[![45415](https://img.shields.io/github/stars/fireproofsocks/pockets)](https://github.com/fireproofsocks/pockets)
 |14|[spawn_statestores_native](https://hex.pm/packages/spawn_statestores_native)|2.0.0-RC9|2025-03-10|Spawn Statestores Native is a storage lib for the Spawn Actors System using Mnesia|4xxx|[![64695](https://img.shields.io/github/stars/eigr/spawn)](https://github.com/eigr/spawn)
-|15|[lethe](https://hex.pm/packages/lethe)|0.6.0|2021-01-12|A friendly query DSL for Mnesia|2xxx|[![41223](https://img.shields.io/github/stars/queer/lethe)](https://github.com/queer/lethe)
+|15|[lethe](https://hex.pm/packages/lethe)|0.6.0|2021-01-12|A friendly query DSL for Mnesia|3xxx|[![41223](https://img.shields.io/github/stars/queer/lethe)](https://github.com/queer/lethe)
 |16|[mnesiam](https://hex.pm/packages/mnesiam)|0.1.1|2017-05-13|Mnesiam is a Mnesia db manager for painless Mnesia clustering.|2xxx|[![42789](https://img.shields.io/github/stars/mustafaturan/mnesiam)](https://github.com/mustafaturan/mnesiam)
 |17|[enki](https://hex.pm/packages/enki)|0.2.0|2019-10-17|A simple queue with Mnesia persistence and TTF|2xxx|[![35060](https://img.shields.io/github/stars/Lazarus404/enki)](https://github.com/Lazarus404/enki)
 |18|[mcc](https://hex.pm/packages/mcc)|1.2.0|2019-04-09|Cache built via mnesia which support expiration and cluster.|2xxx|[![42197](https://img.shields.io/github/stars/ArcBlock/mcc)](https://github.com/ArcBlock/mcc)
@@ -34,16 +34,16 @@
 |22|[blackout](https://hex.pm/packages/blackout)|0.1.0|2018-10-02|A very thin wrapper around Erlang&#039;s mnesia used to provide distributed rate limiting, with little to no configuration and a simple API for developer happiness.|1xxx|[![31566](https://img.shields.io/github/stars/chrisalmeida/blackout)](https://github.com/chrisalmeida/blackout)
 |23|[mnesia_helper](https://hex.pm/packages/mnesia_helper)|1.1.5|2022-06-06|A short and easy to use library to help out with erlang&#039;s :mnesia.|1xxx|[![42788](https://img.shields.io/github/stars/DDoubleDee/mnesia_helper)](https://github.com/DDoubleDee/mnesia_helper)
 |24|[sync_m](https://hex.pm/packages/sync_m)|0.1.1|2018-03-14|SyncM helps by setting up an interface to dynamically sync mnesia across nodes. Mnesia nodes are added to         the schema dynamically when started and copy over existing tables from another node member.|1xxx|[![65327](https://img.shields.io/github/stars/jpiepkow/syncm)](https://github.com/jpiepkow/syncm)
-|25|[gsmlg_mnesia](https://hex.pm/packages/gsmlg_mnesia)|0.1.1|2023-04-25|:mnesia database wrapper|5xx|
-|26|[cs_queue](https://hex.pm/packages/cs_queue)|0.1.0|2018-12-02|Simple queue client. Use mnesia for storing messages|5xx|
-|27|[mnesia_ex](https://hex.pm/packages/mnesia_ex)|0.2.0|2025-10-21|A functional, monadic wrapper for Mnesia built with category theory principles.Features: auto-increment counters, TTL with automatic cleanup, backup/restore,real-time events, and a clean CRUD API. Pure functional programming throughout.|5xx|[![42787](https://img.shields.io/github/stars/AR3ON/mnesia_ex)](https://github.com/AR3ON/mnesia_ex)
+|25|[gsmlg_mnesia](https://hex.pm/packages/gsmlg_mnesia)|0.1.1|2023-04-25|:mnesia database wrapper|6xx|
+|26|[mnesia_ex](https://hex.pm/packages/mnesia_ex)|0.2.0|2025-10-21|A functional, monadic wrapper for Mnesia built with category theory principles.Features: auto-increment counters, TTL with automatic cleanup, backup/restore,real-time events, and a clean CRUD API. Pure functional programming throughout.|5xx|[![42787](https://img.shields.io/github/stars/AR3ON/mnesia_ex)](https://github.com/AR3ON/mnesia_ex)
+|27|[cs_queue](https://hex.pm/packages/cs_queue)|0.1.0|2018-12-02|Simple queue client. Use mnesia for storing messages|5xx|
 |28|[nuamnesia](https://hex.pm/packages/nuamnesia)|0.3.1|2026-03-13|mnesia wrapper for Elixir|5xx|[![43757](https://img.shields.io/github/stars/noizu-labs/amnesia)](https://github.com/noizu-labs/amnesia)
 |29|[ex_mnable](https://hex.pm/packages/ex_mnable)|0.1.0|2017-06-15|Mnesia helpers|4xx|
 |30|[nebulex_mnesia_adapter](https://hex.pm/packages/nebulex_mnesia_adapter)|2.6.5|2025-10-03|Nebulex adapter for Mnesia|3xx|[![43256](https://img.shields.io/github/stars/amco/nebulex-mnesia-adapter)](https://github.com/amco/nebulex-mnesia-adapter)
 |31|[otplabs](https://hex.pm/packages/otplabs)|0.1.0|2022-08-19|Otplabs-lib provides Horde and Mnesia Supervisor, Horde Registry and NodeObserver that loads nodes dynamicallywhen they start. Those recives notitication when a node up and down and update Horde and mnesia cluster.|3xx|[![44301](https://img.shields.io/github/stars/pahagon/otp-labs)](https://github.com/pahagon/otp-labs)
 |32|[mnesiaex](https://hex.pm/packages/mnesiaex)|0.1.0|2021-07-23|Elixir ecto 3 adapter for mnesia.|2xx|[![42786](https://img.shields.io/github/stars/beardedeagle/mnesiaex)](https://github.com/beardedeagle/mnesiaex)
 |33|[recall](https://hex.pm/packages/recall)|0.1.0|2026-06-16|An Ecto 3 adapter for Mnesia — memory, recollected.|2xx|
-|34|[ex_chat](https://hex.pm/packages/ex_chat)|0.1.0|2026-12-16|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|9x|
+|34|[ex_chat](https://hex.pm/packages/ex_chat)|0.1.0|2026-12-16|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|1xx|
 # Gleam Mnesia
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
