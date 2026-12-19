@@ -386,7 +386,7 @@
 |3|[live_debugger](https://hex.pm/packages/live_debugger)|1.0.3|2026-10-09|Tool for debugging LiveView applications|102xxxx|[![41452](https://img.shields.io/github/stars/software-mansion/live-debugger)](https://github.com/software-mansion/live-debugger)|elixir
 |4|[eper](https://hex.pm/packages/eper)|0.99.1|2018-07-09|Erlang Performance and Debugging Tools|57xxxx|[![35125](https://img.shields.io/github/stars/massemanet/eper)](https://github.com/massemanet/eper)|erlang
 |5|[chrome_remote_interface](https://hex.pm/packages/chrome_remote_interface)|0.4.1|2019-08-05|Chrome Debugging Protocol client for Elixir|27xxxx|[![32412](https://img.shields.io/github/stars/andrewvy/chrome-remote-interface)](https://github.com/andrewvy/chrome-remote-interface)|elixir
-|6|[erlang_doctor](https://hex.pm/packages/erlang_doctor)|1.0.0|2026-07-28|Lightweight tracing, debugging and profiling utility for Erlang|13xxxx|[![35191](https://img.shields.io/github/stars/chrzaszcz/erlang_doctor)](https://github.com/chrzaszcz/erlang_doctor)|erlang
+|6|[erlang_doctor](https://hex.pm/packages/erlang_doctor)|1.1.0|2026-12-19|Lightweight tracing, debugging and profiling utility for Erlang|13xxxx|[![35191](https://img.shields.io/github/stars/chrzaszcz/erlang_doctor)](https://github.com/chrzaszcz/erlang_doctor)|erlang
 |7|[tardis](https://hex.pm/packages/tardis)|0.3.0|2024-12-26|Time traveller debugger, tailor-made for Lustre|2xxx|[![65456](https://img.shields.io/github/stars/ghivert/tardis)](https://github.com/ghivert/tardis)|gleam
 # [Parsing and Compilers](./Parsing_and_Compilers)
 ## Regex
