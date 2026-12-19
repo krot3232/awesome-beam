@@ -1,7 +1,7 @@
 # Erlang Testing
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[meck](https://hex.pm/packages/meck)|1.2.1|2026-12-16|A mocking framework for Erlang|7084xxxx|[![42254](https://img.shields.io/github/stars/eproxus/meck)](https://github.com/eproxus/meck)
+|1|[meck](https://hex.pm/packages/meck)|1.2.3|2026-12-18|A mocking framework for Erlang|7084xxxx|[![42254](https://img.shields.io/github/stars/eproxus/meck)](https://github.com/eproxus/meck)
 |2|[proper](https://hex.pm/packages/proper)|1.5.0|2025-04-02|A QuickCheck-inspired property-based testing tool for Erlang|721xxxx|[![45755](https://img.shields.io/github/stars/proper-testing/proper)](https://github.com/proper-testing/proper)
 |3|[eunit_formatters](https://hex.pm/packages/eunit_formatters)|0.6.0|2025-04-22|Better output for eunit suites|89xxxx|[![35467](https://img.shields.io/github/stars/seancribbs/eunit_formatters)](https://github.com/seancribbs/eunit_formatters)
 |4|[cth_readable](https://hex.pm/packages/cth_readable)|1.6.1|2025-02-28|Common Test hooks for more readable logs|81xxxx|[![33332](https://img.shields.io/github/stars/ferd/cth_readable)](https://github.com/ferd/cth_readable)
@@ -22,7 +22,7 @@
 |19|[eunit_sugar](https://hex.pm/packages/eunit_sugar)|0.1.0|2016-04-22|Helpers and sugars for eunit tests|8xx|[![35469](https://img.shields.io/github/stars/xenolinguist/eunit_sugar)](https://github.com/xenolinguist/eunit_sugar)
 |20|[rcl_test](https://hex.pm/packages/rcl_test)|0.2.0|2020-09-26|Common Test utilities for Riak Core Lite applications|6xx|[![46255](https://img.shields.io/github/stars/riak-core-lite/rcl_test)](https://github.com/riak-core-lite/rcl_test)
 |21|[qilin_unit](https://hex.pm/packages/qilin_unit)|1.11.0|2026-12-09|A simple test runner for Qilin, using EUnit on Erlang|1xx|
-|22|[proctor](https://hex.pm/packages/proctor)|0.2.1|2026-12-18|Splits Common Test and EUnit runs across CI jobs by measured run time|3x|[![12202302](https://img.shields.io/github/stars/Taure/proctor)](https://github.com/Taure/proctor)
+|22|[proctor](https://hex.pm/packages/proctor)|0.4.0|2026-12-18|Splits Common Test and EUnit runs across CI jobs by measured run time|3x|[![12202302](https://img.shields.io/github/stars/Taure/proctor)](https://github.com/Taure/proctor)
 # Elixir Testing
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -71,8 +71,8 @@
 |43|[exmen](https://hex.pm/packages/exmen)|0.1.0|2016-07-05|A marvelous mutation testing tool for Elixir|6xx|[![36392](https://img.shields.io/github/stars/TFarla/exmen)](https://github.com/TFarla/exmen)
 |44|[propcheck_derive](https://hex.pm/packages/propcheck_derive)|0.1.1|2020-02-11|Derive PropCheck generators from types|6xx|[![45754](https://img.shields.io/github/stars/evnu/propcheck_derive)](https://github.com/evnu/propcheck_derive)
 |45|[placebo_test](https://hex.pm/packages/placebo_test)|3.0.1|2023-05-26|A mocking library for ExUnit inspired by RSpec and based on meck.|5xx|
-|46|[exunit_elephant](https://hex.pm/packages/exunit_elephant)|0.1.0|2019-12-07|Elephant is an opinionated mocking library for Elixir. It takes the stance that the easiest way to create loose coupling in your codebase is to follow the Dependency Inversion Principle (DIP).This framework allows adhoc mocks so that you can emulate edge cases in your tests.|4xx|[![37064](https://img.shields.io/github/stars/steven-solomon/elephant)](https://github.com/steven-solomon/elephant)
-|47|[rtypes_propcheck](https://hex.pm/packages/rtypes_propcheck)|0.1.0|2019-12-22|A PropCheck backend that implements data generators for use with RTypes library|4xx|[![63536](https://img.shields.io/github/stars/d2km/rtypes_propcheck)](https://github.com/d2km/rtypes_propcheck)
+|46|[rtypes_propcheck](https://hex.pm/packages/rtypes_propcheck)|0.1.0|2019-12-22|A PropCheck backend that implements data generators for use with RTypes library|4xx|[![63536](https://img.shields.io/github/stars/d2km/rtypes_propcheck)](https://github.com/d2km/rtypes_propcheck)
+|47|[exunit_elephant](https://hex.pm/packages/exunit_elephant)|0.1.0|2019-12-07|Elephant is an opinionated mocking library for Elixir. It takes the stance that the easiest way to create loose coupling in your codebase is to follow the Dependency Inversion Principle (DIP).This framework allows adhoc mocks so that you can emulate edge cases in your tests.|4xx|[![37064](https://img.shields.io/github/stars/steven-solomon/elephant)](https://github.com/steven-solomon/elephant)
 |48|[marvin_load_test](https://hex.pm/packages/marvin_load_test)|0.1.0|2020-12-31|A light-weight load testing tool.|3xx|[![42101](https://img.shields.io/github/stars/cardinalblue/marvin)](https://github.com/cardinalblue/marvin)
 # Gleam Testing
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
