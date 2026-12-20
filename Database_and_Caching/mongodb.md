@@ -3,7 +3,7 @@
 |:-|-|-|-|:-|-|-
 |1|[mongodb_erlang](https://hex.pm/packages/mongodb_erlang)|3.4.0|2021-06-16|Client interface to MongoDB, also known as the driver. See www.mongodb.org|5xxxx|[![42905](https://img.shields.io/github/stars/filmor/mongodb-erlang)](https://github.com/filmor/mongodb-erlang)
 |2|[mongodb_client](https://hex.pm/packages/mongodb_client)|3.2.0|2018-03-08|Client interface to MongoDB, also known as the driver. See www.mongodb.org|5xxx|[![42902](https://img.shields.io/github/stars/filmor/mongodb-erlang)](https://github.com/filmor/mongodb-erlang)
-|3|[mongodriver](https://hex.pm/packages/mongodriver)|1.0.0|2023-09-23|Client interface to MongoDB, also known as the driver. See www.mongodb.org|3xx|
+|3|[mongodriver](https://hex.pm/packages/mongodriver)|1.0.0|2023-09-23|Client interface to MongoDB, also known as the driver. See www.mongodb.org|4xx|
 # Elixir MongoDB
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -26,8 +26,8 @@
 |17|[sevenotters_elasticsearch](https://hex.pm/packages/sevenotters_elasticsearch)|0.1.2|2020-07-08|MongoDB persistence support for Seven Otters.|7xx|[![64008](https://img.shields.io/github/stars/sevenotters/sevenotters_elasticsearch)](https://github.com/sevenotters/sevenotters_elasticsearch)
 |18|[ex_sift](https://hex.pm/packages/ex_sift)|0.2.0|2026-04-15|MongoDB-style query filtering for Elixir collections|6xx|[![36845](https://img.shields.io/github/stars/sahilpohare/ex_sift)](https://github.com/sahilpohare/ex_sift)
 |19|[raven_integration_mongo_d b ](https://hex.pm/packages/raven_integration_mongo_db)|0.3.3|2026-07-24|MongoDB server monitor, with its dashboard panel bundled in the same package as a separate module (Integrations.MongoDb.Display, #299) — one install, both halves; a release without raven_web simply runs the monitor headless.|5xx|
-|20|[ash_mongodb](https://hex.pm/packages/ash_mongodb)|0.4.0|2026-12-17|A MongoDB data layer for Ash Framework|4xx|[![12081063](https://img.shields.io/github/stars/codyps/ash_mongodb)](https://github.com/codyps/ash_mongodb)
-|21|[cratis_arc_mongodb](https://hex.pm/packages/cratis_arc_mongodb)|2.17.1|2026-12-19|MongoDB persistence for Arc on Elixir: tenant-aware databases, BSON conventions and concepts, connection resolution and observable queries over change streams|3xx|[![12164497](https://img.shields.io/github/stars/Cratis/Arc.Elixir)](https://github.com/Cratis/Arc.Elixir)
+|20|[cratis_arc_mongodb](https://hex.pm/packages/cratis_arc_mongodb)|2.17.2|2026-12-20|MongoDB persistence for Arc on Elixir: tenant-aware databases, BSON conventions and concepts, connection resolution and observable queries over change streams|4xx|[![12164497](https://img.shields.io/github/stars/Cratis/Arc.Elixir)](https://github.com/Cratis/Arc.Elixir)
+|21|[ash_mongodb](https://hex.pm/packages/ash_mongodb)|0.4.0|2026-12-17|A MongoDB data layer for Ash Framework|4xx|[![12081063](https://img.shields.io/github/stars/codyps/ash_mongodb)](https://github.com/codyps/ash_mongodb)
 |22|[mjolnir_mongo_datasource](https://hex.pm/packages/mjolnir_mongo_datasource)|0.1.0|2021-08-18|Provides connectivity to MongoDB for the Mjolnir MUD Engine|3xx|
 |23|[hibana_ecto](https://hex.pm/packages/hibana_ecto)|0.1.0|2026-03-24|Ecto database integration for the Hibana web framework (MySQL, PostgreSQL, MongoDB).|2xx|[![39558](https://img.shields.io/github/stars/greentornado/hibana)](https://github.com/greentornado/hibana)
 # Gleam MongoDB

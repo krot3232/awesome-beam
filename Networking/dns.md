@@ -12,7 +12,7 @@
 # Elixir DNS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[dns_cluster](https://hex.pm/packages/dns_cluster)|0.3.1|2026-10-01|Simple DNS clustering for distributed Elixir nodes|1109xxxx|[![33952](https://img.shields.io/github/stars/phoenixframework/dns_cluster)](https://github.com/phoenixframework/dns_cluster)
+|1|[dns_cluster](https://hex.pm/packages/dns_cluster)|0.3.1|2026-10-01|Simple DNS clustering for distributed Elixir nodes|1112xxxx|[![33952](https://img.shields.io/github/stars/phoenixframework/dns_cluster)](https://github.com/phoenixframework/dns_cluster)
 |2|[dns](https://hex.pm/packages/dns)|2.4.0|2022-06-12|DNS library for Elixir using inet_dns module.|149xxxx|[![33951](https://img.shields.io/github/stars/tungd/elixir-dns)](https://github.com/tungd/elixir-dns)
 |3|[peerage](https://hex.pm/packages/peerage)|1.0.3|2019-02-07|Easy clustering, pluggable discovery: via DNS (for Kubernetes, Weave, discoverd, Swarm and others), UDP multicast, or a plain list of nodes. Easy extensibility for custom Providers.|69xxxx|[![44613](https://img.shields.io/github/stars/mrluc/peerage)](https://github.com/mrluc/peerage)
 |4|[mdns_lite](https://hex.pm/packages/mdns_lite)|0.9.3|2026-12-16|A simple, no frills mDNS implementation in Elixir|43xxxx|[![42244](https://img.shields.io/github/stars/nerves-networking/mdns_lite)](https://github.com/nerves-networking/mdns_lite)
@@ -24,7 +24,7 @@
 |10|[madness](https://hex.pm/packages/madness)|0.5.0|2026-09-07|An mDNS query and DNS-SD publishing library for Elixir|4xxx|
 |11|[ex_dns](https://hex.pm/packages/ex_dns)|0.5.0|2025-10-15|DNS resource definition in Pure Elixir|4xxx|[![35977](https://img.shields.io/github/stars/gsmlg-dev/ex_dns)](https://github.com/gsmlg-dev/ex_dns)
 |12|[dynamic_server_manager](https://hex.pm/packages/dynamic_server_manager)|0.0.10|2018-10-27|Simple, high-level API for managing cloud servers across multipleproviders.This doesn&#039;t try to be everything, but instead provides two basicbehaviours (server and DNS), for which additional providers can be added.|4xxx|[![34223](https://img.shields.io/github/stars/stirlab/elixir-dynamic-server-manager)](https://github.com/stirlab/elixir-dynamic-server-manager)
-|13|[powerdnsex](https://hex.pm/packages/powerdnsex)|0.5.0|2021-02-11|A Client to integrate with PowerDNS API version 4|3xxx|[![45590](https://img.shields.io/github/stars/locaweb/power_dnsex)](https://github.com/locaweb/power_dnsex)
+|13|[powerdnsex](https://hex.pm/packages/powerdnsex)|0.5.0|2021-02-11|A Client to integrate with PowerDNS API version 4|4xxx|[![45590](https://img.shields.io/github/stars/locaweb/power_dnsex)](https://github.com/locaweb/power_dnsex)
 |14|[ex_dns_client](https://hex.pm/packages/ex_dns_client)|0.1.1|2016-12-20|A rudimentary DNS client. Thin wrapper around erlang&#039;s inet_res library|3xxx|[![35978](https://img.shields.io/github/stars/kagux/ex_dns_client)](https://github.com/kagux/ex_dns_client)
 |15|[host](https://hex.pm/packages/host)|1.0.0|2019-02-13|Reverse DNS lookups|3xxx|[![39682](https://img.shields.io/github/stars/public-law/host)](https://github.com/public-law/host)
 |16|[domaintwistex](https://hex.pm/packages/domaintwistex)|1.5.0|2026-12-15|Pure Elixir domain permutation and typosquatting detection engine.Generates 24 permutation types, resolves concurrently with DNS/WHOISenrichment, SPF analysis, and fuzzy matching for suspicious domain detection.|2xxx|[![34025](https://img.shields.io/github/stars/osintowl/domaintwistex)](https://github.com/osintowl/domaintwistex)
@@ -46,7 +46,7 @@
 |32|[dnsrobot](https://hex.pm/packages/dnsrobot)|0.1.0|2026-03-13|Official Elixir client for DNS Robot (dnsrobot.net) — DNS lookups, WHOIS, SSL checks, SPF/DKIM/DMARC validation, and more.|2xx|[![33955](https://img.shields.io/github/stars/dnsrobot/dnsrobot-elixir)](https://github.com/dnsrobot/dnsrobot-elixir)
 |33|[adns](https://hex.pm/packages/adns)|0.1.0|2026-09-19|Elixir DNS codec, concurrent UDP client/server, and pluggable resolvers (RFC 1035).|2xx|[![8391985](https://img.shields.io/github/stars/pau-bur/adns)](https://github.com/pau-bur/adns)
 |34|[nbpr_dnsmasq](https://hex.pm/packages/nbpr_dnsmasq)|2.93.0|2026-11-25|Lightweight DHCP/DNS server (dnsmasq) packaged for Nerves|1xx|[![11067838](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
-|35|[safe_fetch](https://hex.pm/packages/safe_fetch)|0.1.0|2026-12-16|SSRF-safe HTTP/HTTPS downloader built on Mint with DNS pinning, private-IP blocking, redirect checks, and strict size/time limits.|9x|[![12129684](https://img.shields.io/github/stars/l-vincent-l/safe_fetch)](https://github.com/l-vincent-l/safe_fetch)
+|35|[safe_fetch](https://hex.pm/packages/safe_fetch)|0.1.0|2026-12-16|SSRF-safe HTTP/HTTPS downloader built on Mint with DNS pinning, private-IP blocking, redirect checks, and strict size/time limits.|1xx|[![12129684](https://img.shields.io/github/stars/l-vincent-l/safe_fetch)](https://github.com/l-vincent-l/safe_fetch)
 # Gleam DNS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

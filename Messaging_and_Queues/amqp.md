@@ -17,7 +17,7 @@
 # Elixir AMQP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[amqp](https://hex.pm/packages/amqp)|4.3.0|2026-10-06|Idiomatic Elixir client for RabbitMQ.|1814xxxx|[![1662](https://img.shields.io/github/stars/pma/amqp)](https://github.com/pma/amqp)
+|1|[amqp](https://hex.pm/packages/amqp)|4.3.0|2026-10-06|Idiomatic Elixir client for RabbitMQ.|1815xxxx|[![1662](https://img.shields.io/github/stars/pma/amqp)](https://github.com/pma/amqp)
 |2|[broadway_rabbitmq](https://hex.pm/packages/broadway_rabbitmq)|0.8.3|2026-12-10|A RabbitMQ connector for Broadway|379xxxx|[![31828](https://img.shields.io/github/stars/dashbitco/broadway_rabbitmq)](https://github.com/dashbitco/broadway_rabbitmq)
 |3|[amqpx](https://hex.pm/packages/amqpx)|7.2.0|2025-10-16|Fork of the AMQP library with some improvements and facilities|106xxxx|[![1673](https://img.shields.io/github/stars/primait/amqpx)](https://github.com/primait/amqpx)
 |4|[gen_rmq](https://hex.pm/packages/gen_rmq)|4.0.0|2022-03-16|Set of behaviours meant to be used to create RabbitMQ consumers and publishers.|60xxxx|[![38104](https://img.shields.io/github/stars/meltwater/gen_rmq)](https://github.com/meltwater/gen_rmq)
@@ -32,8 +32,8 @@
 |13|[subscribex](https://hex.pm/packages/subscribex)|0.10.0-rc.1|2019-08-09|A high-level library for making RabbitMQ subscribers|9xxxx|
 |14|[freddy](https://hex.pm/packages/freddy)|0.17.2|2025-03-31|JSON RPC Client/Server, JSON Publisher-Subscriber over AMQP|7xxxx|
 |15|[amqp_channel_pool](https://hex.pm/packages/amqp_channel_pool)|0.3.0|2026-11-21|A lightweight Elixir library for managing a pool of AMQP channels using NimblePool.|6xxxx|[![1666](https://img.shields.io/github/stars/mpol1t/amqp_channel_pool)](https://github.com/mpol1t/amqp_channel_pool)
-|16|[amqp_pool](https://hex.pm/packages/amqp_pool)|0.2.1|2020-04-30|AMQPPool maintains a pool of AMQP channels for you to use.|5xxxx|[![1671](https://img.shields.io/github/stars/derekkraan/amqp_pool)](https://github.com/derekkraan/amqp_pool)
-|17|[lepus](https://hex.pm/packages/lepus)|0.1.6|2025-04-04|Opinionated library for RabbitMQ with exponential backoff retries and RPC.|5xxxx|[![41218](https://img.shields.io/github/stars/Recruitee/lepus)](https://github.com/Recruitee/lepus)
+|16|[lepus](https://hex.pm/packages/lepus)|0.1.6|2025-04-04|Opinionated library for RabbitMQ with exponential backoff retries and RPC.|5xxxx|[![41218](https://img.shields.io/github/stars/Recruitee/lepus)](https://github.com/Recruitee/lepus)
+|17|[amqp_pool](https://hex.pm/packages/amqp_pool)|0.2.1|2020-04-30|AMQPPool maintains a pool of AMQP channels for you to use.|5xxxx|[![1671](https://img.shields.io/github/stars/derekkraan/amqp_pool)](https://github.com/derekkraan/amqp_pool)
 |18|[wabbit](https://hex.pm/packages/wabbit)|0.4.0|2018-06-12|GenStage based interface for RabbitMQ|5xxxx|[![66981](https://img.shields.io/github/stars/pma/wabbit)](https://github.com/pma/wabbit)
 |19|[ulfnet_amqpx](https://hex.pm/packages/ulfnet_amqpx)|1.1.0|2020-01-13|Higher-level functionality on top of AMQP|4xxxx|[![66529](https://img.shields.io/github/stars/ulfurinn/amqpx)](https://github.com/ulfurinn/amqpx)
 |20|[gen_amqp](https://hex.pm/packages/gen_amqp)|7.0.0|2019-12-10|GenAMQP is a set of utilities to make microservices using the worker pattern|4xxxx|[![38014](https://img.shields.io/github/stars/mrkaspa/gen_amqp)](https://github.com/mrkaspa/gen_amqp)
@@ -76,8 +76,8 @@
 |57|[frank](https://hex.pm/packages/frank)|0.0.3|2015-12-01|Simple Elixir client for RabbitMQ built on top of AMQP.|1xxx|[![37775](https://img.shields.io/github/stars/triptec/frank)](https://github.com/triptec/frank)
 |58|[rmq](https://hex.pm/packages/rmq)|0.4.0|2020-06-29|RMQ - a set of tools for convenient work with RabbitMQ|1xxx|[![63397](https://img.shields.io/github/stars/nmbrone/rmq)](https://github.com/nmbrone/rmq)
 |59|[ex_celery](https://hex.pm/packages/ex_celery)|0.2.0|2016-11-08|A Celery producer for Elixir. Currently supports the RabbitMQ broker, andonly publishing tasks (not running them or retrieving their result).|1xxx|[![35766](https://img.shields.io/github/stars/robgolding/ex_celery)](https://github.com/robgolding/ex_celery)
-|60|[rabbitmq_pool_ex](https://hex.pm/packages/rabbitmq_pool_ex)|1.2.0|2025-03-11|A lightweight Elixir library for managing RabbitMQ connection and channel pools.|1xxx|[![46060](https://img.shields.io/github/stars/JVZELLER/rabbitmq-pool-ex)](https://github.com/JVZELLER/rabbitmq-pool-ex)
-|61|[exrabbit](https://hex.pm/packages/exrabbit)|0.0.2|2014-04-27|RabbitMQ bindings and DSL for Elixir|1xxx|[![36704](https://img.shields.io/github/stars/d0rc/exrabbit)](https://github.com/d0rc/exrabbit)
+|60|[exrabbit](https://hex.pm/packages/exrabbit)|0.0.2|2014-04-27|RabbitMQ bindings and DSL for Elixir|1xxx|[![36704](https://img.shields.io/github/stars/d0rc/exrabbit)](https://github.com/d0rc/exrabbit)
+|61|[rabbitmq_pool_ex](https://hex.pm/packages/rabbitmq_pool_ex)|1.2.0|2025-03-11|A lightweight Elixir library for managing RabbitMQ connection and channel pools.|1xxx|[![46060](https://img.shields.io/github/stars/JVZELLER/rabbitmq-pool-ex)](https://github.com/JVZELLER/rabbitmq-pool-ex)
 |62|[ex_aliyun_amqp](https://hex.pm/packages/ex_aliyun_amqp)|0.1.2|2019-12-05|Aliyun AMQP SDK for Elixir/Erlang|1xxx|[![35587](https://img.shields.io/github/stars/edragonconnect/ex_aliyun_amqp)](https://github.com/edragonconnect/ex_aliyun_amqp)
 |63|[ankusa_rabbitmq](https://hex.pm/packages/ankusa_rabbitmq)|0.8.0|2026-12-07|Ankusa.Sink adapter publishing delivered hooks to a RabbitMQ exchange.|1xxx|[![8570920](https://img.shields.io/github/stars/jamescarr/ankusa)](https://github.com/jamescarr/ankusa)
 |64|[rbmq19](https://hex.pm/packages/rbmq19)|0.4.0|2017-08-03|Simple API for spawning RabbitMQ Producers and Consumers.|9xx|[![46242](https://img.shields.io/github/stars/audaxion/rbmq)](https://github.com/audaxion/rbmq)
