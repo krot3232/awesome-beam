@@ -413,7 +413,7 @@
 |6|[fabric](https://hex.pm/packages/fabric)|0.11.1|2026-12-17|A bounded, typed LLM agent runtime for Gleam: typed tools, an explicit policy gate, a pure controller, and a thin OTP runner with cancellation.|5xxx|[![9714175](https://img.shields.io/github/stars/gleam-dream/fabric)](https://github.com/gleam-dream/fabric)|gleam
 |7|[assemblyai](https://hex.pm/packages/assemblyai)|1.0.0|2026-02-25|API client for assembly.ai API.|4xxx|[![7663](https://img.shields.io/github/stars/iindyverse/assemblyai)](https://github.com/iindyverse/assemblyai)|gleam
 |8|[erlangchain](https://hex.pm/packages/erlangchain)|4.2.4|2026-10-03|Minimal LLM and image-generation client with datasource support|2xxx|[![3700011](https://img.shields.io/github/stars/abhavk/erlangchain)](https://github.com/abhavk/erlangchain)|erlang
-|9|[praxo_core_erlang](https://hex.pm/packages/praxo_core_erlang)|0.17.0|2026-12-18|PRAXO-CORE (praxocore): embeddable native Erlang AI agent framework with tool calling, policy hooks, approvals, checkpoints, and events|2xxx|[![9907261](https://img.shields.io/github/stars/axisvela/praxo-core)](https://github.com/axisvela/praxo-core)|erlang
+|9|[praxo_core_erlang](https://hex.pm/packages/praxo_core_erlang)|0.18.0|2026-12-19|PRAXO-CORE (praxocore): embeddable native Erlang AI agent framework with tool calling, policy hooks, approvals, checkpoints, and events|2xxx|[![9907261](https://img.shields.io/github/stars/axisvela/praxo-core)](https://github.com/axisvela/praxo-core)|erlang
 ## NLP
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
