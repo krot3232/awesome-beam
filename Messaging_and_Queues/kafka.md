@@ -1,7 +1,7 @@
 # Erlang Kafka
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.3.11|2026-12-15|Kafka protocol library for Erlang/Elixir|1176xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)
+|1|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.3.11|2026-12-15|Kafka protocol library for Erlang/Elixir|1177xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)
 |2|[brod](https://hex.pm/packages/brod)|4.7.2|2026-12-15|Apache Kafka Erlang client library|1164xxxx|[![31833](https://img.shields.io/github/stars/kafka4beam/brod)](https://github.com/kafka4beam/brod)
 |3|[wolff](https://hex.pm/packages/wolff)|4.2.4|2026-12-15|Kafka&#039;s publisher|33xxxx|
 |4|[erlkaf](https://hex.pm/packages/erlkaf)|2.2.2|2026-09-15|erlkaf - Erlang Kafka library based on librdkafka|13xxxx|[![35261](https://img.shields.io/github/stars/silviucpp/erlkaf)](https://github.com/silviucpp/erlkaf)
@@ -30,8 +30,8 @@
 |16|[csh2fjhyll_kvasir](https://hex.pm/packages/csh2fjhyll_kvasir)|0.0.18|2022-11-25|Opinionated Kafka library.|7xxx|[![33292](https://img.shields.io/github/stars/IanLuites/kvasir)](https://github.com/IanLuites/kvasir)
 |17|[kafka_impl](https://hex.pm/packages/kafka_impl)|0.5.0|2017-10-16|A wrapper around KafkaEx so you can mock it in test.|6xxx|[![40673](https://img.shields.io/github/stars/avvo/kafka_impl)](https://github.com/avvo/kafka_impl)
 |18|[kafka_consumer](https://hex.pm/packages/kafka_consumer)|2.0.0|2017-06-20|Consumer for Kafka using brod|5xxx|[![40664](https://img.shields.io/github/stars/anoskov/kafka-consumer)](https://github.com/anoskov/kafka-consumer)
-|19|[event_serializer](https://hex.pm/packages/event_serializer)|2.0.3|2019-01-21|Encode and decode events from Kafka|5xxx|[![35505](https://img.shields.io/github/stars/quiqupltd/event_serializer)](https://github.com/quiqupltd/event_serializer)
-|20|[csh2fjhyll_kvasir_kafka](https://hex.pm/packages/csh2fjhyll_kvasir_kafka)|0.0.16|2022-11-22|Kafka [event] source for Kvasir.|5xxx|[![33294](https://img.shields.io/github/stars/IanLuites/kvasir_kafka)](https://github.com/IanLuites/kvasir_kafka)
+|19|[csh2fjhyll_kvasir_kafka](https://hex.pm/packages/csh2fjhyll_kvasir_kafka)|0.0.16|2022-11-22|Kafka [event] source for Kvasir.|5xxx|[![33294](https://img.shields.io/github/stars/IanLuites/kvasir_kafka)](https://github.com/IanLuites/kvasir_kafka)
+|20|[event_serializer](https://hex.pm/packages/event_serializer)|2.0.3|2019-01-21|Encode and decode events from Kafka|5xxx|[![35505](https://img.shields.io/github/stars/quiqupltd/event_serializer)](https://github.com/quiqupltd/event_serializer)
 |21|[klife](https://hex.pm/packages/klife)|1.3.0|2026-11-15|Modern, ergonomic and high-performance Kafka client|4xxx|[![40916](https://img.shields.io/github/stars/oliveigah/klife)](https://github.com/oliveigah/klife)
 |22|[logger_kafka_backend](https://hex.pm/packages/logger_kafka_backend)|0.1.22|2019-03-19|A backend for Logger that logs to Kafka using Brod|4xxx|[![41659](https://img.shields.io/github/stars/jdalberg/logger_kafka_backend)](https://github.com/jdalberg/logger_kafka_backend)
 |23|[kvasir](https://hex.pm/packages/kvasir)|0.0.4|2020-09-24|Opinionated Kafka library.|4xxx|[![41021](https://img.shields.io/github/stars/IanLuites/kvasir)](https://github.com/IanLuites/kvasir)

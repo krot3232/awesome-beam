@@ -47,8 +47,8 @@
 |31|[debug](https://hex.pm/packages/debug)|0.1.0|2017-08-22|flexible debugging messages|9xx|[![33592](https://img.shields.io/github/stars/mndvns/debug)](https://github.com/mndvns/debug)
 |32|[probe](https://hex.pm/packages/probe)|1.0.1|2017-07-05|A super-powered version of IO.inspect for better print debugging.|8xx|[![45688](https://img.shields.io/github/stars/strobe-audio/probe)](https://github.com/strobe-audio/probe)
 |33|[crucible_trace](https://hex.pm/packages/crucible_trace)|0.3.1|2025-12-29|Structured causal reasoning chain logging for LLMs. Captures decision-making processes with cryptographic verification for transparency and debugging.|8xx|[![33253](https://img.shields.io/github/stars/North-Shore-AI/crucible_trace)](https://github.com/North-Shore-AI/crucible_trace)
-|34|[ether](https://hex.pm/packages/ether)|0.0.1|2015-05-12|Elixir Debugger|8xx|[![35413](https://img.shields.io/github/stars/maarek/ether)](https://github.com/maarek/ether)
-|35|[jwt_lite](https://hex.pm/packages/jwt_lite)|0.1.0|2026-07-16|Lightweight JWT decoder for Elixir. Decodes and inspects JWTs without signature verification. Useful for debugging, logging, and introspection.|8xx|
+|34|[jwt_lite](https://hex.pm/packages/jwt_lite)|0.1.0|2026-07-16|Lightweight JWT decoder for Elixir. Decodes and inspects JWTs without signature verification. Useful for debugging, logging, and introspection.|8xx|
+|35|[ether](https://hex.pm/packages/ether)|0.0.1|2015-05-12|Elixir Debugger|8xx|[![35413](https://img.shields.io/github/stars/maarek/ether)](https://github.com/maarek/ether)
 |36|[slog](https://hex.pm/packages/slog)|0.1.1|2018-11-19|Print multiple values as string (except functions and binaries) for debugging.|7xx|[![64411](https://img.shields.io/github/stars/palerdot/slog)](https://github.com/palerdot/slog)
 |37|[sink](https://hex.pm/packages/sink)|0.1.0|2026-01-13|Universal local adapter with web UI for debugging external service calls|6xx|
 |38|[exbug](https://hex.pm/packages/exbug)|0.0.1|2017-02-19|A more traditional experience for the :debugger module|6xx|[![35741](https://img.shields.io/github/stars/Gwash3189/exbug)](https://github.com/Gwash3189/exbug)

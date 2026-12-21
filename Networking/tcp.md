@@ -1,7 +1,7 @@
 # Erlang TCP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16900xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)
+|1|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16904xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)
 |2|[eredis_sync](https://hex.pm/packages/eredis_sync)|0.1.4|2020-11-17|A direct Redis client operating on a TCP socket|2xxxx|[![35175](https://img.shields.io/github/stars/funbox/eredis_sync)](https://github.com/funbox/eredis_sync)
 |3|[cloudi_service_tcp](https://hex.pm/packages/cloudi_service_tcp)|2.0.7|2023-10-26|Erlang/Elixir Cloud Framework TCP Service|1xxxx|[![32635](https://img.shields.io/github/stars/CloudI/cloudi_service_tcp)](https://github.com/CloudI/cloudi_service_tcp)
 |4|[teacup](https://hex.pm/packages/teacup)|0.3.4|2016-04-15|Simple TCP client library for Erlang|8xxx|
@@ -27,7 +27,7 @@
 |12|[clickhouse_adapter_ecto](https://hex.pm/packages/clickhouse_adapter_ecto)|1.1.0|2026-12-02|An Ecto adapter for ClickHouse that speaks its native TCP protocol.|2xxx|[![6149591](https://img.shields.io/github/stars/mfeckie/clickhouse_adapter_elixir)](https://github.com/mfeckie/clickhouse_adapter_elixir)
 |13|[modbuzz](https://hex.pm/packages/modbuzz)|0.3.0|2026-06-13|Yet another MODBUS library, supporting both TCP and RTU, providing gateway functionality.|2xxx|[![42833](https://img.shields.io/github/stars/tombo-works/modbuzz)](https://github.com/tombo-works/modbuzz)
 |14|[modbus_tcp_server](https://hex.pm/packages/modbus_tcp_server)|1.1.0|2017-01-09|A Modbus TCP Server Implementation|1xxx|
-|15|[modbuv](https://hex.pm/packages/modbuv)|0.1.17|2026-12-14|A numeric function code-driven Modbus TCP Client/Server and RTU Master/Slave library for Elixir/OTP.|1xxx|
+|15|[modbuv](https://hex.pm/packages/modbuv)|0.1.18|2026-12-21|A numeric function code-driven Modbus TCP Client/Server and RTU Master/Slave library for Elixir/OTP.|1xxx|
 |16|[ch_driver](https://hex.pm/packages/ch_driver)|0.4.0|2026-08-26|DBConnection driver speaking ClickHouse&#039;s native TCP protocol, including its LZ4/CityHash compression NIF and compressed-block wire envelope.|1xxx|[![6149393](https://img.shields.io/github/stars/mfeckie/clickhouse_adapter_elixir)](https://github.com/mfeckie/clickhouse_adapter_elixir)
 |17|[compound](https://hex.pm/packages/compound)|0.2.0|2018-06-29|Compound is a minimalistic TCP Server written in Elixir|1xxx|[![32854](https://img.shields.io/github/stars/lvlick/Compound)](https://github.com/lvlick/Compound)
 |18|[joker](https://hex.pm/packages/joker)|0.2.0|2016-07-27|Socket acceptor pool for TCP protocol written in Elixir.|1xxx|[![40474](https://img.shields.io/github/stars/0x00evil/joker)](https://github.com/0x00evil/joker)
