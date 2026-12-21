@@ -15,7 +15,7 @@
 |12|[cowboy_graphql](https://hex.pm/packages/cowboy_graphql)|0.2.2|2026-10-23|Generic graphql HTTP and websocket transports for Cowboy|1xxx|[![33106](https://img.shields.io/github/stars/seriyps/cowboy_graphql)](https://github.com/seriyps/cowboy_graphql)
 |13|[gun_update](https://hex.pm/packages/gun_update)|2.1.0|2022-06-22|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|6xx|
 |14|[evews](https://hex.pm/packages/evews)|0.1.9|2019-07-13|Lightweight Websocket RFC 6455 - v0.1.9|5xx|[![35530](https://img.shields.io/github/stars/zgbjgg/evews)](https://github.com/zgbjgg/evews)
-|15|[whiplash](https://hex.pm/packages/whiplash)|1.1.0|2026-12-08|HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server for Pooka, on Pooka OTP|4xx|[![11240190](https://img.shields.io/github/stars/whiplash-server/whiplash)](https://github.com/whiplash-server/whiplash)
+|15|[whiplash](https://hex.pm/packages/whiplash)|1.2.0|2026-12-20|HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server for Pooka, on Pooka OTP|4xx|[![11240190](https://img.shields.io/github/stars/whiplash-server/whiplash)](https://github.com/whiplash-server/whiplash)
 |16|[posipaki_ws](https://hex.pm/packages/posipaki_ws)|0.2.0|2026-12-09|Serve posipaki actors from Erlang over WebSocket|3xx|[![11777396](https://img.shields.io/github/stars/muromec/posipaki-beam)](https://github.com/muromec/posipaki-beam)
 |17|[megaphone](https://hex.pm/packages/megaphone)|1.0.0|2026-12-08|Topic pub/sub for Pooka services, delivered to processes, server-sent events and WebSockets through Whiplash|2xx|[![11702587](https://img.shields.io/github/stars/whiplash-server/megaphone)](https://github.com/whiplash-server/megaphone)
 |18|[qmux](https://hex.pm/packages/qmux)|1.13.0|2026-11-23|QMux: QUIC streams and datagrams over TLS or WebSocket|2xx|
