@@ -1,7 +1,7 @@
 # Erlang Testing
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[meck](https://hex.pm/packages/meck)|1.3.0|2026-12-18|A mocking framework for Erlang|7089xxxx|[![42254](https://img.shields.io/github/stars/eproxus/meck)](https://github.com/eproxus/meck)
+|1|[meck](https://hex.pm/packages/meck)|1.3.0|2026-12-18|A mocking framework for Erlang|7091xxxx|[![42254](https://img.shields.io/github/stars/eproxus/meck)](https://github.com/eproxus/meck)
 |2|[proper](https://hex.pm/packages/proper)|1.5.0|2025-04-02|A QuickCheck-inspired property-based testing tool for Erlang|723xxxx|[![45755](https://img.shields.io/github/stars/proper-testing/proper)](https://github.com/proper-testing/proper)
 |3|[eunit_formatters](https://hex.pm/packages/eunit_formatters)|0.6.0|2025-04-22|Better output for eunit suites|89xxxx|[![35467](https://img.shields.io/github/stars/seancribbs/eunit_formatters)](https://github.com/seancribbs/eunit_formatters)
 |4|[cth_readable](https://hex.pm/packages/cth_readable)|1.6.1|2025-02-28|Common Test hooks for more readable logs|81xxxx|[![33332](https://img.shields.io/github/stars/ferd/cth_readable)](https://github.com/ferd/cth_readable)
@@ -26,9 +26,9 @@
 # Elixir Testing
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[mock](https://hex.pm/packages/mock)|0.3.9|2024-12-16|A mocking library for the Elixir language.We use the Erlang meck library to provide module mockingfunctionality for Elixir. It uses macros in Elixir to exposethe functionality in a convenient manner for integrating inElixir tests.|2214xxxx|[![42814](https://img.shields.io/github/stars/jjh42/mock)](https://github.com/jjh42/mock)
+|1|[mock](https://hex.pm/packages/mock)|0.3.9|2024-12-16|A mocking library for the Elixir language.We use the Erlang meck library to provide module mockingfunctionality for Elixir. It uses macros in Elixir to exposethe functionality in a convenient manner for integrating inElixir tests.|2215xxxx|[![42814](https://img.shields.io/github/stars/jjh42/mock)](https://github.com/jjh42/mock)
 |2|[patch](https://hex.pm/packages/patch)|0.16.1|2026-10-22|Ergonomic Mocking for Elixir Unit Testing|531xxxx|[![44530](https://img.shields.io/github/stars/ihumanable/patch)](https://github.com/ihumanable/patch)
-|3|[mockery](https://hex.pm/packages/mockery)|2.5.0|2025-09-24|Simple mocking library for asynchronous testing.|273xxxx|[![42817](https://img.shields.io/github/stars/appunite/mockery)](https://github.com/appunite/mockery)
+|3|[mockery](https://hex.pm/packages/mockery)|2.5.0|2025-09-24|Simple mocking library for asynchronous testing.|274xxxx|[![42817](https://img.shields.io/github/stars/appunite/mockery)](https://github.com/appunite/mockery)
 |4|[ex_check](https://hex.pm/packages/ex_check)|0.17.1|2026-10-21|One task to efficiently run all code analysis &amp; testing tools in an Elixir project|232xxxx|
 |5|[propcheck](https://hex.pm/packages/propcheck)|1.5.0|2025-04-21|PropCheck provides property based testing and is an Elixir layer aroundPropEr. It is also inspired by Quviq&#039;s QuickCheck Elixir library.|174xxxx|[![45752](https://img.shields.io/github/stars/alfert/propcheck)](https://github.com/alfert/propcheck)
 |6|[ex_meck](https://hex.pm/packages/ex_meck)|0.3.0|2019-12-01|A mocking library particularly suitable for stateful property based testing.|87xxxx|[![36386](https://img.shields.io/github/stars/MaartenFaddegon/ex_meck)](https://github.com/MaartenFaddegon/ex_meck)
@@ -68,8 +68,8 @@
 |40|[coinbase_pro_http_mock_se rver ](https://hex.pm/packages/coinbase_pro_http_mock_server)|0.1.4|2021-06-09|HTTP Request &amp; Response Server. An incomplete clone of https://api-public.sandbox.pro.coinbase.com for mocking (testing) purposes|1xxx|[![32732](https://img.shields.io/github/stars/kiote/coinbasepro-http-mock-server)](https://github.com/kiote/coinbasepro-http-mock-server)
 |41|[replay](https://hex.pm/packages/replay)|0.1.0|2023-01-18|Testing library for mocking Circuits libraries through a sequence of steps.|1xxx|[![63171](https://img.shields.io/github/stars/pkinney/circuits_replay)](https://github.com/pkinney/circuits_replay)
 |42|[faux_mq](https://hex.pm/packages/faux_mq)|1.0.0|2026-04-06|Dummy AMQP 0-9-1 broker for integration testing with powerful mocking API.|7xx|[![37312](https://img.shields.io/github/stars/aszymanskiit/faux-mq)](https://github.com/aszymanskiit/faux-mq)
-|43|[exmen](https://hex.pm/packages/exmen)|0.1.0|2016-07-05|A marvelous mutation testing tool for Elixir|6xx|[![36392](https://img.shields.io/github/stars/TFarla/exmen)](https://github.com/TFarla/exmen)
-|44|[propcheck_derive](https://hex.pm/packages/propcheck_derive)|0.1.1|2020-02-11|Derive PropCheck generators from types|6xx|[![45754](https://img.shields.io/github/stars/evnu/propcheck_derive)](https://github.com/evnu/propcheck_derive)
+|43|[propcheck_derive](https://hex.pm/packages/propcheck_derive)|0.1.1|2020-02-11|Derive PropCheck generators from types|6xx|[![45754](https://img.shields.io/github/stars/evnu/propcheck_derive)](https://github.com/evnu/propcheck_derive)
+|44|[exmen](https://hex.pm/packages/exmen)|0.1.0|2016-07-05|A marvelous mutation testing tool for Elixir|6xx|[![36392](https://img.shields.io/github/stars/TFarla/exmen)](https://github.com/TFarla/exmen)
 |45|[placebo_test](https://hex.pm/packages/placebo_test)|3.0.1|2023-05-26|A mocking library for ExUnit inspired by RSpec and based on meck.|5xx|
 |46|[exunit_elephant](https://hex.pm/packages/exunit_elephant)|0.1.0|2019-12-07|Elephant is an opinionated mocking library for Elixir. It takes the stance that the easiest way to create loose coupling in your codebase is to follow the Dependency Inversion Principle (DIP).This framework allows adhoc mocks so that you can emulate edge cases in your tests.|4xx|[![37064](https://img.shields.io/github/stars/steven-solomon/elephant)](https://github.com/steven-solomon/elephant)
 |47|[rtypes_propcheck](https://hex.pm/packages/rtypes_propcheck)|0.1.0|2019-12-22|A PropCheck backend that implements data generators for use with RTypes library|4xx|[![63536](https://img.shields.io/github/stars/d2km/rtypes_propcheck)](https://github.com/d2km/rtypes_propcheck)

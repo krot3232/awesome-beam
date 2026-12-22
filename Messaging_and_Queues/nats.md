@@ -10,7 +10,7 @@
 # Elixir NATS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[natsex](https://hex.pm/packages/natsex)|0.9.1|2018-12-19|Client for NATS|4xxx|[![43206](https://img.shields.io/github/stars/bersegosx/Natsex)](https://github.com/bersegosx/Natsex)
+|1|[natsex](https://hex.pm/packages/natsex)|0.9.1|2018-12-19|Client for NATS|5xxx|[![43206](https://img.shields.io/github/stars/bersegosx/Natsex)](https://github.com/bersegosx/Natsex)
 |2|[nats_streaming](https://hex.pm/packages/nats_streaming)|0.0.3|2026-07-01|BETA support for interacting with a NATS streaming server|4xxx|[![43210](https://img.shields.io/github/stars/mmmries/nats.ex_streaming)](https://github.com/mmmries/nats.ex_streaming)
 |3|[natsio](https://hex.pm/packages/natsio)|0.1.6|2017-12-27|NATS framework for Elixir|2xxx|[![43208](https://img.shields.io/github/stars/nats-io/elixir-nats)](https://github.com/nats-io/elixir-nats)
 |4|[ankusa_nats](https://hex.pm/packages/ankusa_nats)|0.8.0|2026-12-07|Ankusa.Sink adapter publishing delivered hooks to a NATS JetStream subject.|9xx|[![8750757](https://img.shields.io/github/stars/jamescarr/ankusa)](https://github.com/jamescarr/ankusa)
