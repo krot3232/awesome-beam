@@ -111,8 +111,8 @@
 |67|[tulle](https://hex.pm/packages/tulle)|0.7.3|2024-06-06|Process pool based HTTP1/2 and Websocket client|1xxx|[![66237](https://img.shields.io/github/stars/OdielDomanie/tulle)](https://github.com/OdielDomanie/tulle)
 |68|[arcadex](https://hex.pm/packages/arcadex)|0.1.0|2025-11-20|A lean Elixir wrapper for ArcadeDB&#039;s REST API with connection pooling, transactions, and database switching.|1xxx|[![7455](https://img.shields.io/github/stars/mindreframer/arcadex)](https://github.com/mindreframer/arcadex)
 |69|[pool_lad](https://hex.pm/packages/pool_lad)|0.0.5|2020-05-24|🙅‍♂️ The younger &amp; more energetic version of :poolboy|1xxx|
-|70|[seasonal](https://hex.pm/packages/seasonal)|0.3.0|2016-04-24|A worker pool written in Elixir|1xxx|[![63845](https://img.shields.io/github/stars/lee-dohm/seasonal)](https://github.com/lee-dohm/seasonal)
-|71|[lib_redis](https://hex.pm/packages/lib_redis)|0.1.3|2023-11-08|A simple wrap of redix, support pool and cluster|1xxx|
+|70|[lib_redis](https://hex.pm/packages/lib_redis)|0.1.3|2023-11-08|A simple wrap of redix, support pool and cluster|1xxx|
+|71|[seasonal](https://hex.pm/packages/seasonal)|0.3.0|2016-04-24|A worker pool written in Elixir|1xxx|[![63845](https://img.shields.io/github/stars/lee-dohm/seasonal)](https://github.com/lee-dohm/seasonal)
 |72|[joker](https://hex.pm/packages/joker)|0.2.0|2016-07-27|Socket acceptor pool for TCP protocol written in Elixir.|1xxx|[![40474](https://img.shields.io/github/stars/0x00evil/joker)](https://github.com/0x00evil/joker)
 |73|[exred_node_aws_iot_daemon](https://hex.pm/packages/exred_node_aws_iot_daemon)|0.2.1|2019-02-11|Maintaines a connection pool to the AWS IOT service in Exred flows.|9xx|[![36731](https://img.shields.io/github/stars/exredorg/exred_node_aws_iot_daemon)](https://github.com/exredorg/exred_node_aws_iot_daemon)
 |74|[mf_handheld](https://hex.pm/packages/mf_handheld)|0.6.1|2026-12-08|Standalone synthetic medical peripheral client with TLS transport and bounded disk spool|9xx|[![11090496](https://img.shields.io/github/stars/nshkrdotcom/med_fabric)](https://github.com/nshkrdotcom/med_fabric)
