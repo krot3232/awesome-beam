@@ -3,7 +3,7 @@
 |:-|-|-|-|:-|-|-
 |1|[erlsom](https://hex.pm/packages/erlsom)|1.5.2|2025-01-27|XML parser. Supports SAX style parsing as well as XML Schema based data mapping: create records from XML (and vice versa)|7845xxxx|[![35288](https://img.shields.io/github/stars/willemdj/erlsom)](https://github.com/willemdj/erlsom)
 |2|[covertool](https://hex.pm/packages/covertool)|2.0.7|2024-09-02|Build tool &amp; plugin for generating Cobertura XML reports|1168xxxx|[![33101](https://img.shields.io/github/stars/covertool/covertool)](https://github.com/covertool/covertool)
-|3|[fast_xml](https://hex.pm/packages/fast_xml)|1.1.61|2026-09-28|Fast Expat-based Erlang / Elixir XML parsing library|63xxxx|[![37300](https://img.shields.io/github/stars/processone/fast_xml)](https://github.com/processone/fast_xml)
+|3|[fast_xml](https://hex.pm/packages/fast_xml)|1.1.62|2026-12-22|Fast Expat-based Erlang / Elixir XML parsing library|63xxxx|[![37300](https://img.shields.io/github/stars/processone/fast_xml)](https://github.com/processone/fast_xml)
 |4|[feeder](https://hex.pm/packages/feeder)|2.3.2|2019-06-14|Stream parse RSS and Atom formatted XML feeds.|10xxxx|[![37341](https://img.shields.io/github/stars/michaelnisi/feeder)](https://github.com/michaelnisi/feeder)
 # Elixir XML
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
