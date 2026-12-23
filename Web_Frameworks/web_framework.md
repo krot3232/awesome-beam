@@ -1,13 +1,13 @@
 # Erlang Web Framework
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[nova](https://hex.pm/packages/nova)|0.21.1|2026-12-17|Web framework for the BEAM: Erlang, Elixir and LFE|9xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)
+|1|[nova](https://hex.pm/packages/nova)|0.21.2|2026-12-23|Web framework for the BEAM: Erlang, Elixir and LFE|9xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)
 |2|[nitro](https://hex.pm/packages/nitro)|11.4.16|2026-05-18|NITRO Nitrogen Web Framework|6xxxx|[![43586](https://img.shields.io/github/stars/synrc/nitro)](https://github.com/synrc/nitro)
 |3|[livery](https://hex.pm/packages/livery)|0.17.2|2026-12-17|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|2xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)
 |4|[canister](https://hex.pm/packages/canister)|0.1.3|2025-12-29|An Session Management tool for web frameworks - originally built for Nitrogen|6xxx|[![32100](https://img.shields.io/github/stars/nitrogen/canister)](https://github.com/nitrogen/canister)
 |5|[nitrogen_core](https://hex.pm/packages/nitrogen_core)|3.0.0-alpha.15|2026-07-27|Nitrogen Web Framework Core Library|5xxx|[![43588](https://img.shields.io/github/stars/nitrogen/nitrogen_core)](https://github.com/nitrogen/nitrogen_core)
 |6|[lfe_http](https://hex.pm/packages/lfe_http)|1.0.0|2025-10-29|General purpose data, functions, and utilities for use by LFE/Erlang HTTP clients, servers, URL-parsers, web frameworks, etc.|4xxx|[![41254](https://img.shields.io/github/stars/lfe-http/http)](https://github.com/lfe-http/http)
-|7|[nova_resilience](https://hex.pm/packages/nova_resilience)|1.0.6|2026-12-20|Production-grade resilience patterns for Nova web framework|3xxx|[![43728](https://img.shields.io/github/stars/novaframework/nova_resilience)](https://github.com/novaframework/nova_resilience)
+|7|[nova_resilience](https://hex.pm/packages/nova_resilience)|1.0.8|2026-12-23|Production-grade resilience patterns for Nova web framework|3xxx|[![43728](https://img.shields.io/github/stars/novaframework/nova_resilience)](https://github.com/novaframework/nova_resilience)
 |8|[arizona](https://hex.pm/packages/arizona)|0.4.0|2026-10-26|Real-time web framework for Erlang|2xxx|[![7497](https://img.shields.io/github/stars/arizona-framework/arizona)](https://github.com/arizona-framework/arizona)
 |9|[opentelemetry_nova](https://hex.pm/packages/opentelemetry_nova)|0.5.1|2026-11-08|OpenTelemetry instrumentation for the Nova web framework|9xx|[![44169](https://img.shields.io/github/stars/novaframework/opentelemetry_nova)](https://github.com/novaframework/opentelemetry_nova)
 |10|[webpage](https://hex.pm/packages/webpage)|1.0.0|2016-09-02|Yet another web framework for Erlang|6xx|[![67116](https://img.shields.io/github/stars/cthulhuology/webpage)](https://github.com/cthulhuology/webpage)

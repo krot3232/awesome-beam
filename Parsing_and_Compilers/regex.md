@@ -35,6 +35,7 @@
 |25|[superjson](https://hex.pm/packages/superjson)|0.1.0|2026-07-26|A SuperJSON decoder and encoder for Elixir, enabling seamless rehydration of complex JS/TS types(Dates, MapSets, Maps, BigInts, Regexps, and referential equalities) from SuperJSON payloads.|1xx|[![5965225](https://img.shields.io/github/stars/boxxxie/superjson)](https://github.com/boxxxie/superjson)
 |26|[nbpr_pcre2](https://hex.pm/packages/nbpr_pcre2)|10.49.0|2026-11-25|Perl-compatible regular expression library|1xx|[![11067868](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
 |27|[pii_catalog](https://hex.pm/packages/pii_catalog)|0.1.0|2026-11-13|Regexes and validators for 29 personal identifiers (email, phone, payment card, IBAN, EU VAT and European national ID numbers): check-digit and structure checks, and a scanner that finds them in text, most of them in one shared regex pass.|1xx|[![10557374](https://img.shields.io/github/stars/signalvaultio/pii_catalog)](https://github.com/signalvaultio/pii_catalog)
+|28|[debt_ceiling](https://hex.pm/packages/debt_ceiling)|0.1.0-alpha.1|2026-12-23|A ratchet for technical debt: count it today, and CI fails when it grows. Patterns, regexes, and calls of code tagged with @doc debt:.|0|[![12509929](https://img.shields.io/github/stars/bglusman/debt_ceiling)](https://github.com/bglusman/debt_ceiling)
 # Gleam Regex
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
