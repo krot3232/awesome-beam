@@ -1,8 +1,8 @@
 # Erlang Redis
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[eredis](https://hex.pm/packages/eredis)|1.7.1|2023-07-11|Non-blocking Redis client with focus on performance and robustness.|1633xxxx|[![35170](https://img.shields.io/github/stars/Nordix/eredis)](https://github.com/Nordix/eredis)
-|2|[eredis_cluster](https://hex.pm/packages/eredis_cluster)|0.9.0|2022-07-29|An erlang wrapper for eredis library to support cluster mode|175xxxx|[![35171](https://img.shields.io/github/stars/Nordix/eredis_cluster)](https://github.com/Nordix/eredis_cluster)
+|1|[eredis](https://hex.pm/packages/eredis)|1.7.1|2023-07-11|Non-blocking Redis client with focus on performance and robustness.|1634xxxx|[![35170](https://img.shields.io/github/stars/Nordix/eredis)](https://github.com/Nordix/eredis)
+|2|[eredis_cluster](https://hex.pm/packages/eredis_cluster)|0.9.0|2022-07-29|An erlang wrapper for eredis library to support cluster mode|176xxxx|[![35171](https://img.shields.io/github/stars/Nordix/eredis_cluster)](https://github.com/Nordix/eredis_cluster)
 |3|[mc_eredis](https://hex.pm/packages/mc_eredis)|3.0.1|2026-10-19|Erlang Redis Client|7xxxx|[![42201](https://img.shields.io/github/stars/miniclip/eredis)](https://github.com/miniclip/eredis)
 |4|[redo](https://hex.pm/packages/redo)|2.0.1|2015-05-28|Pipelined Redis Erlang Driver|4xxxx|[![63050](https://img.shields.io/github/stars/heroku/redo)](https://github.com/heroku/redo)
 |5|[eredis_sync](https://hex.pm/packages/eredis_sync)|0.1.4|2020-11-17|A direct Redis client operating on a TCP socket|2xxxx|[![35175](https://img.shields.io/github/stars/funbox/eredis_sync)](https://github.com/funbox/eredis_sync)
@@ -17,9 +17,9 @@
 # Elixir Redis
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4711xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)
-|2|[hammer_backend_redis](https://hex.pm/packages/hammer_backend_redis)|7.4.0|2026-12-01|Redis backend for Hammer rate-limiter|2350xxxx|[![39330](https://img.shields.io/github/stars/ExHammer/hammer-backend-redis)](https://github.com/ExHammer/hammer-backend-redis)
-|3|[phoenix_pubsub_redis](https://hex.pm/packages/phoenix_pubsub_redis)|3.1.1|2026-04-14|The Redis PubSub adapter for the Phoenix framework|365xxxx|[![44914](https://img.shields.io/github/stars/phoenixframework/phoenix_pubsub_redis)](https://github.com/phoenixframework/phoenix_pubsub_redis)
+|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4713xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)
+|2|[hammer_backend_redis](https://hex.pm/packages/hammer_backend_redis)|7.4.0|2026-12-01|Redis backend for Hammer rate-limiter|2351xxxx|[![39330](https://img.shields.io/github/stars/ExHammer/hammer-backend-redis)](https://github.com/ExHammer/hammer-backend-redis)
+|3|[phoenix_pubsub_redis](https://hex.pm/packages/phoenix_pubsub_redis)|3.1.1|2026-04-14|The Redis PubSub adapter for the Phoenix framework|366xxxx|[![44914](https://img.shields.io/github/stars/phoenixframework/phoenix_pubsub_redis)](https://github.com/phoenixframework/phoenix_pubsub_redis)
 |4|[nebulex_redis_adapter](https://hex.pm/packages/nebulex_redis_adapter)|3.1.0|2026-10-18|Nebulex adapter for Redis|214xxxx|[![43257](https://img.shields.io/github/stars/elixir-nebulex/nebulex_redis_adapter)](https://github.com/elixir-nebulex/nebulex_redis_adapter)
 |5|[exredis](https://hex.pm/packages/exredis)|0.3.0|2019-07-31|Redis client for Elixir|133xxxx|[![36725](https://img.shields.io/github/stars/artemeff/exredis)](https://github.com/artemeff/exredis)
 |6|[verk](https://hex.pm/packages/verk)|1.7.3|2021-09-14|Verk is a job processing system backed by Redis.|91xxxx|[![66839](https://img.shields.io/github/stars/edgurgel/verk)](https://github.com/edgurgel/verk)
@@ -68,8 +68,8 @@
 |49|[redis_server_wrapper](https://hex.pm/packages/redis_server_wrapper)|0.7.4|2026-07-30|Manage redis-server processes from Elixir -- single instances, clusters, and sentinel topologies with GenServer lifecycle management|4xxx|[![63030](https://img.shields.io/github/stars/joshrotenberg/redis_server_wrapper)](https://github.com/joshrotenberg/redis_server_wrapper)
 |50|[eredis_sub](https://hex.pm/packages/eredis_sub)|0.1.0|2026-07-13|Elixir wrapper for Eredis pub/sub functionality|3xxx|[![35174](https://img.shields.io/github/stars/loopsocial/eredis_sub)](https://github.com/loopsocial/eredis_sub)
 |51|[guardian_redis](https://hex.pm/packages/guardian_redis)|0.2.0|2024-03-01|Redis adapter for Guardian DB|3xxx|[![39251](https://img.shields.io/github/stars/alexfilatov/guardian_redis)](https://github.com/alexfilatov/guardian_redis)
-|52|[red](https://hex.pm/packages/red)|0.2.0|2017-08-07|Persists relations between entities in Redis|3xxx|[![46475](https://img.shields.io/github/stars/rodrigues/red)](https://github.com/rodrigues/red)
-|53|[redix_cluster_remastered](https://hex.pm/packages/redix_cluster_remastered)|1.2.1|2019-04-28|A client for managing the connection to a Redis Cluster using Redix as a client.|3xxx|[![63038](https://img.shields.io/github/stars/SpotIM/redix-cluster)](https://github.com/SpotIM/redix-cluster)
+|52|[redix_cluster_remastered](https://hex.pm/packages/redix_cluster_remastered)|1.2.1|2019-04-28|A client for managing the connection to a Redis Cluster using Redix as a client.|3xxx|[![63038](https://img.shields.io/github/stars/SpotIM/redix-cluster)](https://github.com/SpotIM/redix-cluster)
+|53|[red](https://hex.pm/packages/red)|0.2.0|2017-08-07|Persists relations between entities in Redis|3xxx|[![46475](https://img.shields.io/github/stars/rodrigues/red)](https://github.com/rodrigues/red)
 |54|[rediscovery](https://hex.pm/packages/rediscovery)|0.5.0|2021-06-18|Node discovery using redis|3xxx|[![63019](https://img.shields.io/github/stars/jeffutter/rediscovery)](https://github.com/jeffutter/rediscovery)
 |55|[hyde](https://hex.pm/packages/hyde)|0.0.1|2016-04-01|Feature Toggles for Elixir - Basic Redis backed feature toggles for individual users or named groups|3xxx|[![39847](https://img.shields.io/github/stars/beautifulcode/hyde)](https://github.com/beautifulcode/hyde)
 |56|[hammer_backend_eredis_clu ster ](https://hex.pm/packages/hammer_backend_eredis_cluster)|2.0.0|2026-07-11|Clustered Redis backend for Hammer rate-limiter|3xxx|
@@ -141,6 +141,6 @@
 |6|[crabbucket_redis](https://hex.pm/packages/crabbucket_redis)|0.1.0|2024-07-21|Gleam + Redis token bucket rate limiting library|4xx|[![33161](https://img.shields.io/github/stars/skinkade/crabbucket_redis)](https://github.com/skinkade/crabbucket_redis)
 |7|[radish_fork](https://hex.pm/packages/radish_fork)|0.15.0|2024-05-06|A Gleam client for Valkey, KeyDB, Redis and other tools with compatible APIs|4xx|[![46076](https://img.shields.io/github/stars/rojnwa/radish)](https://github.com/rojnwa/radish)
 |8|[keystore](https://hex.pm/packages/keystore)|1.0.0|2025-09-11|An in-memory datastructure key-value store similar to Redis|4xx|
-|9|[pevensie_redis](https://hex.pm/packages/pevensie_redis)|1.0.0|2024-12-30|The official Redis-compatible driver for the Pevensie framework|3xx|[![44690](https://img.shields.io/github/stars/Pevensie/pevensie_redis)](https://github.com/Pevensie/pevensie_redis)
-|10|[testcontainer_formulas](https://hex.pm/packages/testcontainer_formulas)|1.0.0|2026-04-29|Ready-to-use, fully customizable Testcontainer formulas for Gleam (postgres, redis, …).|3xx|[![65704](https://img.shields.io/github/stars/lupodevelop/testcontainer_formulas)](https://github.com/lupodevelop/testcontainer_formulas)
-|11|[glered](https://hex.pm/packages/glered)|0.1.0|2026-12-22|A Valkey and Redis client with cluster, pub/sub, TLS and automatic pipelining, built on Ericsson&#039;s ered|0|[![12401078](https://img.shields.io/github/stars/ashton/glered)](https://github.com/ashton/glered)
+|9|[testcontainer_formulas](https://hex.pm/packages/testcontainer_formulas)|2.0.0|2026-12-22|Ready-to-use, fully customizable Testcontainer formulas for Gleam (postgres, redis, …).|3xx|[![65704](https://img.shields.io/github/stars/lupodevelop/testcontainer_formulas)](https://github.com/lupodevelop/testcontainer_formulas)
+|10|[pevensie_redis](https://hex.pm/packages/pevensie_redis)|1.0.0|2024-12-30|The official Redis-compatible driver for the Pevensie framework|3xx|[![44690](https://img.shields.io/github/stars/Pevensie/pevensie_redis)](https://github.com/Pevensie/pevensie_redis)
+|11|[glered](https://hex.pm/packages/glered)|0.1.0|2026-12-22|A Valkey and Redis client with cluster, pub/sub, TLS and automatic pipelining, built on Ericsson&#039;s ered|8x|[![12401078](https://img.shields.io/github/stars/ashton/glered)](https://github.com/ashton/glered)
