@@ -1,7 +1,7 @@
 # Erlang HTTP server
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[cowboy](https://hex.pm/packages/cowboy)|2.23.0|2026-12-18|Small, fast, modern HTTP server.|15446xxxx|[![33105](https://img.shields.io/github/stars/ninenines/cowboy)](https://github.com/ninenines/cowboy)
+|1|[cowboy](https://hex.pm/packages/cowboy)|2.23.0|2026-12-18|Small, fast, modern HTTP server.|15453xxxx|[![33105](https://img.shields.io/github/stars/ninenines/cowboy)](https://github.com/ninenines/cowboy)
 |2|[elli](https://hex.pm/packages/elli)|3.3.0|2020-07-07|Erlang web server for HTTP APIs|47xxxx|[![34924](https://img.shields.io/github/stars/elli-lib/elli)](https://github.com/elli-lib/elli)
 |3|[cowboy_otel](https://hex.pm/packages/cowboy_otel)|0.2.0|2024-10-11|Cowboy stream and middleware for opentelemetry http server spans|2xxxx|[![33108](https://img.shields.io/github/stars/kivra/cowboy-otel)](https://github.com/kivra/cowboy-otel)
 |4|[roadrunner](https://hex.pm/packages/roadrunner)|0.17.0-rc.1|2026-11-25|Pure-Erlang HTTP/1.1, HTTP/2, HTTP/3, and WebSocket server. Beep beep.|1xxxx|[![3002014](https://img.shields.io/github/stars/arizona-framework/roadrunner)](https://github.com/arizona-framework/roadrunner)
@@ -19,7 +19,7 @@
 # Elixir HTTP server
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[bandit](https://hex.pm/packages/bandit)|1.16.0|2026-12-11|A pure-Elixir HTTP server built for Plug &amp; WebSock apps|2099xxxx|[![31175](https://img.shields.io/github/stars/mtrudel/bandit)](https://github.com/mtrudel/bandit)
+|1|[bandit](https://hex.pm/packages/bandit)|1.16.0|2026-12-11|A pure-Elixir HTTP server built for Plug &amp; WebSock apps|2110xxxx|[![31175](https://img.shields.io/github/stars/mtrudel/bandit)](https://github.com/mtrudel/bandit)
 |2|[bypass](https://hex.pm/packages/bypass)|2.1.0|2020-11-13|Bypass provides a quick way to create a custom plug that can be put in place instead of anactual HTTP server to return prebaked responses to client requests. This is helpful when youwant to create a mock HTTP server and test how your HTTP client handles different types ofserver responses.|1373xxxx|[![31998](https://img.shields.io/github/stars/PSPDFKit-labs/bypass)](https://github.com/PSPDFKit-labs/bypass)
 |3|[ace](https://hex.pm/packages/ace)|0.19.0|2020-11-21|HTTP web server and client, supports http1 and http2|215xxxx|[![1317](https://img.shields.io/github/stars/crowdhailer/ace)](https://github.com/crowdhailer/ace)
 |4|[plug_signature](https://hex.pm/packages/plug_signature)|0.11.0|2023-03-07|Server side implementation of IETF HTTP signature draft as a reusable Plug|77xxxx|[![45356](https://img.shields.io/github/stars/voltone/plug_signature)](https://github.com/voltone/plug_signature)
@@ -32,7 +32,7 @@
 |11|[lasso](https://hex.pm/packages/lasso)|0.1.4|2025-02-11|Simulate remote HTTP services with local Bandit servers.|4xxxx|[![41121](https://img.shields.io/github/stars/claytongentry/lasso)](https://github.com/claytongentry/lasso)
 |12|[buckaroo](https://hex.pm/packages/buckaroo)|0.4.2|2022-10-04|Simple :cowboy (v2) webserver with support for SSE and WebSockets.|2xxxx|[![31891](https://img.shields.io/github/stars/IanLuites/buckaroo)](https://github.com/IanLuites/buckaroo)
 |13|[echo_boy](https://hex.pm/packages/echo_boy)|0.6.1|2020-03-28|HTTP and WebSocket echo server as an OTP Application|2xxxx|[![34303](https://img.shields.io/github/stars/rupurt/echo_boy)](https://github.com/rupurt/echo_boy)
-|14|[attesto_mcp_server](https://hex.pm/packages/attesto_mcp_server)|3.19.0|2026-12-16|Authenticated Attesto-native MCP server with HTTP and stdio transports|1xxxx|[![7332643](https://img.shields.io/github/stars/XukuLLC/attesto_mcp_server)](https://github.com/XukuLLC/attesto_mcp_server)
+|14|[attesto_mcp_server](https://hex.pm/packages/attesto_mcp_server)|3.21.0|2026-12-23|Authenticated Attesto-native MCP server with HTTP and stdio transports|1xxxx|[![7332643](https://img.shields.io/github/stars/XukuLLC/attesto_mcp_server)](https://github.com/XukuLLC/attesto_mcp_server)
 |15|[mcp_elixir_sdk](https://hex.pm/packages/mcp_elixir_sdk)|1.1.0|2026-07-13|Official-style Elixir SDK for the Model Context Protocol (MCP) — client and server with stdio and Streamable HTTP transports.|6xxx|[![42211](https://img.shields.io/github/stars/JohnSmall/mcp-elixir-sdk)](https://github.com/JohnSmall/mcp-elixir-sdk)
 |16|[urchin](https://hex.pm/packages/urchin)|0.4.0|2026-06-14|A Model Context Protocol (MCP) server library for Elixir, implementing the 2025-11-25 specification over the Streamable HTTP transport.|6xxx|[![3758453](https://img.shields.io/github/stars/urth-inc/urchin)](https://github.com/urth-inc/urchin)
 |17|[noizu_mcp](https://hex.pm/packages/noizu_mcp)|0.6.5|2026-11-12|Model Context Protocol (MCP) for Elixir — server and client, full spec surface(tools, resources, prompts, sampling, elicitation, roots) over stdio andStreamable HTTP transports. Behaviour-driven core with an optional macro DSL.|5xxx|
@@ -82,7 +82,7 @@
 # Gleam HTTP server
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[gleam_http](https://hex.pm/packages/gleam_http)|4.5.0|2026-12-17|Types and functions for Gleam HTTP clients and servers|90xxxx|[![38377](https://img.shields.io/github/stars/gleam-lang/http)](https://github.com/gleam-lang/http)
+|1|[gleam_http](https://hex.pm/packages/gleam_http)|4.5.0|2026-12-17|Types and functions for Gleam HTTP clients and servers|91xxxx|[![38377](https://img.shields.io/github/stars/gleam-lang/http)](https://github.com/gleam-lang/http)
 |2|[rsvp](https://hex.pm/packages/rsvp)|2.0.0|2026-05-04|Send HTTP requests from Lustre applications and server components.|6xxxx|[![63524](https://img.shields.io/github/stars/hayleigh-dot-dev/rsvp)](https://github.com/hayleigh-dot-dev/rsvp)
 |3|[ewe](https://hex.pm/packages/ewe)|9.0.0|2026-09-30|🐑 a fluffy HTTP/1 and HTTP/2 web server for Gleam|1xxxx|[![35545](https://img.shields.io/github/stars/vshakitskiy/ewe)](https://github.com/vshakitskiy/ewe)
 |4|[gleam_elli](https://hex.pm/packages/gleam_elli)|3.0.0|2025-06-02|Run Gleam HTTP services with the Elli web server|1xxxx|[![38364](https://img.shields.io/github/stars/gleam-lang/elli)](https://github.com/gleam-lang/elli)
@@ -94,8 +94,8 @@
 |10|[http_server_mock](https://hex.pm/packages/http_server_mock)|2.0.0|2026-08-22|WireMock-style HTTP mock server for Gleam - core API: stubs, requests, and mock server lifecycle|5xx|[![3016247](https://img.shields.io/github/stars/atomfinger/http_server_mock)](https://github.com/atomfinger/http_server_mock)
 |11|[skir_gleam_rpc](https://hex.pm/packages/skir_gleam_rpc)|1.0.3|2026-12-12|Pure-BEAM HTTP/2 streaming RPC server and client for Skir in Gleam — zero-dependency alternative to gRPC with all 4 streaming modes, TLS/mTLS, and RPC Studio.|4xx|[![11827431](https://img.shields.io/github/stars/gepheum/skir)](https://github.com/gepheum/skir)
 |12|[http_server_mock_erlang](https://hex.pm/packages/http_server_mock_erlang)|2.0.0|2026-08-22|Erlang/OTP runtime for http_server_mock: mist HTTP server + OTP actor|4xx|[![3016248](https://img.shields.io/github/stars/atomfinger/http_server_mock)](https://github.com/atomfinger/http_server_mock)
-|13|[plume](https://hex.pm/packages/plume)|1.0.1|2026-05-24|Sensible HTTP security headers for Gleam web servers, inspired by helmet.|4xx|[![3257691](https://img.shields.io/github/stars/scott-ray-wilson/plume)](https://github.com/scott-ray-wilson/plume)
-|14|[roadrunner_gleam](https://hex.pm/packages/roadrunner_gleam)|0.2.1|2026-11-12|Run Gleam web apps on Roadrunner, the pure-Erlang HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server|4xx|[![10466530](https://img.shields.io/github/stars/arizona-framework/roadrunner_gleam)](https://github.com/arizona-framework/roadrunner_gleam)
+|13|[roadrunner_gleam](https://hex.pm/packages/roadrunner_gleam)|0.2.1|2026-11-12|Run Gleam web apps on Roadrunner, the pure-Erlang HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server|4xx|[![10466530](https://img.shields.io/github/stars/arizona-framework/roadrunner_gleam)](https://github.com/arizona-framework/roadrunner_gleam)
+|14|[plume](https://hex.pm/packages/plume)|1.0.1|2026-05-24|Sensible HTTP security headers for Gleam web servers, inspired by helmet.|4xx|[![3257691](https://img.shields.io/github/stars/scott-ray-wilson/plume)](https://github.com/scott-ray-wilson/plume)
 |15|[http_server_mock_js](https://hex.pm/packages/http_server_mock_js)|2.0.0|2026-08-22|JavaScript/Node.js runtime for http_server_mock, Worker thread HTTP server|4xx|[![3016249](https://img.shields.io/github/stars/atomfinger/http_server_mock)](https://github.com/atomfinger/http_server_mock)
 |16|[gleam_httpd](https://hex.pm/packages/gleam_httpd)|1.0.0|2026-09-07|Gleam bindings to Erlang&#039;s built in HTTP server, httpd|3xx|[![7846601](https://img.shields.io/github/stars/gleam-lang/httpd)](https://github.com/gleam-lang/httpd)
 |17|[wisp_roadrunner](https://hex.pm/packages/wisp_roadrunner)|0.2.0|2026-11-12|Run Wisp apps on Roadrunner, the pure-Erlang HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server|2xx|[![10470699](https://img.shields.io/github/stars/arizona-framework/wisp_roadrunner)](https://github.com/arizona-framework/wisp_roadrunner)

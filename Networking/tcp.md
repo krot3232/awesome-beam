@@ -1,7 +1,7 @@
 # Erlang TCP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16923xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)
+|1|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16931xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)
 |2|[eredis_sync](https://hex.pm/packages/eredis_sync)|0.1.4|2020-11-17|A direct Redis client operating on a TCP socket|2xxxx|[![35175](https://img.shields.io/github/stars/funbox/eredis_sync)](https://github.com/funbox/eredis_sync)
 |3|[cloudi_service_tcp](https://hex.pm/packages/cloudi_service_tcp)|2.0.7|2023-10-26|Erlang/Elixir Cloud Framework TCP Service|1xxxx|[![32635](https://img.shields.io/github/stars/CloudI/cloudi_service_tcp)](https://github.com/CloudI/cloudi_service_tcp)
 |4|[teacup](https://hex.pm/packages/teacup)|0.3.4|2016-04-15|Simple TCP client library for Erlang|8xxx|
@@ -23,7 +23,7 @@
 |8|[ahab](https://hex.pm/packages/ahab)|0.1.1|2016-03-03|A lightweight, low latency TCP acceptor pool for Elixir.|1xxxx|
 |9|[logger_logentries_backend](https://hex.pm/packages/logger_logentries_backend)|0.0.1|2015-12-20|A Logger backend to support the Logentries service(logentries.com) TCP input log mechanism|1xxxx|[![41662](https://img.shields.io/github/stars/sysdia-solutions/logger_logentries_backend)](https://github.com/sysdia-solutions/logger_logentries_backend)
 |10|[chatter](https://hex.pm/packages/chatter)|0.0.15|2016-06-04|Chatter is extracted from the ScaleSmall project as a standalone piece.This may be used independently to broadcast messages to a set of nodes.It uses a mixture of UDP multicast and TCP to deliver messages and triesto minimize network traffic while doing so.|1xxxx|[![32342](https://img.shields.io/github/stars/dbeck/chatter_ex)](https://github.com/dbeck/chatter_ex)
-|11|[ferricstore_sdk](https://hex.pm/packages/ferricstore_sdk)|0.19.1|2026-12-22|Official Elixir SDK for FerricStore over native TCP and stateless HTTP.|4xxx|[![4495886](https://img.shields.io/github/stars/ferricstore/ferricstore-elixir)](https://github.com/ferricstore/ferricstore-elixir)
+|11|[ferricstore_sdk](https://hex.pm/packages/ferricstore_sdk)|0.20.0|2026-12-23|Official Elixir SDK for FerricStore over native TCP and stateless HTTP.|4xxx|[![4495886](https://img.shields.io/github/stars/ferricstore/ferricstore-elixir)](https://github.com/ferricstore/ferricstore-elixir)
 |12|[clickhouse_adapter_ecto](https://hex.pm/packages/clickhouse_adapter_ecto)|1.1.0|2026-12-02|An Ecto adapter for ClickHouse that speaks its native TCP protocol.|2xxx|[![6149591](https://img.shields.io/github/stars/mfeckie/clickhouse_adapter_elixir)](https://github.com/mfeckie/clickhouse_adapter_elixir)
 |13|[modbuzz](https://hex.pm/packages/modbuzz)|0.3.0|2026-06-13|Yet another MODBUS library, supporting both TCP and RTU, providing gateway functionality.|2xxx|[![42833](https://img.shields.io/github/stars/tombo-works/modbuzz)](https://github.com/tombo-works/modbuzz)
 |14|[modbus_tcp_server](https://hex.pm/packages/modbus_tcp_server)|1.1.0|2017-01-09|A Modbus TCP Server Implementation|1xxx|
@@ -43,7 +43,7 @@
 |28|[yaads](https://hex.pm/packages/yaads)|0.1.2|2026-11-10|Beckhoff ADS in pure Elixir: a client for TwinCAT PLCs that reads, writes and watches variables by name, over TCP or Secure ADS (TLS), and finds PLCs and adds and deletes routes over UDP, without C in the BEAM.|3xx|[![10031630](https://img.shields.io/github/stars/tallakt/yaads)](https://github.com/tallakt/yaads)
 |29|[meshcore](https://hex.pm/packages/meshcore)|0.1.0|2026-11-09|Elixir client for MeshCore companion radios over serial, TCP and BLE. A port of the meshcore_py library.|2xx|[![10346006](https://img.shields.io/github/stars/nyannus/meshcore_ex)](https://github.com/nyannus/meshcore_ex)
 |30|[avmodbus](https://hex.pm/packages/avmodbus)|0.1.0|2026-10-28|Modbus RTU, ASCII, and TCP library designed for AtomVM|2xx|[![9776579](https://img.shields.io/github/stars/piyopiyoex/avmodbus)](https://github.com/piyopiyoex/avmodbus)
-|31|[nbpr_socketcand](https://hex.pm/packages/nbpr_socketcand)|0.1.1|2026-11-25|Daemon providing access to CAN interfaces over TCP (socketcand), packaged for Nerves|1xx|[![11067872](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
+|31|[nbpr_socketcand](https://hex.pm/packages/nbpr_socketcand)|0.1.1|2026-11-25|Daemon providing access to CAN interfaces over TCP (socketcand), packaged for Nerves|2xx|[![11067872](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
 # Gleam TCP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

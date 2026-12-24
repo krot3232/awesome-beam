@@ -2,11 +2,11 @@
 ## HTTP server
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[cowboy](https://hex.pm/packages/cowboy)|2.23.0|2026-12-18|Small, fast, modern HTTP server.|15446xxxx|[![33105](https://img.shields.io/github/stars/ninenines/cowboy)](https://github.com/ninenines/cowboy)|erlang
-|2|[bandit](https://hex.pm/packages/bandit)|1.16.0|2026-12-11|A pure-Elixir HTTP server built for Plug &amp; WebSock apps|2099xxxx|[![31175](https://img.shields.io/github/stars/mtrudel/bandit)](https://github.com/mtrudel/bandit)|elixir
+|1|[cowboy](https://hex.pm/packages/cowboy)|2.23.0|2026-12-18|Small, fast, modern HTTP server.|15453xxxx|[![33105](https://img.shields.io/github/stars/ninenines/cowboy)](https://github.com/ninenines/cowboy)|erlang
+|2|[bandit](https://hex.pm/packages/bandit)|1.16.0|2026-12-11|A pure-Elixir HTTP server built for Plug &amp; WebSock apps|2110xxxx|[![31175](https://img.shields.io/github/stars/mtrudel/bandit)](https://github.com/mtrudel/bandit)|elixir
 |3|[bypass](https://hex.pm/packages/bypass)|2.1.0|2020-11-13|Bypass provides a quick way to create a custom plug that can be put in place instead of anactual HTTP server to return prebaked responses to client requests. This is helpful when youwant to create a mock HTTP server and test how your HTTP client handles different types ofserver responses.|1373xxxx|[![31998](https://img.shields.io/github/stars/PSPDFKit-labs/bypass)](https://github.com/PSPDFKit-labs/bypass)|elixir
 |4|[ace](https://hex.pm/packages/ace)|0.19.0|2020-11-21|HTTP web server and client, supports http1 and http2|215xxxx|[![1317](https://img.shields.io/github/stars/crowdhailer/ace)](https://github.com/crowdhailer/ace)|elixir
-|5|[gleam_http](https://hex.pm/packages/gleam_http)|4.5.0|2026-12-17|Types and functions for Gleam HTTP clients and servers|90xxxx|[![38377](https://img.shields.io/github/stars/gleam-lang/http)](https://github.com/gleam-lang/http)|gleam
+|5|[gleam_http](https://hex.pm/packages/gleam_http)|4.5.0|2026-12-17|Types and functions for Gleam HTTP clients and servers|91xxxx|[![38377](https://img.shields.io/github/stars/gleam-lang/http)](https://github.com/gleam-lang/http)|gleam
 |6|[elli](https://hex.pm/packages/elli)|3.3.0|2020-07-07|Erlang web server for HTTP APIs|47xxxx|[![34924](https://img.shields.io/github/stars/elli-lib/elli)](https://github.com/elli-lib/elli)|erlang
 |7|[rsvp](https://hex.pm/packages/rsvp)|2.0.0|2026-05-04|Send HTTP requests from Lustre applications and server components.|6xxxx|[![63524](https://img.shields.io/github/stars/hayleigh-dot-dev/rsvp)](https://github.com/hayleigh-dot-dev/rsvp)|gleam
 |8|[cowboy_otel](https://hex.pm/packages/cowboy_otel)|0.2.0|2024-10-11|Cowboy stream and middleware for opentelemetry http server spans|2xxxx|[![33108](https://img.shields.io/github/stars/kivra/cowboy-otel)](https://github.com/kivra/cowboy-otel)|erlang
@@ -14,10 +14,10 @@
 ## HTTP client
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[hackney](https://hex.pm/packages/hackney)|4.15.0|2026-12-17|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17674xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)|erlang
-|2|[httpoison](https://hex.pm/packages/httpoison)|3.0.1|2026-11-12|Yet Another HTTP client for Elixir powered by hackney|13491xxxx|[![39775](https://img.shields.io/github/stars/edgurgel/httpoison)](https://github.com/edgurgel/httpoison)|elixir
-|3|[tesla](https://hex.pm/packages/tesla)|1.23.0|2026-11-08|HTTP client library, with support for middleware and multiple adapters.|7694xxxx|[![65658](https://img.shields.io/github/stars/elixir-tesla/tesla)](https://github.com/elixir-tesla/tesla)|elixir
-|4|[mint](https://hex.pm/packages/mint)|1.12.1|2026-12-14|Small and composable HTTP client.|7432xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)|elixir
+|1|[hackney](https://hex.pm/packages/hackney)|4.15.0|2026-12-17|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17679xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)|erlang
+|2|[httpoison](https://hex.pm/packages/httpoison)|3.0.1|2026-11-12|Yet Another HTTP client for Elixir powered by hackney|13493xxxx|[![39775](https://img.shields.io/github/stars/edgurgel/httpoison)](https://github.com/edgurgel/httpoison)|elixir
+|3|[tesla](https://hex.pm/packages/tesla)|1.23.0|2026-11-08|HTTP client library, with support for middleware and multiple adapters.|7697xxxx|[![65658](https://img.shields.io/github/stars/elixir-tesla/tesla)](https://github.com/elixir-tesla/tesla)|elixir
+|4|[mint](https://hex.pm/packages/mint)|1.12.1|2026-12-14|Small and composable HTTP client.|7445xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)|elixir
 |5|[ibrowse](https://hex.pm/packages/ibrowse)|4.5.0|2026-05-01|Erlang HTTP client application|5626xxxx|[![39902](https://img.shields.io/github/stars/cmullaparthi/ibrowse)](https://github.com/cmullaparthi/ibrowse)|erlang
 |6|[grpc_gun](https://hex.pm/packages/grpc_gun)|2.0.1|2022-07-27|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|5583xxxx|[![39191](https://img.shields.io/github/stars/elixir-grpc/gun)](https://github.com/elixir-grpc/gun)|erlang
 |7|[gleam_httpc](https://hex.pm/packages/gleam_httpc)|5.1.0|2026-12-06|Gleam bindings to Erlang&#039;s built in HTTP client, httpc|40xxxx|[![38378](https://img.shields.io/github/stars/gleam-lang/httpc)](https://github.com/gleam-lang/httpc)|gleam
@@ -38,7 +38,7 @@
 ## TCP
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16923xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)|erlang
+|1|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16931xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)|erlang
 |2|[extreme](https://hex.pm/packages/extreme)|1.2.1|2026-10-21|Elixir TCP client for EventStore.|13xxxx|[![37014](https://img.shields.io/github/stars/exponentially/extreme)](https://github.com/exponentially/extreme)|elixir
 |3|[modbus](https://hex.pm/packages/modbus)|0.4.0|2022-02-23|Modbus library with TCP Master &amp; Slave implementation.|13xxxx|[![42830](https://img.shields.io/github/stars/samuelventura/modbus)](https://github.com/samuelventura/modbus)|elixir
 |4|[socket_tcp_bridge](https://hex.pm/packages/socket_tcp_bridge)|0.1.0|2017-03-18|Bridge between unix socket and tcp port. You can redirect UNIX socket (e.g. Docker API) to TCP port.|9xxxx|[![64562](https://img.shields.io/github/stars/mizalewski/elixir-unixbridge)](https://github.com/mizalewski/elixir-unixbridge)|elixir
@@ -62,8 +62,8 @@
 ## WebSocket
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[websock](https://hex.pm/packages/websock)|0.5.4|2026-12-11|A specification for WebSocket connections|4363xxxx|[![67126](https://img.shields.io/github/stars/phoenixframework/websock)](https://github.com/phoenixframework/websock)|elixir
-|2|[mint_web_socket](https://hex.pm/packages/mint_web_socket)|1.0.6|2026-08-12|HTTP/1 and HTTP/2 WebSocket support for Mint|308xxxx|[![42651](https://img.shields.io/github/stars/elixir-mint/mint_web_socket)](https://github.com/elixir-mint/mint_web_socket)|elixir
+|1|[websock](https://hex.pm/packages/websock)|0.5.4|2026-12-11|A specification for WebSocket connections|4377xxxx|[![67126](https://img.shields.io/github/stars/phoenixframework/websock)](https://github.com/phoenixframework/websock)|elixir
+|2|[mint_web_socket](https://hex.pm/packages/mint_web_socket)|1.0.6|2026-08-12|HTTP/1 and HTTP/2 WebSocket support for Mint|309xxxx|[![42651](https://img.shields.io/github/stars/elixir-mint/mint_web_socket)](https://github.com/elixir-mint/mint_web_socket)|elixir
 |3|[absinthe_graphql_ws](https://hex.pm/packages/absinthe_graphql_ws)|0.3.6|2022-07-29|Add graphql-ws websocket transport for Absinthe|184xxxx|[![64](https://img.shields.io/github/stars/geometerio/absinthe_graphql_ws)](https://github.com/geometerio/absinthe_graphql_ws)|elixir
 |4|[gramps](https://hex.pm/packages/gramps)|6.0.1|2026-04-18|A Gleam HTTP and WebSocket helper library|49xxxx|[![39073](https://img.shields.io/github/stars/rawhat/gramps)](https://github.com/rawhat/gramps)|gleam
 |5|[erlang_ws](https://hex.pm/packages/erlang_ws)|0.7.0|2026-12-14|WebSocket protocol library for Erlang (RFC 6455 / RFC 8441 / RFC 9220)|2xxxx|[![35211](https://img.shields.io/github/stars/benoitc/erlang_ws)](https://github.com/benoitc/erlang_ws)|erlang
@@ -77,14 +77,14 @@
 |1|[grpc_cowlib](https://hex.pm/packages/grpc_cowlib)|2.8.1|2019-12-24|gRPC forked cowlib: Support library for manipulating Web protocols.|5115xxxx|[![39189](https://img.shields.io/github/stars/elixir-grpc/cowlib)](https://github.com/elixir-grpc/cowlib)|erlang
 |2|[grpc_mock](https://hex.pm/packages/grpc_mock)|0.3.0|2018-12-20|GrpcMock is mocking library for [Elixir gRPC implementation](https://github.com/tony612/grpc-elixir).It provides seamless mock creation based on pb.ex definition andusual mocking &quot;expect&quot; - &quot;verify&quot; mechanisms.|83xxxx|[![39193](https://img.shields.io/github/stars/renderedtext/grpc-mock)](https://github.com/renderedtext/grpc-mock)|elixir
 |3|[grpc_fresha](https://hex.pm/packages/grpc_fresha)|0.6.7|2025-07-28|The Elixir implementation of gRPC|60xxxx|[![39190](https://img.shields.io/github/stars/surgeventures/grpc)](https://github.com/surgeventures/grpc)|elixir
-|4|[grpc_core](https://hex.pm/packages/grpc_core)|1.1.0|2026-11-13|Core gRPC types, codecs, and utilities for Elixir|48xxxx||elixir
+|4|[grpc_core](https://hex.pm/packages/grpc_core)|1.1.0|2026-11-13|Core gRPC types, codecs, and utilities for Elixir|49xxxx||elixir
 |5|[skir_client](https://hex.pm/packages/skir_client)|1.0.14|2026-12-12|Gleam runtime for Skir — schema language, JSON &amp; binary serialization, tagged unions, and HTTP RPCs as an alternative to Protocol Buffers and gRPC across 20 languages.|2xxx|[![64349](https://img.shields.io/github/stars/gepheum/skir)](https://github.com/gepheum/skir)|gleam
 |6|[grpc_update](https://hex.pm/packages/grpc_update)|2.0.0|2022-06-22|The Elixir implementation of gRPC|8xx||erlang
 |7|[roadrunner_grpc_protobuf](https://hex.pm/packages/roadrunner_grpc_protobuf)|0.1.0-rc.1|2026-11-25|Protocol Buffers for Roadrunner&#039;s gRPC, with gpb.|2xx|[![11095284](https://img.shields.io/github/stars/arizona-framework/roadrunner_grpc_protobuf)](https://github.com/arizona-framework/roadrunner_grpc_protobuf)|erlang
 ## DNS
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[dns_cluster](https://hex.pm/packages/dns_cluster)|0.3.1|2026-10-01|Simple DNS clustering for distributed Elixir nodes|1123xxxx|[![33952](https://img.shields.io/github/stars/phoenixframework/dns_cluster)](https://github.com/phoenixframework/dns_cluster)|elixir
+|1|[dns_cluster](https://hex.pm/packages/dns_cluster)|0.3.1|2026-10-01|Simple DNS clustering for distributed Elixir nodes|1127xxxx|[![33952](https://img.shields.io/github/stars/phoenixframework/dns_cluster)](https://github.com/phoenixframework/dns_cluster)|elixir
 |2|[dns](https://hex.pm/packages/dns)|2.4.0|2022-06-12|DNS library for Elixir using inet_dns module.|150xxxx|[![33951](https://img.shields.io/github/stars/tungd/elixir-dns)](https://github.com/tungd/elixir-dns)|elixir
 |3|[mdns_lite](https://hex.pm/packages/mdns_lite)|0.9.3|2026-12-16|A simple, no frills mDNS implementation in Elixir|43xxxx|[![42244](https://img.shields.io/github/stars/nerves-networking/mdns_lite)](https://github.com/nerves-networking/mdns_lite)|elixir
 |4|[dns_erlang](https://hex.pm/packages/dns_erlang)|6.1.0|2026-11-27|An Erlang DNS message library that supports most common record types, TSIG authenticated messages, EDNS0 and DNSSEC.|4xxxx|[![33953](https://img.shields.io/github/stars/dnsimple/dns_erlang)](https://github.com/dnsimple/dns_erlang)|erlang
@@ -97,9 +97,9 @@
 ## SQL
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[postgrex](https://hex.pm/packages/postgrex)|1.0.0-rc.1|2026-12-15|PostgreSQL driver for Elixir|14730xxxx|[![45561](https://img.shields.io/github/stars/elixir-ecto/postgrex)](https://github.com/elixir-ecto/postgrex)|elixir
-|2|[ecto_sql](https://hex.pm/packages/ecto_sql)|3.15.0|2026-11-30|SQL-based adapters for Ecto and database migrations|13594xxxx|[![34535](https://img.shields.io/github/stars/elixir-ecto/ecto_sql)](https://github.com/elixir-ecto/ecto_sql)|elixir
-|3|[oban](https://hex.pm/packages/oban)|2.24.3|2026-12-14|Robust job processing, backed by modern PostgreSQL, SQLite3, and MySQL.|3145xxxx|[![43842](https://img.shields.io/github/stars/oban-bg/oban)](https://github.com/oban-bg/oban)|elixir
+|1|[postgrex](https://hex.pm/packages/postgrex)|1.0.0-rc.1|2026-12-15|PostgreSQL driver for Elixir|14742xxxx|[![45561](https://img.shields.io/github/stars/elixir-ecto/postgrex)](https://github.com/elixir-ecto/postgrex)|elixir
+|2|[ecto_sql](https://hex.pm/packages/ecto_sql)|3.15.0|2026-11-30|SQL-based adapters for Ecto and database migrations|13606xxxx|[![34535](https://img.shields.io/github/stars/elixir-ecto/ecto_sql)](https://github.com/elixir-ecto/ecto_sql)|elixir
+|3|[oban](https://hex.pm/packages/oban)|2.24.3|2026-12-14|Robust job processing, backed by modern PostgreSQL, SQLite3, and MySQL.|3151xxxx|[![43842](https://img.shields.io/github/stars/oban-bg/oban)](https://github.com/oban-bg/oban)|elixir
 |4|[epgsql](https://hex.pm/packages/epgsql)|4.8.0|2025-06-06|PostgreSQL Client|286xxxx|[![35129](https://img.shields.io/github/stars/epgsql/epgsql)](https://github.com/epgsql/epgsql)|erlang
 |5|[eql](https://hex.pm/packages/eql)|0.2.0|2018-12-06|Erlang with SQL|81xxxx|[![35157](https://img.shields.io/github/stars/artemeff/eql)](https://github.com/artemeff/eql)|erlang
 |6|[mysql](https://hex.pm/packages/mysql)|1.9.1|2026-11-03|MySQL/OTP - Erlang MySQL client driver|65xxxx|[![43154](https://img.shields.io/github/stars/mysql-otp/mysql-otp)](https://github.com/mysql-otp/mysql-otp)|erlang
@@ -109,10 +109,10 @@
 ## ETS
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[memoize](https://hex.pm/packages/memoize)|1.4.5|2026-04-04|A method caching macro for elixir using CAS on ETS|2476xxxx|[![42465](https://img.shields.io/github/stars/melpon/memoize)](https://github.com/melpon/memoize)|elixir
-|2|[eternal](https://hex.pm/packages/eternal)|1.2.2|2020-12-02|Make your ETS tables live forever|2157xxxx|[![35406](https://img.shields.io/github/stars/whitfin/eternal)](https://github.com/whitfin/eternal)|elixir
+|1|[memoize](https://hex.pm/packages/memoize)|1.4.5|2026-04-04|A method caching macro for elixir using CAS on ETS|2477xxxx|[![42465](https://img.shields.io/github/stars/melpon/memoize)](https://github.com/melpon/memoize)|elixir
+|2|[eternal](https://hex.pm/packages/eternal)|1.2.2|2020-12-02|Make your ETS tables live forever|2159xxxx|[![35406](https://img.shields.io/github/stars/whitfin/eternal)](https://github.com/whitfin/eternal)|elixir
 |3|[con_cache](https://hex.pm/packages/con_cache)|1.1.1|2025-01-30|ETS based key-value storage with support for row-level isolated writes,  TTL auto-purge, and modification callbacks.|531xxxx|[![32862](https://img.shields.io/github/stars/sasa1977/con_cache)](https://github.com/sasa1977/con_cache)|elixir
-|4|[shards](https://hex.pm/packages/shards)|1.1.1|2024-05-25|Erlang/Elixir library for partitioned or sharded ETS tables.|481xxxx|[![64050](https://img.shields.io/github/stars/cabol/shards)](https://github.com/cabol/shards)|erlang
+|4|[shards](https://hex.pm/packages/shards)|1.1.1|2024-05-25|Erlang/Elixir library for partitioned or sharded ETS tables.|482xxxx|[![64050](https://img.shields.io/github/stars/cabol/shards)](https://github.com/cabol/shards)|erlang
 |5|[booklet](https://hex.pm/packages/booklet)|1.1.0|2025-11-06|A simple in-memory cache using ETS tables or mutable references.|8xxxx||gleam
 |6|[carpenter](https://hex.pm/packages/carpenter)|0.3.1|2024-04-08|Bindings for Erlang&#039;s ETS tables. Forked and updated from gts.|1xxxx|[![32158](https://img.shields.io/github/stars/grottohub/carpenter)](https://github.com/grottohub/carpenter)|gleam
 |7|[shelf](https://hex.pm/packages/shelf)|1.2.1|2026-12-11|Persistent ETS tables backed by DETS — fast in-memory access with automatic disk persistence for the BEAM|7xxx|[![64059](https://img.shields.io/github/stars/tylerbutler/shelf)](https://github.com/tylerbutler/shelf)|gleam
@@ -121,8 +121,8 @@
 ## Mnesia
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[khepri_mnesia_migration](https://hex.pm/packages/khepri_mnesia_migration)|0.8.1|2026-01-08|Tools to migrate between Mnesia and Khepri|425xxxx|[![40790](https://img.shields.io/github/stars/rabbitmq/khepri_mnesia_migration)](https://github.com/rabbitmq/khepri_mnesia_migration)|erlang
-|2|[memento](https://hex.pm/packages/memento)|0.6.0|2026-11-19|Simple &amp; Powerful Elixir wrapper for the Mnesia Database|77xxxx|[![42457](https://img.shields.io/github/stars/sheharyarn/memento)](https://github.com/sheharyarn/memento)|elixir
+|1|[khepri_mnesia_migration](https://hex.pm/packages/khepri_mnesia_migration)|0.8.1|2026-01-08|Tools to migrate between Mnesia and Khepri|426xxxx|[![40790](https://img.shields.io/github/stars/rabbitmq/khepri_mnesia_migration)](https://github.com/rabbitmq/khepri_mnesia_migration)|erlang
+|2|[memento](https://hex.pm/packages/memento)|0.6.0|2026-11-19|Simple &amp; Powerful Elixir wrapper for the Mnesia Database|78xxxx|[![42457](https://img.shields.io/github/stars/sheharyarn/memento)](https://github.com/sheharyarn/memento)|elixir
 |3|[que](https://hex.pm/packages/que)|0.13.0|2026-11-19|Simple Background Job Processing with Mnesia|48xxxx|[![45986](https://img.shields.io/github/stars/sheharyarn/que)](https://github.com/sheharyarn/que)|elixir
 |4|[amnesia](https://hex.pm/packages/amnesia)|0.2.8|2019-12-16|mnesia wrapper for Elixir|35xxxx|[![1649](https://img.shields.io/github/stars/meh/amnesia)](https://github.com/meh/amnesia)|elixir
 |5|[amnesiac](https://hex.pm/packages/amnesiac)|1.1.0|2024-06-15|Gleam bindings to mnesia|3xxxx|[![1650](https://img.shields.io/github/stars/VioletBuse/amnesiac)](https://github.com/VioletBuse/amnesiac)|gleam
@@ -132,9 +132,9 @@
 ## Redis
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4713xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)|elixir
+|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4715xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)|elixir
 |2|[hammer_backend_redis](https://hex.pm/packages/hammer_backend_redis)|7.4.0|2026-12-01|Redis backend for Hammer rate-limiter|2351xxxx|[![39330](https://img.shields.io/github/stars/ExHammer/hammer-backend-redis)](https://github.com/ExHammer/hammer-backend-redis)|elixir
-|3|[eredis](https://hex.pm/packages/eredis)|1.7.1|2023-07-11|Non-blocking Redis client with focus on performance and robustness.|1634xxxx|[![35170](https://img.shields.io/github/stars/Nordix/eredis)](https://github.com/Nordix/eredis)|erlang
+|3|[eredis](https://hex.pm/packages/eredis)|1.7.1|2023-07-11|Non-blocking Redis client with focus on performance and robustness.|1635xxxx|[![35170](https://img.shields.io/github/stars/Nordix/eredis)](https://github.com/Nordix/eredis)|erlang
 |4|[phoenix_pubsub_redis](https://hex.pm/packages/phoenix_pubsub_redis)|3.1.1|2026-04-14|The Redis PubSub adapter for the Phoenix framework|366xxxx|[![44914](https://img.shields.io/github/stars/phoenixframework/phoenix_pubsub_redis)](https://github.com/phoenixframework/phoenix_pubsub_redis)|elixir
 |5|[eredis_cluster](https://hex.pm/packages/eredis_cluster)|0.9.0|2022-07-29|An erlang wrapper for eredis library to support cluster mode|176xxxx|[![35171](https://img.shields.io/github/stars/Nordix/eredis_cluster)](https://github.com/Nordix/eredis_cluster)|erlang
 |6|[mc_eredis](https://hex.pm/packages/mc_eredis)|3.0.1|2026-10-19|Erlang Redis Client|7xxxx|[![42201](https://img.shields.io/github/stars/miniclip/eredis)](https://github.com/miniclip/eredis)|erlang
@@ -164,20 +164,20 @@
 ## JSON
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[jason](https://hex.pm/packages/jason)|1.5.0-alpha.2|2026-05-05|A blazing fast JSON parser and generator in pure Elixir.|22282xxxx|[![40375](https://img.shields.io/github/stars/michalmuskala/jason)](https://github.com/michalmuskala/jason)|elixir
-|2|[poison](https://hex.pm/packages/poison)|6.0.0|2024-06-09|An incredibly fast, pure Elixir JSON library|12331xxxx|[![45430](https://img.shields.io/github/stars/devinus/poison)](https://github.com/devinus/poison)|elixir
-|3|[jose](https://hex.pm/packages/jose)|1.11.13|2026-10-26|JSON Object Signing and Encryption (JOSE) for Erlang and Elixir.|11774xxxx|[![40480](https://img.shields.io/github/stars/potatosalad/erlang-jose)](https://github.com/potatosalad/erlang-jose)|erlang
-|4|[joken](https://hex.pm/packages/joken)|2.8.0|2026-11-13|JWT (JSON Web Token) library for Elixir.|6098xxxx|[![40470](https://img.shields.io/github/stars/joken-elixir/joken)](https://github.com/joken-elixir/joken)|elixir
-|5|[yamerl](https://hex.pm/packages/yamerl)|0.10.0|2022-01-28|YAML 1.2 and JSON parser in pure Erlang|3912xxxx|[![67476](https://img.shields.io/github/stars/yakaz/yamerl)](https://github.com/yakaz/yamerl)|erlang
-|6|[thoas](https://hex.pm/packages/thoas)|1.2.1|2024-05-13|A blazing fast JSON parser and generator in pure Erlang.|1301xxxx|[![65802](https://img.shields.io/github/stars/lpil/thoas)](https://github.com/lpil/thoas)|erlang
-|7|[gleam_json](https://hex.pm/packages/gleam_json)|3.1.0|2025-11-08|Work with JSON in Gleam|113xxxx|[![38381](https://img.shields.io/github/stars/gleam-lang/json)](https://github.com/gleam-lang/json)|gleam
+|1|[jason](https://hex.pm/packages/jason)|1.5.0-alpha.2|2026-05-05|A blazing fast JSON parser and generator in pure Elixir.|22300xxxx|[![40375](https://img.shields.io/github/stars/michalmuskala/jason)](https://github.com/michalmuskala/jason)|elixir
+|2|[poison](https://hex.pm/packages/poison)|6.0.0|2024-06-09|An incredibly fast, pure Elixir JSON library|12333xxxx|[![45430](https://img.shields.io/github/stars/devinus/poison)](https://github.com/devinus/poison)|elixir
+|3|[jose](https://hex.pm/packages/jose)|1.11.13|2026-10-26|JSON Object Signing and Encryption (JOSE) for Erlang and Elixir.|11783xxxx|[![40480](https://img.shields.io/github/stars/potatosalad/erlang-jose)](https://github.com/potatosalad/erlang-jose)|erlang
+|4|[joken](https://hex.pm/packages/joken)|2.8.0|2026-11-13|JWT (JSON Web Token) library for Elixir.|6103xxxx|[![40470](https://img.shields.io/github/stars/joken-elixir/joken)](https://github.com/joken-elixir/joken)|elixir
+|5|[yamerl](https://hex.pm/packages/yamerl)|0.10.0|2022-01-28|YAML 1.2 and JSON parser in pure Erlang|3919xxxx|[![67476](https://img.shields.io/github/stars/yakaz/yamerl)](https://github.com/yakaz/yamerl)|erlang
+|6|[thoas](https://hex.pm/packages/thoas)|1.2.1|2024-05-13|A blazing fast JSON parser and generator in pure Erlang.|1303xxxx|[![65802](https://img.shields.io/github/stars/lpil/thoas)](https://github.com/lpil/thoas)|erlang
+|7|[gleam_json](https://hex.pm/packages/gleam_json)|3.1.0|2025-11-08|Work with JSON in Gleam|114xxxx|[![38381](https://img.shields.io/github/stars/gleam-lang/json)](https://github.com/gleam-lang/json)|gleam
 |8|[json_blueprint](https://hex.pm/packages/json_blueprint)|4.0.0|2026-12-17|Bidirectional JSON codecs with strict decoding, exact numbers and Draft 2020-12 schemas derived from the same definition.|3xxxx|[![40515](https://img.shields.io/github/stars/gleam-dream/json_blueprint)](https://github.com/gleam-dream/json_blueprint)|gleam
 |9|[oas_generator_utils](https://hex.pm/packages/oas_generator_utils)|1.1.0|2025-12-17|Resuable utilities for projects generated with oas_generator for Open API Spec, JSON schema and MCP client or server.|3xxxx|[![43814](https://img.shields.io/github/stars/crowdhailer/oas_generator)](https://github.com/crowdhailer/oas_generator)|gleam
 ## YAML
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[yaml_elixir](https://hex.pm/packages/yaml_elixir)|2.13.1|2026-12-13|YAML parser for Elixir based on native Erlang implementation.|3204xxxx|[![67482](https://img.shields.io/github/stars/KamilLelonek/yaml-elixir)](https://github.com/KamilLelonek/yaml-elixir)|elixir
-|2|[ymlr](https://hex.pm/packages/ymlr)|5.1.6|2026-07-31|A YAML encoder for Elixir|445xxxx|[![67538](https://img.shields.io/github/stars/ufirstgroup/ymlr)](https://github.com/ufirstgroup/ymlr)|elixir
+|1|[yaml_elixir](https://hex.pm/packages/yaml_elixir)|2.13.1|2026-12-13|YAML parser for Elixir based on native Erlang implementation.|3211xxxx|[![67482](https://img.shields.io/github/stars/KamilLelonek/yaml-elixir)](https://github.com/KamilLelonek/yaml-elixir)|elixir
+|2|[ymlr](https://hex.pm/packages/ymlr)|5.1.6|2026-07-31|A YAML encoder for Elixir|447xxxx|[![67538](https://img.shields.io/github/stars/ufirstgroup/ymlr)](https://github.com/ufirstgroup/ymlr)|elixir
 |3|[fast_yaml](https://hex.pm/packages/fast_yaml)|1.0.40|2026-03-25|Fast YAML native library for Erlang / Elixir|42xxxx|[![37302](https://img.shields.io/github/stars/processone/fast_yaml)](https://github.com/processone/fast_yaml)|erlang
 |4|[yconf](https://hex.pm/packages/yconf)|1.0.23|2026-03-25|YAML configuration processor|19xxxx|[![67507](https://img.shields.io/github/stars/processone/yconf)](https://github.com/processone/yconf)|erlang
 |5|[yaml_front_matter](https://hex.pm/packages/yaml_front_matter)|1.0.0|2019-07-09|A YAML front matter parser for Elixir.|5xxxx|[![67486](https://img.shields.io/github/stars/sebastiandedeyne/yaml_front_matter)](https://github.com/sebastiandedeyne/yaml_front_matter)|elixir
@@ -186,7 +186,7 @@
 ## TOML
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[toml](https://hex.pm/packages/toml)|0.7.0|2022-10-24|An implementation of TOML for Elixir projects|828xxxx|[![65990](https://img.shields.io/github/stars/bitwalker/toml-elixir)](https://github.com/bitwalker/toml-elixir)|elixir
+|1|[toml](https://hex.pm/packages/toml)|0.7.0|2022-10-24|An implementation of TOML for Elixir projects|829xxxx|[![65990](https://img.shields.io/github/stars/bitwalker/toml-elixir)](https://github.com/bitwalker/toml-elixir)|elixir
 |2|[tomerl](https://hex.pm/packages/tomerl)|0.5.0|2021-06-15|Erlang TOML Parser|44xxxx|[![65989](https://img.shields.io/github/stars/filmor/tomerl)](https://github.com/filmor/tomerl)|erlang
 |3|[tom](https://hex.pm/packages/tom)|2.1.0|2026-04-30|A pure Gleam TOML parser!|40xxxx|[![65985](https://img.shields.io/github/stars/lpil/tom)](https://github.com/lpil/tom)|gleam
 |4|[toml_elixir](https://hex.pm/packages/toml_elixir)|3.3.0|2026-10-26|Modern TOML parser and encoder for Elixir with protocol-based struct support|6xxxx|[![65994](https://img.shields.io/github/stars/nikolauska/toml_elixir)](https://github.com/nikolauska/toml_elixir)|elixir
@@ -195,11 +195,11 @@
 ## XML
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[erlsom](https://hex.pm/packages/erlsom)|1.5.2|2025-01-27|XML parser. Supports SAX style parsing as well as XML Schema based data mapping: create records from XML (and vice versa)|7845xxxx|[![35288](https://img.shields.io/github/stars/willemdj/erlsom)](https://github.com/willemdj/erlsom)|erlang
-|2|[xml_builder](https://hex.pm/packages/xml_builder)|2.4.1|2026-08-21|XML builder for Elixir|7554xxxx|[![67393](https://img.shields.io/github/stars/joshnuss/xml_builder)](https://github.com/joshnuss/xml_builder)|elixir
-|3|[sweet_xml](https://hex.pm/packages/sweet_xml)|0.7.5|2025-01-07|A sweet wrapper of :xmerl to help query XML docs|7493xxxx|[![65296](https://img.shields.io/github/stars/kbrw/sweet_xml)](https://github.com/kbrw/sweet_xml)|elixir
+|1|[erlsom](https://hex.pm/packages/erlsom)|1.5.2|2025-01-27|XML parser. Supports SAX style parsing as well as XML Schema based data mapping: create records from XML (and vice versa)|7846xxxx|[![35288](https://img.shields.io/github/stars/willemdj/erlsom)](https://github.com/willemdj/erlsom)|erlang
+|2|[xml_builder](https://hex.pm/packages/xml_builder)|2.4.1|2026-08-21|XML builder for Elixir|7555xxxx|[![67393](https://img.shields.io/github/stars/joshnuss/xml_builder)](https://github.com/joshnuss/xml_builder)|elixir
+|3|[sweet_xml](https://hex.pm/packages/sweet_xml)|0.7.5|2025-01-07|A sweet wrapper of :xmerl to help query XML docs|7497xxxx|[![65296](https://img.shields.io/github/stars/kbrw/sweet_xml)](https://github.com/kbrw/sweet_xml)|elixir
 |4|[elixir_xml_to_map](https://hex.pm/packages/elixir_xml_to_map)|3.1.0|2024-02-09|A module for converting an XML string to a map|7241xxxx|[![34908](https://img.shields.io/github/stars/homanchou/elixir-xml-to-map)](https://github.com/homanchou/elixir-xml-to-map)|elixir
-|5|[covertool](https://hex.pm/packages/covertool)|2.0.7|2024-09-02|Build tool &amp; plugin for generating Cobertura XML reports|1169xxxx|[![33101](https://img.shields.io/github/stars/covertool/covertool)](https://github.com/covertool/covertool)|erlang
+|5|[covertool](https://hex.pm/packages/covertool)|2.0.7|2024-09-02|Build tool &amp; plugin for generating Cobertura XML reports|1170xxxx|[![33101](https://img.shields.io/github/stars/covertool/covertool)](https://github.com/covertool/covertool)|erlang
 |6|[fast_xml](https://hex.pm/packages/fast_xml)|1.1.62|2026-12-22|Fast Expat-based Erlang / Elixir XML parsing library|63xxxx|[![37300](https://img.shields.io/github/stars/processone/fast_xml)](https://github.com/processone/fast_xml)|erlang
 |7|[xmb](https://hex.pm/packages/xmb)|1.4.1|2025-04-06|A tiny XML builder for Gleam|2xxxx|[![67387](https://img.shields.io/github/stars/lpil/xmb)](https://github.com/lpil/xmb)|gleam
 |8|[xmlm](https://hex.pm/packages/xmlm)|1.0.1|2026-01-04|An pull-based XML parser for the Gleam programming language|2xxxx|[![67403](https://img.shields.io/github/stars/mooreryan/gleam_xmlm)](https://github.com/mooreryan/gleam_xmlm)|gleam
@@ -207,8 +207,8 @@
 ## CSV
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[csv](https://hex.pm/packages/csv)|3.2.2|2025-01-02|CSV Decoding and Encoding for Elixir|5969xxxx|[![33314](https://img.shields.io/github/stars/beatrichartz/csv)](https://github.com/beatrichartz/csv)|elixir
-|2|[nimble_csv](https://hex.pm/packages/nimble_csv)|1.3.1|2026-12-10|A simple and fast CSV parsing and dumping library|2076xxxx|[![43552](https://img.shields.io/github/stars/dashbitco/nimble_csv)](https://github.com/dashbitco/nimble_csv)|elixir
+|1|[csv](https://hex.pm/packages/csv)|3.2.2|2025-01-02|CSV Decoding and Encoding for Elixir|5971xxxx|[![33314](https://img.shields.io/github/stars/beatrichartz/csv)](https://github.com/beatrichartz/csv)|elixir
+|2|[nimble_csv](https://hex.pm/packages/nimble_csv)|1.3.1|2026-12-10|A simple and fast CSV parsing and dumping library|2078xxxx|[![43552](https://img.shields.io/github/stars/dashbitco/nimble_csv)](https://github.com/dashbitco/nimble_csv)|elixir
 |3|[csvlixir](https://hex.pm/packages/csvlixir)|2.0.4|2019-07-10|CSVLixir is a CSV reader/writer for Elixir.Reading from files returns a stream of lists. Reading from strings returns alist of lists.The writer transforms a (possibly lazy) list of lists into a stream of CSVstrings. It can also take a single list and return a single CSV string.|55xxxx|[![33321](https://img.shields.io/github/stars/jimm/csvlixir)](https://github.com/jimm/csvlixir)|elixir
 ## Protocol Buffers
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
@@ -238,7 +238,7 @@
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
 |1|[oauther](https://hex.pm/packages/oauther)|1.3.0|2021-10-02|A library to authenticate using the OAuth 1.0 protocol.|2644xxxx|[![43839](https://img.shields.io/github/stars/lexmag/oauther)](https://github.com/lexmag/oauther)|elixir
-|2|[oauth2](https://hex.pm/packages/oauth2)|2.1.1|2026-06-03|An Elixir OAuth 2.0 Client Library|1557xxxx|[![43823](https://img.shields.io/github/stars/scrogson/oauth2)](https://github.com/scrogson/oauth2)|elixir
+|2|[oauth2](https://hex.pm/packages/oauth2)|2.1.1|2026-06-03|An Elixir OAuth 2.0 Client Library|1558xxxx|[![43823](https://img.shields.io/github/stars/scrogson/oauth2)](https://github.com/scrogson/oauth2)|elixir
 |3|[elixir_auth_google](https://hex.pm/packages/elixir_auth_google)|1.6.11|2026-03-12|Minimalist Google OAuth Authentication for Elixir Apps|40xxxx|[![34783](https://img.shields.io/github/stars/dwyl/elixir-auth-google)](https://github.com/dwyl/elixir-auth-google)|elixir
 |4|[oauth](https://hex.pm/packages/oauth)|2.1.0|2021-09-01|An Erlang OAuth 1.0 implementation|7xxxx|[![43822](https://img.shields.io/github/stars/erlangpack/erlang-oauth)](https://github.com/erlangpack/erlang-oauth)|erlang
 |5|[oauth2_erlang](https://hex.pm/packages/oauth2_erlang)|0.6.1|2016-02-17|Erlang OAuth 2.0 implementation|3xxx|[![43827](https://img.shields.io/github/stars/kivra/oauth2)](https://github.com/kivra/oauth2)|erlang
@@ -247,7 +247,7 @@
 ## Web Framework
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[phoenix](https://hex.pm/packages/phoenix)|1.8.19|2026-12-14|Peace of mind from prototype to production|16404xxxx|[![44751](https://img.shields.io/github/stars/phoenixframework/phoenix)](https://github.com/phoenixframework/phoenix)|elixir
+|1|[phoenix](https://hex.pm/packages/phoenix)|1.8.19|2026-12-14|Peace of mind from prototype to production|16418xxxx|[![44751](https://img.shields.io/github/stars/phoenixframework/phoenix)](https://github.com/phoenixframework/phoenix)|elixir
 |2|[phoenix_swagger](https://hex.pm/packages/phoenix_swagger)|0.8.5|2025-08-25|PhoenixSwagger is the library that provides swagger integration to the phoenix web framework.|328xxxx|[![44955](https://img.shields.io/github/stars/xerions/phoenix_swagger)](https://github.com/xerions/phoenix_swagger)|elixir
 |3|[raxx](https://hex.pm/packages/raxx)|1.1.0|2019-09-04|Interface for HTTP webservers, frameworks and clients.|83xxxx|[![46220](https://img.shields.io/github/stars/crowdhailer/raxx)](https://github.com/crowdhailer/raxx)|elixir
 |4|[wisp](https://hex.pm/packages/wisp)|2.2.2|2026-03-27|A practical web framework for Gleam|41xxxx|[![67219](https://img.shields.io/github/stars/gleam-wisp/wisp)](https://github.com/gleam-wisp/wisp)|gleam
@@ -260,10 +260,10 @@
 ## pool
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[db_connection](https://hex.pm/packages/db_connection)|2.10.3|2026-11-24|Database connection behaviour for database transactions and connection pooling|15756xxxx|[![33547](https://img.shields.io/github/stars/elixir-ecto/db_connection)](https://github.com/elixir-ecto/db_connection)|elixir
-|2|[poolboy](https://hex.pm/packages/poolboy)|1.5.2|2019-08-10|A hunky Erlang worker pool factory|9009xxxx|[![45498](https://img.shields.io/github/stars/devinus/poolboy)](https://github.com/devinus/poolboy)|erlang
-|3|[nimble_pool](https://hex.pm/packages/nimble_pool)|1.2.0|2026-11-16|A tiny resource-pool implementation|6621xxxx|[![43560](https://img.shields.io/github/stars/dashbitco/nimble_pool)](https://github.com/dashbitco/nimble_pool)|elixir
-|4|[acceptor_pool](https://hex.pm/packages/acceptor_pool)|1.0.1|2025-12-15|A tcp acceptor pool library|3250xxxx|[![102](https://img.shields.io/github/stars/fishcakez/acceptor_pool)](https://github.com/fishcakez/acceptor_pool)|erlang
+|1|[db_connection](https://hex.pm/packages/db_connection)|2.10.3|2026-11-24|Database connection behaviour for database transactions and connection pooling|15769xxxx|[![33547](https://img.shields.io/github/stars/elixir-ecto/db_connection)](https://github.com/elixir-ecto/db_connection)|elixir
+|2|[poolboy](https://hex.pm/packages/poolboy)|1.5.2|2019-08-10|A hunky Erlang worker pool factory|9012xxxx|[![45498](https://img.shields.io/github/stars/devinus/poolboy)](https://github.com/devinus/poolboy)|erlang
+|3|[nimble_pool](https://hex.pm/packages/nimble_pool)|1.2.0|2026-11-16|A tiny resource-pool implementation|6633xxxx|[![43560](https://img.shields.io/github/stars/dashbitco/nimble_pool)](https://github.com/dashbitco/nimble_pool)|elixir
+|4|[acceptor_pool](https://hex.pm/packages/acceptor_pool)|1.0.1|2025-12-15|A tcp acceptor pool library|3254xxxx|[![102](https://img.shields.io/github/stars/fishcakez/acceptor_pool)](https://github.com/fishcakez/acceptor_pool)|erlang
 |5|[worker_pool](https://hex.pm/packages/worker_pool)|7.0.0|2026-09-01|Erlang Worker Pool|159xxxx|[![67270](https://img.shields.io/github/stars/inaka/worker_pool)](https://github.com/inaka/worker_pool)|erlang
 |6|[memcachir](https://hex.pm/packages/memcachir)|3.3.1|2021-08-23|Memcached client, with connection pooling and cluster support.|74xxxx|[![42454](https://img.shields.io/github/stars/peillis/memcachir)](https://github.com/peillis/memcachir)|elixir
 |7|[bath](https://hex.pm/packages/bath)|6.0.0|2026-02-20|A resource pool for Gleam!|7xxx|[![31276](https://img.shields.io/github/stars/Pevensie/bath)](https://github.com/Pevensie/bath)|gleam
@@ -273,10 +273,10 @@
 ## AMQP
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[amqp_client](https://hex.pm/packages/amqp_client)|4.3.8|2026-11-23|RabbitMQ AMQP Client|2265xxxx|[![1667](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server)](https://github.com/rabbitmq/rabbitmq-server)|erlang
-|2|[amqp](https://hex.pm/packages/amqp)|4.3.0|2026-10-06|Idiomatic Elixir client for RabbitMQ.|1818xxxx|[![1662](https://img.shields.io/github/stars/pma/amqp)](https://github.com/pma/amqp)|elixir
-|3|[broadway_rabbitmq](https://hex.pm/packages/broadway_rabbitmq)|0.8.3|2026-12-10|A RabbitMQ connector for Broadway|380xxxx|[![31828](https://img.shields.io/github/stars/dashbitco/broadway_rabbitmq)](https://github.com/dashbitco/broadway_rabbitmq)|elixir
-|4|[amqp10_client](https://hex.pm/packages/amqp10_client)|4.3.7|2026-10-25|AMQP 1.0 client|211xxxx|[![1663](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server)](https://github.com/rabbitmq/rabbitmq-server)|erlang
+|1|[amqp_client](https://hex.pm/packages/amqp_client)|4.3.8|2026-11-23|RabbitMQ AMQP Client|2266xxxx|[![1667](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server)](https://github.com/rabbitmq/rabbitmq-server)|erlang
+|2|[amqp](https://hex.pm/packages/amqp)|4.3.0|2026-10-06|Idiomatic Elixir client for RabbitMQ.|1819xxxx|[![1662](https://img.shields.io/github/stars/pma/amqp)](https://github.com/pma/amqp)|elixir
+|3|[broadway_rabbitmq](https://hex.pm/packages/broadway_rabbitmq)|0.8.3|2026-12-10|A RabbitMQ connector for Broadway|381xxxx|[![31828](https://img.shields.io/github/stars/dashbitco/broadway_rabbitmq)](https://github.com/dashbitco/broadway_rabbitmq)|elixir
+|4|[amqp10_client](https://hex.pm/packages/amqp10_client)|4.3.7|2026-10-25|AMQP 1.0 client|212xxxx|[![1663](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server)](https://github.com/rabbitmq/rabbitmq-server)|erlang
 |5|[amqpx](https://hex.pm/packages/amqpx)|7.2.0|2025-10-16|Fork of the AMQP library with some improvements and facilities|106xxxx|[![1673](https://img.shields.io/github/stars/primait/amqpx)](https://github.com/primait/amqpx)|elixir
 |6|[amqp_director](https://hex.pm/packages/amqp_director)|1.6.0|2022-05-20|A simplistic embeddable RPC Client/Server library for AMQP/RabbitMQ.|26xxxx|[![1668](https://img.shields.io/github/stars/issuu/amqp_director)](https://github.com/issuu/amqp_director)|erlang
 |7|[carotte](https://hex.pm/packages/carotte)|5.0.0|2026-01-12|A RabbitMQ client for Gleam|4xxx|[![32157](https://img.shields.io/github/stars/renatillas/carotte)](https://github.com/renatillas/carotte)|gleam
@@ -286,8 +286,8 @@
 |-|-|-|-|:-|-|-|-
 |1|[kayrock](https://hex.pm/packages/kayrock)|1.1.0|2026-11-07|Elixir interface to the Kafka protocol|3739xxxx|[![40726](https://img.shields.io/github/stars/kafkaex/kayrock)](https://github.com/kafkaex/kayrock)|elixir
 |2|[kafka_ex](https://hex.pm/packages/kafka_ex)|1.2.0|2026-11-09|Elixir client for Apache Kafka with automatic API version negotiation, SASL authentication (PLAIN, SCRAM, OAuth, MSK IAM), consumer groups, compression, and telemetry support.|3254xxxx|[![40667](https://img.shields.io/github/stars/kafkaex/kafka_ex)](https://github.com/kafkaex/kafka_ex)|elixir
-|3|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.3.11|2026-12-15|Kafka protocol library for Erlang/Elixir|1179xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)|erlang
-|4|[brod](https://hex.pm/packages/brod)|4.7.2|2026-12-15|Apache Kafka Erlang client library|1167xxxx|[![31833](https://img.shields.io/github/stars/kafka4beam/brod)](https://github.com/kafka4beam/brod)|erlang
+|3|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.3.11|2026-12-15|Kafka protocol library for Erlang/Elixir|1180xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)|erlang
+|4|[brod](https://hex.pm/packages/brod)|4.7.2|2026-12-15|Apache Kafka Erlang client library|1168xxxx|[![31833](https://img.shields.io/github/stars/kafka4beam/brod)](https://github.com/kafka4beam/brod)|erlang
 |5|[broadway_kafka](https://hex.pm/packages/broadway_kafka)|0.7.2|2026-11-20|A Kafka connector for Broadway|311xxxx|[![31827](https://img.shields.io/github/stars/dashbitco/broadway_kafka)](https://github.com/dashbitco/broadway_kafka)|elixir
 |6|[wolff](https://hex.pm/packages/wolff)|4.2.4|2026-12-15|Kafka&#039;s publisher|33xxxx||erlang
 |7|[franz](https://hex.pm/packages/franz)|3.0.0|2025-08-23|A Gleam library for interacting with Kafka|2xxx|[![37777](https://img.shields.io/github/stars/renatillas/franz)](https://github.com/renatillas/franz)|gleam
@@ -305,15 +305,15 @@
 ## S3
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[ex_aws](https://hex.pm/packages/ex_aws)|2.8.3|2026-12-01|AWS client for Elixir. Currently supports Dynamo, DynamoStreams, EC2,Firehose, Kinesis, KMS, Lambda, RRDS, Route53, S3, SES, SNS, SQS, STS and others.|7403xxxx|[![35627](https://img.shields.io/github/stars/ex-aws/ex_aws)](https://github.com/ex-aws/ex_aws)|elixir
-|2|[ex_aws_s3](https://hex.pm/packages/ex_aws_s3)|2.6.1|2026-11-25|ExAws.S3 service package|6201xxxx|[![35675](https://img.shields.io/github/stars/ex-aws/ex_aws_s3)](https://github.com/ex-aws/ex_aws_s3)|elixir
+|1|[ex_aws](https://hex.pm/packages/ex_aws)|2.8.3|2026-12-01|AWS client for Elixir. Currently supports Dynamo, DynamoStreams, EC2,Firehose, Kinesis, KMS, Lambda, RRDS, Route53, S3, SES, SNS, SQS, STS and others.|7406xxxx|[![35627](https://img.shields.io/github/stars/ex-aws/ex_aws)](https://github.com/ex-aws/ex_aws)|elixir
+|2|[ex_aws_s3](https://hex.pm/packages/ex_aws_s3)|2.6.1|2026-11-25|ExAws.S3 service package|6204xxxx|[![35675](https://img.shields.io/github/stars/ex-aws/ex_aws_s3)](https://github.com/ex-aws/ex_aws_s3)|elixir
 |3|[req_s3](https://hex.pm/packages/req_s3)|0.2.5|2026-07-31|Req plugin for S3.|26xxxx|[![63214](https://img.shields.io/github/stars/wojtekmach/req_s3)](https://github.com/wojtekmach/req_s3)|elixir
 |4|[s3filez](https://hex.pm/packages/s3filez)|2.3.0|2026-10-28|Stream and file interface for S3 storage|8xxxx|[![63593](https://img.shields.io/github/stars/mworrell/s3filez)](https://github.com/mworrell/s3filez)|erlang
 |5|[aws4_request](https://hex.pm/packages/aws4_request)|1.2.3|2026-06-17|An AWS Signature Version 4 client implementation, used for S3 auth, etc|4xxxx|[![31034](https://img.shields.io/github/stars/lpil/aws4_request)](https://github.com/lpil/aws4_request)|gleam
 |6|[bucket](https://hex.pm/packages/bucket)|2.0.0|2026-11-29|Gleam S3 API client, suitable for AWS S3, Garage, Minio, Storj, Backblaze B2, Cloudflare R2, Ceph, Wasabi, and so on!|2xxxx|[![31892](https://img.shields.io/github/stars/lpil/bucket)](https://github.com/lpil/bucket)|gleam
 |7|[fifo_s3](https://hex.pm/packages/fifo_s3)|0.2.15|2018-01-23|S3 storange client library for erlang|9xxx|[![37418](https://img.shields.io/github/stars/project-fifo/fifo_s3)](https://github.com/project-fifo/fifo_s3)|erlang
 |8|[jhn_s3c](https://hex.pm/packages/jhn_s3c)|1.0.4|2026-09-09|An S3 client lib|9xxx|[![40426](https://img.shields.io/github/stars/JanHenryNystrom/jhn_s3c)](https://github.com/JanHenryNystrom/jhn_s3c)|erlang
-|9|[aws_gleam_s3](https://hex.pm/packages/aws_gleam_s3)|1.5.1|2026-06-27|Typed Gleam client for Amazon S3. Generated from the upstream Smithy model with S3 helpers under aws/s3/. Depends on aws_gleam_runtime.|1xxx|[![3135897](https://img.shields.io/github/stars/Ulberg/aws-gleam)](https://github.com/Ulberg/aws-gleam)|gleam
+|9|[aws_gleam_s3](https://hex.pm/packages/aws_gleam_s3)|1.5.1|2026-06-27|Typed Gleam client for Amazon S3. Generated from the upstream Smithy model with S3 helpers under aws/s3/. Depends on aws_gleam_runtime.|2xxx|[![3135897](https://img.shields.io/github/stars/Ulberg/aws-gleam)](https://github.com/Ulberg/aws-gleam)|gleam
 # [Logging and Monitoring](./Logging_and_Monitoring)
 ## Logging
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
@@ -324,14 +324,14 @@
 |4|[hut](https://hex.pm/packages/hut)|1.4.0|2022-07-21|helper library for making Erlang libraries logging framework agnostic|502xxxx|[![39843](https://img.shields.io/github/stars/tolbrino/hut)](https://github.com/tolbrino/hut)|erlang
 |5|[rollbax](https://hex.pm/packages/rollbax)|0.11.0|2019-08-01|Exception tracking and logging from Elixir to Rollbar|264xxxx|[![63436](https://img.shields.io/github/stars/elixir-addicts/rollbax)](https://github.com/elixir-addicts/rollbax)|elixir
 |6|[syslog](https://hex.pm/packages/syslog)|1.1.0|2020-04-29|Syslog for erlang|86xxxx|[![65339](https://img.shields.io/github/stars/Vagabond/erlang-syslog)](https://github.com/Vagabond/erlang-syslog)|erlang
-|7|[logging](https://hex.pm/packages/logging)|1.5.0|2026-04-03|Configuration for the Erlang logger|51xxxx|[![41684](https://img.shields.io/github/stars/lpil/logging)](https://github.com/lpil/logging)|gleam
+|7|[logging](https://hex.pm/packages/logging)|1.5.0|2026-04-03|Configuration for the Erlang logger|52xxxx|[![41684](https://img.shields.io/github/stars/lpil/logging)](https://github.com/lpil/logging)|gleam
 |8|[palabres](https://hex.pm/packages/palabres)|1.1.0|2026-11-04|Opinionated logger for Gleam, targeting both BEAM and JS|5xxxx|[![44412](https://img.shields.io/github/stars/ghivert/palabres)](https://github.com/ghivert/palabres)|gleam
 |9|[palabres_wisp](https://hex.pm/packages/palabres_wisp)|2.0.0|2026-11-04|Wisp integration for palabres, an opinionated logger for Gleam|2xxxx|[![44413](https://img.shields.io/github/stars/ghivert/palabres)](https://github.com/ghivert/palabres)|gleam
 ## metrics
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[telemetry](https://hex.pm/packages/telemetry)|1.4.3|2026-11-16|Dynamic dispatching library for metrics and instrumentations|17391xxxx|[![65545](https://img.shields.io/github/stars/beam-telemetry/telemetry)](https://github.com/beam-telemetry/telemetry)|erlang
-|2|[metrics](https://hex.pm/packages/metrics)|2.5.0|2019-05-21|A generic interface to different metrics systems in Erlang.|16705xxxx|[![42555](https://img.shields.io/github/stars/benoitc/erlang-metrics)](https://github.com/benoitc/erlang-metrics)|erlang
+|1|[telemetry](https://hex.pm/packages/telemetry)|1.4.3|2026-11-16|Dynamic dispatching library for metrics and instrumentations|17409xxxx|[![65545](https://img.shields.io/github/stars/beam-telemetry/telemetry)](https://github.com/beam-telemetry/telemetry)|erlang
+|2|[metrics](https://hex.pm/packages/metrics)|2.5.0|2019-05-21|A generic interface to different metrics systems in Erlang.|16708xxxx|[![42555](https://img.shields.io/github/stars/benoitc/erlang-metrics)](https://github.com/benoitc/erlang-metrics)|erlang
 |3|[prometheus](https://hex.pm/packages/prometheus)|6.1.3|2026-06-28|Prometheus.io client in Erlang|8800xxxx|[![45718](https://img.shields.io/github/stars/prometheus-erl/prometheus.erl)](https://github.com/prometheus-erl/prometheus.erl)|erlang
 |4|[statix](https://hex.pm/packages/statix)|1.4.0|2020-03-08|Fast and reliable Elixir client for StatsD-compatible servers.|7285xxxx|[![64941](https://img.shields.io/github/stars/lexmag/statix)](https://github.com/lexmag/statix)|elixir
 |5|[prometheus_ex](https://hex.pm/packages/prometheus_ex)|5.1.0|2026-02-10|Elixir-friendly Prometheus monitoring system client.|6732xxxx|[![45724](https://img.shields.io/github/stars/prometheus-erl/prometheus.ex)](https://github.com/prometheus-erl/prometheus.ex)|elixir
@@ -343,12 +343,12 @@
 ## Testing
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[meck](https://hex.pm/packages/meck)|1.3.0|2026-12-18|A mocking framework for Erlang|7094xxxx|[![42254](https://img.shields.io/github/stars/eproxus/meck)](https://github.com/eproxus/meck)|erlang
-|2|[mock](https://hex.pm/packages/mock)|0.3.9|2024-12-16|A mocking library for the Elixir language.We use the Erlang meck library to provide module mockingfunctionality for Elixir. It uses macros in Elixir to exposethe functionality in a convenient manner for integrating inElixir tests.|2216xxxx|[![42814](https://img.shields.io/github/stars/jjh42/mock)](https://github.com/jjh42/mock)|elixir
-|3|[proper](https://hex.pm/packages/proper)|1.5.0|2025-04-02|A QuickCheck-inspired property-based testing tool for Erlang|724xxxx|[![45755](https://img.shields.io/github/stars/proper-testing/proper)](https://github.com/proper-testing/proper)|erlang
+|1|[meck](https://hex.pm/packages/meck)|1.3.0|2026-12-18|A mocking framework for Erlang|7097xxxx|[![42254](https://img.shields.io/github/stars/eproxus/meck)](https://github.com/eproxus/meck)|erlang
+|2|[mock](https://hex.pm/packages/mock)|0.3.9|2024-12-16|A mocking library for the Elixir language.We use the Erlang meck library to provide module mockingfunctionality for Elixir. It uses macros in Elixir to exposethe functionality in a convenient manner for integrating inElixir tests.|2217xxxx|[![42814](https://img.shields.io/github/stars/jjh42/mock)](https://github.com/jjh42/mock)|elixir
+|3|[proper](https://hex.pm/packages/proper)|1.5.0|2025-04-02|A QuickCheck-inspired property-based testing tool for Erlang|725xxxx|[![45755](https://img.shields.io/github/stars/proper-testing/proper)](https://github.com/proper-testing/proper)|erlang
 |4|[patch](https://hex.pm/packages/patch)|0.16.1|2026-10-22|Ergonomic Mocking for Elixir Unit Testing|532xxxx|[![44530](https://img.shields.io/github/stars/ihumanable/patch)](https://github.com/ihumanable/patch)|elixir
 |5|[mockery](https://hex.pm/packages/mockery)|2.5.0|2025-09-24|Simple mocking library for asynchronous testing.|274xxxx|[![42817](https://img.shields.io/github/stars/appunite/mockery)](https://github.com/appunite/mockery)|elixir
-|6|[gleeunit](https://hex.pm/packages/gleeunit)|1.11.0|2026-06-07|A simple test runner for Gleam, using EUnit on Erlang|191xxxx|[![38456](https://img.shields.io/github/stars/lpil/gleeunit)](https://github.com/lpil/gleeunit)|gleam
+|6|[gleeunit](https://hex.pm/packages/gleeunit)|1.11.0|2026-06-07|A simple test runner for Gleam, using EUnit on Erlang|193xxxx|[![38456](https://img.shields.io/github/stars/lpil/gleeunit)](https://github.com/lpil/gleeunit)|gleam
 |7|[eunit_formatters](https://hex.pm/packages/eunit_formatters)|0.6.0|2025-04-22|Better output for eunit suites|89xxxx|[![35467](https://img.shields.io/github/stars/seancribbs/eunit_formatters)](https://github.com/seancribbs/eunit_formatters)|erlang
 |8|[qcheck](https://hex.pm/packages/qcheck)|1.0.5|2026-08-19|QuickCheck-inspired property testing with integrated shrinking|19xxxx|[![45903](https://img.shields.io/github/stars/mooreryan/gleam_qcheck)](https://github.com/mooreryan/gleam_qcheck)|gleam
 |9|[glacier_gleeunit](https://hex.pm/packages/glacier_gleeunit)|1.3.1003|2025-12-25|This is a fork of gleeunit that allows it to be called as a library/function with a list of test modules instead of just via CLI.|1xxxx|[![38311](https://img.shields.io/github/stars/inoas/gleeunit)](https://github.com/inoas/gleeunit)|gleam
@@ -356,15 +356,15 @@
 ## Rabar3 plugin
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[rebar3_hex](https://hex.pm/packages/rebar3_hex)|7.5.1|2026-12-17|Hex.pm plugin for rebar3|5490xxxx|[![46376](https://img.shields.io/github/stars/erlef/rebar3_hex)](https://github.com/erlef/rebar3_hex)|*
+|1|[rebar3_hex](https://hex.pm/packages/rebar3_hex)|7.5.1|2026-12-17|Hex.pm plugin for rebar3|5493xxxx|[![46376](https://img.shields.io/github/stars/erlef/rebar3_hex)](https://github.com/erlef/rebar3_hex)|*
 |2|[rebar3_archive_plugin](https://hex.pm/packages/rebar3_archive_plugin)|0.0.2|2019-02-20|Create Erlang Code archives with rebar3.|1951xxxx|[![46315](https://img.shields.io/github/stars/deadtrickster/rebar3_archive_plugin)](https://github.com/deadtrickster/rebar3_archive_plugin)|*
-|3|[rebar3_proper](https://hex.pm/packages/rebar3_proper)|0.12.1|2020-12-18|Run PropEr test suites|1214xxxx|[![46396](https://img.shields.io/github/stars/ferd/rebar3_proper)](https://github.com/ferd/rebar3_proper)|*
+|3|[rebar3_proper](https://hex.pm/packages/rebar3_proper)|0.12.1|2020-12-18|Run PropEr test suites|1215xxxx|[![46396](https://img.shields.io/github/stars/ferd/rebar3_proper)](https://github.com/ferd/rebar3_proper)|*
 ## Mix task
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[dialyxir](https://hex.pm/packages/dialyxir)|1.4.9|2026-11-11|Mix tasks to simplify use of Dialyzer in Elixir projects.|9514xxxx|[![33777](https://img.shields.io/github/stars/jeremyjh/dialyxir)](https://github.com/jeremyjh/dialyxir)|*
-|2|[esbuild](https://hex.pm/packages/esbuild)|0.10.1|2026-10-19|Mix tasks for installing and invoking esbuild|2337xxxx|[![35341](https://img.shields.io/github/stars/phoenixframework/esbuild)](https://github.com/phoenixframework/esbuild)|*
-|3|[tailwind](https://hex.pm/packages/tailwind)|0.5.2|2026-10-23|Mix tasks for installing and invoking tailwind|1788xxxx|[![65411](https://img.shields.io/github/stars/phoenixframework/tailwind)](https://github.com/phoenixframework/tailwind)|*
+|1|[dialyxir](https://hex.pm/packages/dialyxir)|1.4.9|2026-11-11|Mix tasks to simplify use of Dialyzer in Elixir projects.|9521xxxx|[![33777](https://img.shields.io/github/stars/jeremyjh/dialyxir)](https://github.com/jeremyjh/dialyxir)|*
+|2|[esbuild](https://hex.pm/packages/esbuild)|0.10.1|2026-10-19|Mix tasks for installing and invoking esbuild|2343xxxx|[![35341](https://img.shields.io/github/stars/phoenixframework/esbuild)](https://github.com/phoenixframework/esbuild)|*
+|3|[tailwind](https://hex.pm/packages/tailwind)|0.5.2|2026-10-23|Mix tasks for installing and invoking tailwind|1793xxxx|[![65411](https://img.shields.io/github/stars/phoenixframework/tailwind)](https://github.com/phoenixframework/tailwind)|*
 ## Gleam plugin
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
@@ -373,7 +373,7 @@
 ## Code Analysis
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[elvis_core](https://hex.pm/packages/elvis_core)|6.0.1|2026-12-16|Core library for the Erlang style reviewer|934xxxx|[![34966](https://img.shields.io/github/stars/inaka/elvis_core)](https://github.com/inaka/elvis_core)|erlang
+|1|[elvis_core](https://hex.pm/packages/elvis_core)|6.0.1|2026-12-16|Core library for the Erlang style reviewer|935xxxx|[![34966](https://img.shields.io/github/stars/inaka/elvis_core)](https://github.com/inaka/elvis_core)|erlang
 |2|[exprof](https://hex.pm/packages/exprof)|0.2.4|2020-12-17|A simple code profiler for Elixir using eprof.|245xxxx|[![36665](https://img.shields.io/github/stars/parroty/exprof)](https://github.com/parroty/exprof)|elixir
 |3|[eflame](https://hex.pm/packages/eflame)|1.0.1|2017-02-06|Flame Graph profiler for Erlang and Elixir.|77xxxx|[![34641](https://img.shields.io/github/stars/proger/eflame)](https://github.com/proger/eflame)|elixir
 |4|[geas](https://hex.pm/packages/geas)|2.11.2|2026-10-11|Guess Erlang Application Scattering|24xxxx|[![37979](https://img.shields.io/github/stars/crownedgrouse/geas)](https://github.com/crownedgrouse/geas)|erlang
@@ -381,8 +381,8 @@
 ## Debugging
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[redbug](https://hex.pm/packages/redbug)|2.1.0|2024-09-25|Erlang Tracing Debugger|1054xxxx|[![46481](https://img.shields.io/github/stars/massemanet/redbug)](https://github.com/massemanet/redbug)|erlang
-|2|[rexbug](https://hex.pm/packages/rexbug)|2.0.0-rc1|2023-07-23|Rexbug is a thin Elixir wrapper for :redbug production-friendly Erlangtracing debugger. It tries to preserve :redbug&#039;s simple and intuitiveinterface while making it more convenient to use by Elixir developers.|238xxxx|[![63316](https://img.shields.io/github/stars/nietaki/rexbug)](https://github.com/nietaki/rexbug)|elixir
+|1|[redbug](https://hex.pm/packages/redbug)|2.1.0|2024-09-25|Erlang Tracing Debugger|1055xxxx|[![46481](https://img.shields.io/github/stars/massemanet/redbug)](https://github.com/massemanet/redbug)|erlang
+|2|[rexbug](https://hex.pm/packages/rexbug)|2.0.0-rc1|2023-07-23|Rexbug is a thin Elixir wrapper for :redbug production-friendly Erlangtracing debugger. It tries to preserve :redbug&#039;s simple and intuitiveinterface while making it more convenient to use by Elixir developers.|239xxxx|[![63316](https://img.shields.io/github/stars/nietaki/rexbug)](https://github.com/nietaki/rexbug)|elixir
 |3|[live_debugger](https://hex.pm/packages/live_debugger)|1.0.3|2026-10-09|Tool for debugging LiveView applications|104xxxx|[![41452](https://img.shields.io/github/stars/software-mansion/live-debugger)](https://github.com/software-mansion/live-debugger)|elixir
 |4|[eper](https://hex.pm/packages/eper)|0.99.1|2018-07-09|Erlang Performance and Debugging Tools|58xxxx|[![35125](https://img.shields.io/github/stars/massemanet/eper)](https://github.com/massemanet/eper)|erlang
 |5|[chrome_remote_interface](https://hex.pm/packages/chrome_remote_interface)|0.4.1|2019-08-05|Chrome Debugging Protocol client for Elixir|27xxxx|[![32412](https://img.shields.io/github/stars/andrewvy/chrome-remote-interface)](https://github.com/andrewvy/chrome-remote-interface)|elixir
@@ -395,7 +395,7 @@
 |1|[email_checker](https://hex.pm/packages/email_checker)|0.2.4|2022-01-18|Simple library checking the validity of an email. Checks are performed in the following order:- REGEX: validate the emails has a good looking format- MX: validate the domain sever contains MX records- SMTP: validate the SMTP behind the MX records knows this email address (no email sent)|185xxxx|[![34974](https://img.shields.io/github/stars/jshmrtn/email_checker)](https://github.com/jshmrtn/email_checker)|elixir
 |2|[randex](https://hex.pm/packages/randex)|0.4.0|2019-05-03|A library to generate random strings that match the given Regex|80xxxx|[![46124](https://img.shields.io/github/stars/ananthakumaran/randex)](https://github.com/ananthakumaran/randex)|elixir
 |3|[gleam_regexp](https://hex.pm/packages/gleam_regexp)|1.1.1|2025-04-06|Regular expressions in Gleam!|72xxxx|[![38395](https://img.shields.io/github/stars/gleam-lang/regexp)](https://github.com/gleam-lang/regexp)|gleam
-|4|[unicode_set](https://hex.pm/packages/unicode_set)|1.9.0|2026-09-20|Implementation of Unicode Sets and Regexes for Elixir that can be used infunction guards, compiled patterns, nimble_parsec combinatorsand regexes.|68xxxx|[![66564](https://img.shields.io/github/stars/elixir-unicode/unicode_set)](https://github.com/elixir-unicode/unicode_set)|elixir
+|4|[unicode_set](https://hex.pm/packages/unicode_set)|1.9.0|2026-09-20|Implementation of Unicode Sets and Regexes for Elixir that can be used infunction guards, compiled patterns, nimble_parsec combinatorsand regexes.|69xxxx|[![66564](https://img.shields.io/github/stars/elixir-unicode/unicode_set)](https://github.com/elixir-unicode/unicode_set)|elixir
 |5|[re2](https://hex.pm/packages/re2)|1.9.8|2022-06-25|Erlang NIF bindings for RE2 regex library|53xxxx|[![46263](https://img.shields.io/github/stars/dukesoferl/re2)](https://github.com/dukesoferl/re2)|erlang
 |6|[re_tuner](https://hex.pm/packages/re_tuner)|0.1.21|2021-09-06|Erlang Regular Expressions simplifyer. Functions for simplifying working with Regular Expressions.|5xxx|[![63295](https://img.shields.io/github/stars/rustkas/re_tuner)](https://github.com/rustkas/re_tuner)|erlang
 |7|[smalto](https://hex.pm/packages/smalto)|3.0.0|2026-03-17|A general-purpose syntax highlighting library for Gleam, with regex-based grammars for 30 languages.|5xxx|[![64435](https://img.shields.io/github/stars/veeso/smalto)](https://github.com/veeso/smalto)|gleam
@@ -405,14 +405,14 @@
 ## AI
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[observer_cli](https://hex.pm/packages/observer_cli)|2.0.0|2026-07-14|Production-ready BEAM diagnostics for operators, automation, and AI agents.|2913xxxx|[![43867](https://img.shields.io/github/stars/zhongwencool/observer_cli)](https://github.com/zhongwencool/observer_cli)|erlang
-|2|[llm_db](https://hex.pm/packages/llm_db)|2026.12.3|2026-12-18|LLM model metadata catalog with fast, capability-aware lookups.|127xxxx|[![41555](https://img.shields.io/github/stars/agentjido/llmdb)](https://github.com/agentjido/llmdb)|elixir
+|1|[observer_cli](https://hex.pm/packages/observer_cli)|2.0.0|2026-07-14|Production-ready BEAM diagnostics for operators, automation, and AI agents.|2915xxxx|[![43867](https://img.shields.io/github/stars/zhongwencool/observer_cli)](https://github.com/zhongwencool/observer_cli)|erlang
+|2|[llm_db](https://hex.pm/packages/llm_db)|2026.12.3|2026-12-18|LLM model metadata catalog with fast, capability-aware lookups.|128xxxx|[![41555](https://img.shields.io/github/stars/agentjido/llmdb)](https://github.com/agentjido/llmdb)|elixir
 |3|[langchain](https://hex.pm/packages/langchain)|0.18.0|2026-12-22|Elixir implementation of a LangChain style framework that lets Elixir projects integrate with and leverage LLMs.|119xxxx|[![41090](https://img.shields.io/github/stars/brainlid/langchain)](https://github.com/brainlid/langchain)|elixir
-|4|[req_llm](https://hex.pm/packages/req_llm)|1.33.0|2026-12-17|Composable Elixir library for LLM interactions built on Req &amp; Finch|118xxxx|[![63208](https://img.shields.io/github/stars/agentjido/req_llm)](https://github.com/agentjido/req_llm)|elixir
+|4|[req_llm](https://hex.pm/packages/req_llm)|1.33.0|2026-12-17|Composable Elixir library for LLM interactions built on Req &amp; Finch|119xxxx|[![63208](https://img.shields.io/github/stars/agentjido/req_llm)](https://github.com/agentjido/req_llm)|elixir
 |5|[nakai](https://hex.pm/packages/nakai)|1.1.2|2025-06-22|HTML generation for Gleam, on the server or anywhere else|2xxxx|[![43167](https://img.shields.io/github/stars/aslilac/nakai)](https://github.com/aslilac/nakai)|gleam
-|6|[fabric](https://hex.pm/packages/fabric)|0.12.1|2026-12-21|A bounded, typed LLM agent runtime for Gleam: typed tools, an explicit policy gate, a pure controller, and a thin OTP runner with cancellation.|5xxx|[![9714175](https://img.shields.io/github/stars/gleam-dream/fabric)](https://github.com/gleam-dream/fabric)|gleam
+|6|[fabric](https://hex.pm/packages/fabric)|0.12.1|2026-12-21|A bounded, typed LLM agent runtime for Gleam: typed tools, an explicit policy gate, a pure controller, and a thin OTP runner with cancellation.|6xxx|[![9714175](https://img.shields.io/github/stars/gleam-dream/fabric)](https://github.com/gleam-dream/fabric)|gleam
 |7|[assemblyai](https://hex.pm/packages/assemblyai)|1.0.0|2026-02-25|API client for assembly.ai API.|4xxx|[![7663](https://img.shields.io/github/stars/iindyverse/assemblyai)](https://github.com/iindyverse/assemblyai)|gleam
-|8|[praxo_core_erlang](https://hex.pm/packages/praxo_core_erlang)|0.22.0|2026-12-22|PRAXO-CORE (praxocore): embeddable native Erlang AI agent framework with tool calling, policy hooks, approvals, checkpoints, and events|2xxx|[![9907261](https://img.shields.io/github/stars/axisvela/praxo-core)](https://github.com/axisvela/praxo-core)|erlang
+|8|[praxo_core_erlang](https://hex.pm/packages/praxo_core_erlang)|0.23.0|2026-12-23|PRAXO-CORE (praxocore): embeddable native Erlang AI agent framework with tool calling, policy hooks, approvals, checkpoints, and events|2xxx|[![9907261](https://img.shields.io/github/stars/axisvela/praxo-core)](https://github.com/axisvela/praxo-core)|erlang
 |9|[erlangchain](https://hex.pm/packages/erlangchain)|4.2.4|2026-10-03|Minimal LLM and image-generation client with datasource support|2xxx|[![3700011](https://img.shields.io/github/stars/abhavk/erlangchain)](https://github.com/abhavk/erlangchain)|erlang
 ## NLP
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
@@ -449,9 +449,9 @@
 ## NIF
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[rustler_precompiled](https://hex.pm/packages/rustler_precompiled)|0.10.1|2026-10-24|Make the usage of precompiled NIFs easier for projects using Rustler|1095xxxx|[![63576](https://img.shields.io/github/stars/philss/rustler_precompiled)](https://github.com/philss/rustler_precompiled)|elixir
-|2|[cc_precompiler](https://hex.pm/packages/cc_precompiler)|0.1.11|2025-08-02|NIF library Precompiler that uses C/C++ (cross-)compiler.|968xxxx|[![32226](https://img.shields.io/github/stars/cocoa-xu/cc_precompiler)](https://github.com/cocoa-xu/cc_precompiler)|elixir
-|3|[fine](https://hex.pm/packages/fine)|0.2.0|2026-11-03|C++ library enabling more ergonomic NIFs, tailored to Elixir|622xxxx|[![37470](https://img.shields.io/github/stars/elixir-nx/fine)](https://github.com/elixir-nx/fine)|elixir
+|1|[rustler_precompiled](https://hex.pm/packages/rustler_precompiled)|0.10.1|2026-10-24|Make the usage of precompiled NIFs easier for projects using Rustler|1098xxxx|[![63576](https://img.shields.io/github/stars/philss/rustler_precompiled)](https://github.com/philss/rustler_precompiled)|elixir
+|2|[cc_precompiler](https://hex.pm/packages/cc_precompiler)|0.1.11|2025-08-02|NIF library Precompiler that uses C/C++ (cross-)compiler.|974xxxx|[![32226](https://img.shields.io/github/stars/cocoa-xu/cc_precompiler)](https://github.com/cocoa-xu/cc_precompiler)|elixir
+|3|[fine](https://hex.pm/packages/fine)|0.2.0|2026-11-03|C++ library enabling more ergonomic NIFs, tailored to Elixir|627xxxx|[![37470](https://img.shields.io/github/stars/elixir-nx/fine)](https://github.com/elixir-nx/fine)|elixir
 |4|[eiconv](https://hex.pm/packages/eiconv)|1.0.0|2019-07-09|Iconv NIF interface|74xxxx|[![34669](https://img.shields.io/github/stars/zotonic/z_stdlib)](https://github.com/zotonic/z_stdlib)|erlang
 |5|[jchash](https://hex.pm/packages/jchash)|0.1.4|2023-07-16|Jump Consistent Hash NIF library for Erlang/Elixir.|70xxxx|[![40394](https://img.shields.io/github/stars/cabol/jchash)](https://github.com/cabol/jchash)|erlang
 |6|[bcrypt](https://hex.pm/packages/bcrypt)|2.0.0|2026-10-27|An Erlang wrapper (NIF or port program) for the OpenBSD password scheme, bcrypt.|60xxxx|[![31318](https://img.shields.io/github/stars/erlangpack/bcrypt)](https://github.com/erlangpack/bcrypt)|erlang
@@ -462,7 +462,7 @@
 ## Parse transform
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[parse_trans](https://hex.pm/packages/parse_trans)|3.4.2|2023-10-08|Parse transform library|17692xxxx|[![44490](https://img.shields.io/github/stars/uwiger/parse_trans)](https://github.com/uwiger/parse_trans)|erlang
+|1|[parse_trans](https://hex.pm/packages/parse_trans)|3.4.2|2023-10-08|Parse transform library|17698xxxx|[![44490](https://img.shields.io/github/stars/uwiger/parse_trans)](https://github.com/uwiger/parse_trans)|erlang
 |2|[decorator_pt](https://hex.pm/packages/decorator_pt)|1.0.3-alertlogic|2019-06-17|Chain of decorators allowed in parse transforms|57xxxx|[![33618](https://img.shields.io/github/stars/alertlogic/erl-decorator-pt)](https://github.com/alertlogic/erl-decorator-pt)|erlang
 |3|[kivra_merlin](https://hex.pm/packages/kivra_merlin)|3.0.1|2023-10-24|Parse transform library for Erlang|4xxxx|[![40910](https://img.shields.io/github/stars/kivra/merlin)](https://github.com/kivra/merlin)|erlang
 |4|[rebind](https://hex.pm/packages/rebind)|0.1.3|2015-05-20|rebind parse transform for erlang|9xxx|[![46434](https://img.shields.io/github/stars/camshaft/rebind)](https://github.com/camshaft/rebind)|elixir
