@@ -43,7 +43,7 @@
 |31|[otplabs](https://hex.pm/packages/otplabs)|0.1.0|2022-08-19|Otplabs-lib provides Horde and Mnesia Supervisor, Horde Registry and NodeObserver that loads nodes dynamicallywhen they start. Those recives notitication when a node up and down and update Horde and mnesia cluster.|3xx|[![44301](https://img.shields.io/github/stars/pahagon/otp-labs)](https://github.com/pahagon/otp-labs)
 |32|[mnesiaex](https://hex.pm/packages/mnesiaex)|0.1.0|2021-07-23|Elixir ecto 3 adapter for mnesia.|2xx|[![42786](https://img.shields.io/github/stars/beardedeagle/mnesiaex)](https://github.com/beardedeagle/mnesiaex)
 |33|[recall](https://hex.pm/packages/recall)|0.1.0|2026-06-16|An Ecto 3 adapter for Mnesia — memory, recollected.|2xx|
-|34|[ex_chat](https://hex.pm/packages/ex_chat)|0.1.0|2026-12-16|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|1xx|
+|34|[ex_chat](https://hex.pm/packages/ex_chat)|0.2.0|2026-12-24|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|1xx|
 # Gleam Mnesia
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

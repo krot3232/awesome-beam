@@ -128,7 +128,7 @@
 |109|[sig](https://hex.pm/packages/sig)|0.2.0|2026-11-18|A resilient DAG workflow engine for Elixir, backed by Ecto (PostgreSQL) and BullMQ (Redis).|2xx|[![10536933](https://img.shields.io/github/stars/peeeuzin/sig)](https://github.com/peeeuzin/sig)
 |110|[redis_oban](https://hex.pm/packages/redis_oban)|0.1.0|2026-01-16|A high-performance, Redis-backed job processing library for Elixir.|2xx|[![63025](https://img.shields.io/github/stars/matheus1lva/redis_oban)](https://github.com/matheus1lva/redis_oban)
 |111|[shardex](https://hex.pm/packages/shardex)|0.1.0|2026-11-04|Route keys and batches to sharded pools: Ecto, Redis, Elasticsearch or anything with a child spec.|1xx|[![10120253](https://img.shields.io/github/stars/epinault/shardex)](https://github.com/epinault/shardex)
-|112|[ex_chat](https://hex.pm/packages/ex_chat)|0.1.0|2026-12-16|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|1xx|
+|112|[ex_chat](https://hex.pm/packages/ex_chat)|0.2.0|2026-12-24|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|1xx|
 |113|[periodical_redis](https://hex.pm/packages/periodical_redis)|0.1.0|2026-11-22|Redis and KeyDB coordinator for Periodical: run each scheduled occurrence on one instance|1xx|[![10952589](https://img.shields.io/github/stars/joetjen/periodical_redis)](https://github.com/joetjen/periodical_redis)
 # Gleam Redis
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;

@@ -87,7 +87,7 @@
 |70|[ecs_comb](https://hex.pm/packages/ecs_comb)|0.1.0|2026-04-20|A BEAM/ETS Entity-Component-System framework with fixed ticks and parallel system scheduling|2xx|[![34322](https://img.shields.io/github/stars/Moeblack/ECSComb)](https://github.com/Moeblack/ECSComb)
 |71|[slither](https://hex.pm/packages/slither)|0.1.0|2026-02-23|Low-level BEAM↔Python concurrency substrate. ETS-backed shared state withPython views, batched fan-out with real backpressure, and stage compositionover BEAM + Python steps. Built on SnakeBridge/Snakepit.|2xx|[![64410](https://img.shields.io/github/stars/nshkrdotcom/slither)](https://github.com/nshkrdotcom/slither)
 |72|[partitioned_ets](https://hex.pm/packages/partitioned_ets)|0.1.0|2026-04-13|A distributed, partitioned ETS table for Elixir.|2xx|[![44504](https://img.shields.io/github/stars/twinn/partitioned_ets)](https://github.com/twinn/partitioned_ets)
-|73|[ex_chat](https://hex.pm/packages/ex_chat)|0.1.0|2026-12-16|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|1xx|
+|73|[ex_chat](https://hex.pm/packages/ex_chat)|0.2.0|2026-12-24|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|1xx|
 # Gleam ETS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
