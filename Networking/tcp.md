@@ -44,6 +44,7 @@
 |29|[avmodbus](https://hex.pm/packages/avmodbus)|0.1.0|2026-10-28|Modbus RTU, ASCII, and TCP library designed for AtomVM|2xx|[![9776579](https://img.shields.io/github/stars/piyopiyoex/avmodbus)](https://github.com/piyopiyoex/avmodbus)
 |30|[meshcore](https://hex.pm/packages/meshcore)|0.1.0|2026-11-09|Elixir client for MeshCore companion radios over serial, TCP and BLE. A port of the meshcore_py library.|2xx|[![10346006](https://img.shields.io/github/stars/nyannus/meshcore_ex)](https://github.com/nyannus/meshcore_ex)
 |31|[nbpr_socketcand](https://hex.pm/packages/nbpr_socketcand)|0.1.1|2026-11-25|Daemon providing access to CAN interfaces over TCP (socketcand), packaged for Nerves|2xx|[![11067872](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
+|32|[ex_dlt698_45](https://hex.pm/packages/ex_dlt698_45)|0.1.0|2026-12-25|Pure Elixir DL/T 698.45 (2017 &amp; 2026) protocol library with dual-version framing, A-XDR codecs, OTP session, and TCP server.|0|[![12608475](https://img.shields.io/github/stars/Ultraluv/ex_dlt698_45)](https://github.com/Ultraluv/ex_dlt698_45)
 # Gleam TCP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
