@@ -4,7 +4,7 @@
 |1|[barrel_mcp](https://hex.pm/packages/barrel_mcp)|4.10.0|2026-12-17|MCP Protocol Library for Erlang|2xxxx|[![3243364](https://img.shields.io/github/stars/barrel-platform/barrel_mcp)](https://github.com/barrel-platform/barrel_mcp)
 |2|[erlmcp](https://hex.pm/packages/erlmcp)|0.5.1|2026-05-21|Erlang Model Context Protocol (MCP) SDK|1xxx|
 |3|[erlang_wasm_tools](https://hex.pm/packages/erlang_wasm_tools)|0.3.0|2026-12-04|Load WebAssembly components and call them as tools from Erlang, Elixir and MCP|4xx|[![11317228](https://img.shields.io/github/stars/benoitc/erlang_wasm_tools)](https://github.com/benoitc/erlang_wasm_tools)
-|4|[madoguchi](https://hex.pm/packages/madoguchi)|0.1.11|2026-12-24|MCP server framework for the BEAM - expose Erlang services as Model Context Protocol tools|1xx|[![12567074](https://img.shields.io/github/stars/Taure/madoguchi)](https://github.com/Taure/madoguchi)
+|4|[madoguchi](https://hex.pm/packages/madoguchi)|0.1.11|2026-12-26|MCP server framework for the BEAM - expose Erlang services as Model Context Protocol tools|1xx|[![12567074](https://img.shields.io/github/stars/Taure/madoguchi)](https://github.com/Taure/madoguchi)
 # Elixir MCP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -97,8 +97,8 @@
 |87|[mcp3008](https://hex.pm/packages/mcp3008)|0.1.0|2021-02-11|This library allows interfacing with the MCP3008 analog to digital converter module on a Raspberry PI.|4xx|[![42207](https://img.shields.io/github/stars/davidtobin/mcp3008)](https://github.com/davidtobin/mcp3008)
 |88|[snodo_otp](https://hex.pm/packages/snodo_otp)|0.5.0|2026-11-21|GenServer calls and casts over MCP, on Snodo.Tool.GenServer|4xx|[![9702893](https://img.shields.io/github/stars/joshrotenberg/snodo)](https://github.com/joshrotenberg/snodo)
 |89|[huggingface_client](https://hex.pm/packages/huggingface_client)|0.1.0|2026-05-11|Production-grade Elixir client for the full HuggingFace platform: Inference, Hub, Jobs, Buckets, AutoTrain, Endpoints, Datasets, Spaces, Webhooks, Orgs, Papers, Leaderboards, Evaluate, Discussions/PRs, MCP agents, and more.|4xx|
-|90|[mcp_ex](https://hex.pm/packages/mcp_ex)|0.1.0|2025-04-16|Elixir client for the Model Context Protocol (MCP)|4xx|[![42212](https://img.shields.io/github/stars/masegraye/mcp_ex)](https://github.com/masegraye/mcp_ex)
-|91|[agentsea_mcp](https://hex.pm/packages/agentsea_mcp)|0.1.0|2026-06-26|AgentSea MCP: a Model Context Protocol client with stdio and streamable-HTTP transports.|4xx|[![4619739](https://img.shields.io/github/stars/lovekaizen/agentsea-ex)](https://github.com/lovekaizen/agentsea-ex)
+|90|[agentsea_mcp](https://hex.pm/packages/agentsea_mcp)|0.1.0|2026-06-26|AgentSea MCP: a Model Context Protocol client with stdio and streamable-HTTP transports.|4xx|[![4619739](https://img.shields.io/github/stars/lovekaizen/agentsea-ex)](https://github.com/lovekaizen/agentsea-ex)
+|91|[mcp_ex](https://hex.pm/packages/mcp_ex)|0.1.0|2025-04-16|Elixir client for the Model Context Protocol (MCP)|4xx|[![42212](https://img.shields.io/github/stars/masegraye/mcp_ex)](https://github.com/masegraye/mcp_ex)
 |92|[mcpixir](https://hex.pm/packages/mcpixir)|0.1.0|2025-04-19|Elixir library to connect LLMs to MCP servers for tool use capabilities|3xx|[![42214](https://img.shields.io/github/stars/ramonlimaramos/mcpixir)](https://github.com/ramonlimaramos/mcpixir)
 |93|[wardrik_mcp](https://hex.pm/packages/wardrik_mcp)|0.1.0-rc.2|2026-11-12|The tools of any MCP server, for WardrikCore agents to call.|3xx|[![9912526](https://img.shields.io/github/stars/wardrik-dev/wardrik_mcp)](https://github.com/wardrik-dev/wardrik_mcp)
 |94|[el_graph](https://hex.pm/packages/el_graph)|0.3.0|2026-06-19|Graph-first agent framework on the BEAM — durable execution, HITL, time-travel, checkpoints, agents, and bidirectional MCP. No Python.|3xx|[![4318549](https://img.shields.io/github/stars/showjihyun/ElGraph)](https://github.com/showjihyun/ElGraph)
