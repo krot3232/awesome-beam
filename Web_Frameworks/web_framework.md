@@ -1,7 +1,7 @@
 # Erlang Web Framework
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[nova](https://hex.pm/packages/nova)|0.21.6|2026-12-25|Web framework for the BEAM: Erlang, Elixir and LFE|9xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)
+|1|[nova](https://hex.pm/packages/nova)|0.21.12|2026-12-25|Web framework for the BEAM: Erlang, Elixir and LFE|9xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)
 |2|[nitro](https://hex.pm/packages/nitro)|11.4.16|2026-05-18|NITRO Nitrogen Web Framework|6xxxx|[![43586](https://img.shields.io/github/stars/synrc/nitro)](https://github.com/synrc/nitro)
 |3|[livery](https://hex.pm/packages/livery)|0.17.2|2026-12-17|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|2xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)
 |4|[canister](https://hex.pm/packages/canister)|0.1.3|2025-12-29|An Session Management tool for web frameworks - originally built for Nitrogen|6xxx|[![32100](https://img.shields.io/github/stars/nitrogen/canister)](https://github.com/nitrogen/canister)
@@ -19,7 +19,7 @@
 # Elixir Web Framework
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[phoenix](https://hex.pm/packages/phoenix)|1.8.19|2026-12-14|Peace of mind from prototype to production|16429xxxx|[![44751](https://img.shields.io/github/stars/phoenixframework/phoenix)](https://github.com/phoenixframework/phoenix)
+|1|[phoenix](https://hex.pm/packages/phoenix)|1.8.19|2026-12-14|Peace of mind from prototype to production|16437xxxx|[![44751](https://img.shields.io/github/stars/phoenixframework/phoenix)](https://github.com/phoenixframework/phoenix)
 |2|[phoenix_swagger](https://hex.pm/packages/phoenix_swagger)|0.8.5|2025-08-25|PhoenixSwagger is the library that provides swagger integration to the phoenix web framework.|328xxxx|[![44955](https://img.shields.io/github/stars/xerions/phoenix_swagger)](https://github.com/xerions/phoenix_swagger)
 |3|[raxx](https://hex.pm/packages/raxx)|1.1.0|2019-09-04|Interface for HTTP webservers, frameworks and clients.|83xxxx|[![46220](https://img.shields.io/github/stars/crowdhailer/raxx)](https://github.com/crowdhailer/raxx)
 |4|[espec_phoenix](https://hex.pm/packages/espec_phoenix)|0.9.0|2025-11-25|ESpec for Phoenix web framework.|43xxxx|[![35366](https://img.shields.io/github/stars/antonmi/espec_phoenix)](https://github.com/antonmi/espec_phoenix)
@@ -50,8 +50,8 @@
 |29|[requiem](https://hex.pm/packages/requiem)|0.4.0|2022-04-20|A WebTransport server framework.|1xxx|[![63229](https://img.shields.io/github/stars/xflagstudio/requiem)](https://github.com/xflagstudio/requiem)
 |30|[phoenix_generator](https://hex.pm/packages/phoenix_generator)|0.2.1|2015-02-20|A collection of boilerplate generators for the Phoenix web framework.|1xxx|[![44808](https://img.shields.io/github/stars/etufe/phoenix_generator)](https://github.com/etufe/phoenix_generator)
 |31|[ankusa](https://hex.pm/packages/ankusa)|0.8.0|2026-12-07|A loosely coupled, high-throughput webhook ingestion framework: durable WAL, pluggable verification/storage/delivery, multi-tenant catch-URL routing.|1xxx|[![8570917](https://img.shields.io/github/stars/jamescarr/ankusa)](https://github.com/jamescarr/ankusa)
-|32|[phoenix_microsoftbot](https://hex.pm/packages/phoenix_microsoftbot)|1.0.0|2016-12-22|This library allows for easy creation of the web API that the Microsoft bot framework can connect to.|1xxx|[![44883](https://img.shields.io/github/stars/zabirauf/phoenix_microsoftbot)](https://github.com/zabirauf/phoenix_microsoftbot)
-|33|[weber](https://hex.pm/packages/weber)|0.1.0|2014-05-02|weber - is Elixir MVC web framework.|1xxx|[![67102](https://img.shields.io/github/stars/elixir-web/weber)](https://github.com/elixir-web/weber)
+|32|[weber](https://hex.pm/packages/weber)|0.1.0|2014-05-02|weber - is Elixir MVC web framework.|1xxx|[![67102](https://img.shields.io/github/stars/elixir-web/weber)](https://github.com/elixir-web/weber)
+|33|[phoenix_microsoftbot](https://hex.pm/packages/phoenix_microsoftbot)|1.0.0|2016-12-22|This library allows for easy creation of the web API that the Microsoft bot framework can connect to.|1xxx|[![44883](https://img.shields.io/github/stars/zabirauf/phoenix_microsoftbot)](https://github.com/zabirauf/phoenix_microsoftbot)
 |34|[scraper](https://hex.pm/packages/scraper)|0.1.1|2018-03-16|Web scraper framework attempt|1xxx|[![63792](https://img.shields.io/github/stars/princemaple/scraper)](https://github.com/princemaple/scraper)
 |35|[tokumei_router](https://hex.pm/packages/tokumei_router)|0.3.0|2017-02-12|Tiny but might Elixir web framework|1xxx|[![65984](https://img.shields.io/github/stars/CrowdHailer/Tokumei)](https://github.com/CrowdHailer/Tokumei)
 |36|[sunta](https://hex.pm/packages/sunta)|1.0.0-alpha.1|2016-12-20|Web API Framework|1xxx|
@@ -86,7 +86,7 @@
 # Gleam Web Framework
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[wisp](https://hex.pm/packages/wisp)|2.2.2|2026-03-27|A practical web framework for Gleam|41xxxx|[![67219](https://img.shields.io/github/stars/gleam-wisp/wisp)](https://github.com/gleam-wisp/wisp)
+|1|[wisp](https://hex.pm/packages/wisp)|2.2.2|2026-03-27|A practical web framework for Gleam|42xxxx|[![67219](https://img.shields.io/github/stars/gleam-wisp/wisp)](https://github.com/gleam-wisp/wisp)
 |2|[arctic](https://hex.pm/packages/arctic)|11.0.10|2025-07-16|A friendly web framework for fast response times and a lightweight or serverless backend, written in Gleam!|3xxxx|[![7474](https://img.shields.io/github/stars/RyanBrewer317/arctic)](https://github.com/RyanBrewer317/arctic)
 |3|[glen](https://hex.pm/packages/glen)|2.2.3|2025-06-30|A peaceful web framework that targets JS.|1xxxx|[![38466](https://img.shields.io/github/stars/MystPi/glen)](https://github.com/MystPi/glen)
 |4|[glimr](https://hex.pm/packages/glimr)|1.4.0|2026-05-12|A batteries-included web framework for Gleam|7xxx|[![38513](https://img.shields.io/github/stars/glimr-org/framework)](https://github.com/glimr-org/framework)

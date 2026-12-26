@@ -1,8 +1,8 @@
 # Erlang Kafka
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.3.12|2026-12-25|Kafka protocol library for Erlang/Elixir|1180xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)
-|2|[brod](https://hex.pm/packages/brod)|4.7.2|2026-12-15|Apache Kafka Erlang client library|1168xxxx|[![31833](https://img.shields.io/github/stars/kafka4beam/brod)](https://github.com/kafka4beam/brod)
+|1|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.3.12|2026-12-25|Kafka protocol library for Erlang/Elixir|1181xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)
+|2|[brod](https://hex.pm/packages/brod)|4.7.2|2026-12-15|Apache Kafka Erlang client library|1169xxxx|[![31833](https://img.shields.io/github/stars/kafka4beam/brod)](https://github.com/kafka4beam/brod)
 |3|[wolff](https://hex.pm/packages/wolff)|4.2.4|2026-12-15|Kafka&#039;s publisher|33xxxx|
 |4|[erlkaf](https://hex.pm/packages/erlkaf)|2.2.2|2026-09-15|erlkaf - Erlang Kafka library based on librdkafka|13xxxx|[![35261](https://img.shields.io/github/stars/silviucpp/erlkaf)](https://github.com/silviucpp/erlkaf)
 |5|[kafe](https://hex.pm/packages/kafe)|2.2.3|2018-05-15|A Kafka client for Erlang and Elixir|2xxxx|[![40658](https://img.shields.io/github/stars/G-Corp/kafe)](https://github.com/G-Corp/kafe)
@@ -50,11 +50,11 @@
 |36|[kafka_logger_backend](https://hex.pm/packages/kafka_logger_backend)|0.1.10|2017-04-03|A backend for Logger that logs to Kafka using Brod|5xx|[![40674](https://img.shields.io/github/stars/jdalberg/logger_kafka_backend)](https://github.com/jdalberg/logger_kafka_backend)
 |37|[kolt](https://hex.pm/packages/kolt)|0.1.0|2019-06-13|Kolt: A Kafka Offset Lag Tracker|4xx|[![40948](https://img.shields.io/github/stars/moskyb/kolt)](https://github.com/moskyb/kolt)
 |38|[kafka_event_serializer](https://hex.pm/packages/kafka_event_serializer)|1.0.0|2018-11-04|Encode and decode events from Kafka|4xx|[![40666](https://img.shields.io/github/stars/quiqupltd/event_serializer)](https://github.com/quiqupltd/event_serializer)
-|39|[pulsarix](https://hex.pm/packages/pulsarix)|1.0.0|2025-10-30|A lightweight Kafka wrapper built on top of Brod,providing simple producer abstractions for Elixirapplications.|3xx|[![45853](https://img.shields.io/github/stars/GBMayombe/pulsarix)](https://github.com/GBMayombe/pulsarix)
-|40|[altworx_acceptor_toolbox](https://hex.pm/packages/altworx_acceptor_toolbox)|1.0.0|2026-12-18|Acceptor Toolbox holds the infrastructure code Altworx acceptors have incommon, starting with sending messages to Kafka.|3xx|
+|39|[altworx_acceptor_toolbox](https://hex.pm/packages/altworx_acceptor_toolbox)|1.0.0|2026-12-18|Acceptor Toolbox holds the infrastructure code Altworx acceptors have incommon, starting with sending messages to Kafka.|4xx|
+|40|[pulsarix](https://hex.pm/packages/pulsarix)|1.0.0|2025-10-30|A lightweight Kafka wrapper built on top of Brod,providing simple producer abstractions for Elixirapplications.|3xx|[![45853](https://img.shields.io/github/stars/GBMayombe/pulsarix)](https://github.com/GBMayombe/pulsarix)
 |41|[outboxer](https://hex.pm/packages/outboxer)|0.1.0|2026-11-14|Transactional outbox for Ecto (Postgres and SQLite) with ordered groups and pluggable relays for Kafka, SQS and Oban.|1xx|[![10579771](https://img.shields.io/github/stars/epinault/outboxer)](https://github.com/epinault/outboxer)
 |42|[grada](https://hex.pm/packages/grada)|0.2.3|2026-12-08|A simple and fast pure-Elixir Kafka client|1xx|[![11698895](https://img.shields.io/github/stars/netkubes/grada)](https://github.com/netkubes/grada)
 # Gleam Kafka
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[franz](https://hex.pm/packages/franz)|3.0.0|2025-08-23|A Gleam library for interacting with Kafka|2xxx|[![37777](https://img.shields.io/github/stars/renatillas/franz)](https://github.com/renatillas/franz)
+|1|[franz](https://hex.pm/packages/franz)|4.0.0-rc1|2026-12-26|A Kafka client for Gleam|2xxx|[![37777](https://img.shields.io/github/stars/renatillas/franz)](https://github.com/renatillas/franz)

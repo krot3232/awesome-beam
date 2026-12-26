@@ -8,7 +8,7 @@
 # Elixir JWT
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[joken](https://hex.pm/packages/joken)|2.8.0|2026-11-13|JWT (JSON Web Token) library for Elixir.|6106xxxx|[![40470](https://img.shields.io/github/stars/joken-elixir/joken)](https://github.com/joken-elixir/joken)
+|1|[joken](https://hex.pm/packages/joken)|2.8.0|2026-11-13|JWT (JSON Web Token) library for Elixir.|6108xxxx|[![40470](https://img.shields.io/github/stars/joken-elixir/joken)](https://github.com/joken-elixir/joken)
 |2|[json_web_token](https://hex.pm/packages/json_web_token)|0.2.10|2019-06-28|Elixir implementation of the JSON Web Token (JWT), RFC 7519|161xxxx|[![40586](https://img.shields.io/github/stars/garyf/json_web_token_ex)](https://github.com/garyf/json_web_token_ex)
 |3|[yajwt](https://hex.pm/packages/yajwt)|1.4.2|2025-08-17|Yet another JWT lib|39xxxx|[![67471](https://img.shields.io/github/stars/princemaple/elixir-jwt)](https://github.com/princemaple/elixir-jwt)
 |4|[jwt_claims](https://hex.pm/packages/jwt_claims)|0.0.4|2019-06-28|Elixir implementation of JWT registered claims, RFC 7519|8xxxx|[![40637](https://img.shields.io/github/stars/garyf/jwt_claims_ex)](https://github.com/garyf/jwt_claims_ex)
@@ -18,8 +18,8 @@
 |8|[btrz_ex_auth_api](https://hex.pm/packages/btrz_ex_auth_api)|1.6.0|2026-12-07|Elixir package for authentication handling using Plug and Guardian (JWT)|3xxxx|[![31881](https://img.shields.io/github/stars/Betterez/btrz_ex_auth_api)](https://github.com/Betterez/btrz_ex_auth_api)
 |9|[auth0_plug](https://hex.pm/packages/auth0_plug)|1.4.1|2024-06-02|A plug for verifing Auth0 JWTs and accessing claims in successful requests.|1xxxx|
 |10|[express](https://hex.pm/packages/express)|1.3.3|2017-12-12|Library for sending push notifications.Supports Apple APNS (with either ssl certificate or JWT) and Google FCM services.|8xxx|[![36657](https://img.shields.io/github/stars/madeinussr/express)](https://github.com/madeinussr/express)
-|11|[plug_jwt](https://hex.pm/packages/plug_jwt)|0.7.1|2015-08-19|JWT Plug Middleware|7xxx|[![45291](https://img.shields.io/github/stars/bryanjos/plug_jwt)](https://github.com/bryanjos/plug_jwt)
-|12|[oauth_azure_activedirecto ry ](https://hex.pm/packages/oauth_azure_activedirectory)|1.2.3|2025-12-03|Omniauth authentication for Azure Active Directory using JWT.|7xxx|[![43838](https://img.shields.io/github/stars/onurkucukkece/oauth_azure_activedirectory)](https://github.com/onurkucukkece/oauth_azure_activedirectory)
+|11|[oauth_azure_activedirecto ry ](https://hex.pm/packages/oauth_azure_activedirectory)|1.2.3|2025-12-03|Omniauth authentication for Azure Active Directory using JWT.|7xxx|[![43838](https://img.shields.io/github/stars/onurkucukkece/oauth_azure_activedirectory)](https://github.com/onurkucukkece/oauth_azure_activedirectory)
+|12|[plug_jwt](https://hex.pm/packages/plug_jwt)|0.7.1|2015-08-19|JWT Plug Middleware|7xxx|[![45291](https://img.shields.io/github/stars/bryanjos/plug_jwt)](https://github.com/bryanjos/plug_jwt)
 |13|[no_way_jose](https://hex.pm/packages/no_way_jose)|1.0.2|2026-02-05|Rust NIF for signing and verifying JWTs with JWKS support|6xxx|[![43735](https://img.shields.io/github/stars/scrogson/no-way-jose)](https://github.com/scrogson/no-way-jose)
 |14|[apiac_auth_client_jwt](https://hex.pm/packages/apiac_auth_client_jwt)|1.2.0|2020-07-24|APIac Elixir plug that implements RFC7523 client JWT authentication|5xxx|[![7367](https://img.shields.io/github/stars/tanguilp/apiac_auth_client_jwt)](https://github.com/tanguilp/apiac_auth_client_jwt)
 |15|[hr](https://hex.pm/packages/hr)|0.2.2|2015-10-28|User accounts for Phoenix. Supports OAuth, JWT and forms out of the box|4xxx|[![39699](https://img.shields.io/github/stars/zensavona/hr)](https://github.com/zensavona/hr)
@@ -45,7 +45,7 @@
 |35|[identity_jwt](https://hex.pm/packages/identity_jwt)|0.0.1|2020-01-01|Provide JWT for Identity|2xx|[![39939](https://img.shields.io/github/stars/abiwinanda/identity_jwt)](https://github.com/abiwinanda/identity_jwt)
 |36|[hibana_plugins](https://hex.pm/packages/hibana_plugins)|0.1.0|2026-03-24|35 built-in plugins for the Hibana web framework: JWT, OAuth, CORS, rate limiting, GraphQL, admin dashboard, i18n, and more.|2xx|[![39560](https://img.shields.io/github/stars/greentornado/hibana)](https://github.com/greentornado/hibana)
 |37|[setmy_info_boot](https://hex.pm/packages/setmy_info_boot)|1.10.0|2026-12-15|Spring Boot style service starter on Plug: profiled YAML configuration, JWT authentication with roles and tenant, and an Ecto repository for PostgreSQL or SQLite with migrations under their own credentials.|1xx|[![12075790](https://img.shields.io/github/stars/setmy-info/setmy.info-elixir)](https://github.com/setmy-info/setmy.info-elixir)
-|38|[setmy_info_jwt](https://hex.pm/packages/setmy_info_jwt)|1.10.0|2026-12-15|JWT models (RFC 7519): token structs for the standard and extended claims, named signing services (HS, RS, ES 256/384/512, EdDSA), encoding and verified parsing. The Elixir row of java-jwt-models.|8x|[![12075795](https://img.shields.io/github/stars/setmy-info/setmy.info-elixir)](https://github.com/setmy-info/setmy.info-elixir)
+|38|[setmy_info_jwt](https://hex.pm/packages/setmy_info_jwt)|1.10.0|2026-12-15|JWT models (RFC 7519): token structs for the standard and extended claims, named signing services (HS, RS, ES 256/384/512, EdDSA), encoding and verified parsing. The Elixir row of java-jwt-models.|9x|[![12075795](https://img.shields.io/github/stars/setmy-info/setmy.info-elixir)](https://github.com/setmy-info/setmy.info-elixir)
 # Gleam JWT
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
