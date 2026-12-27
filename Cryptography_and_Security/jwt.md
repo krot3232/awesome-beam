@@ -8,9 +8,9 @@
 # Elixir JWT
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[joken](https://hex.pm/packages/joken)|2.8.0|2026-11-13|JWT (JSON Web Token) library for Elixir.|6108xxxx|[![40470](https://img.shields.io/github/stars/joken-elixir/joken)](https://github.com/joken-elixir/joken)
+|1|[joken](https://hex.pm/packages/joken)|2.8.0|2026-11-13|JWT (JSON Web Token) library for Elixir.|6109xxxx|[![40470](https://img.shields.io/github/stars/joken-elixir/joken)](https://github.com/joken-elixir/joken)
 |2|[json_web_token](https://hex.pm/packages/json_web_token)|0.2.10|2019-06-28|Elixir implementation of the JSON Web Token (JWT), RFC 7519|161xxxx|[![40586](https://img.shields.io/github/stars/garyf/json_web_token_ex)](https://github.com/garyf/json_web_token_ex)
-|3|[yajwt](https://hex.pm/packages/yajwt)|1.4.2|2025-08-17|Yet another JWT lib|39xxxx|[![67471](https://img.shields.io/github/stars/princemaple/elixir-jwt)](https://github.com/princemaple/elixir-jwt)
+|3|[yajwt](https://hex.pm/packages/yajwt)|2.0.0|2026-12-27|Yet another JWT lib|39xxxx|[![67471](https://img.shields.io/github/stars/princemaple/elixir-jwt)](https://github.com/princemaple/elixir-jwt)
 |4|[jwt_claims](https://hex.pm/packages/jwt_claims)|0.0.4|2019-06-28|Elixir implementation of JWT registered claims, RFC 7519|8xxxx|[![40637](https://img.shields.io/github/stars/garyf/jwt_claims_ex)](https://github.com/garyf/jwt_claims_ex)
 |5|[kitten_blue](https://hex.pm/packages/kitten_blue)|0.9.2|2025-08-01|KittenBlue is a JOSE wrapper library that makes JWT implementation simpler for Elixir.|6xxxx|[![40907](https://img.shields.io/github/stars/ritou/elixir-kitten-blue)](https://github.com/ritou/elixir-kitten-blue)
 |6|[ash_authentication_oauth2 _server ](https://hex.pm/packages/ash_authentication_oauth2_server)|0.5.0|2026-12-02|An OAuth 2.1 authorization server for Ash Framework apps — RFC 7591 dynamicclient registration, PKCE, audience-bound JWTs, refresh-token rotation, anda built-in consent flow on top of ash_authentication + Phoenix.|6xxxx|[![3328881](https://img.shields.io/github/stars/ash-project/ash_authentication_oauth2_server)](https://github.com/ash-project/ash_authentication_oauth2_server)
@@ -29,8 +29,8 @@
 |19|[jwtex](https://hex.pm/packages/jwtex)|0.0.1|2015-05-04|JWT decoding library for Elixir|2xxx|
 |20|[bartender](https://hex.pm/packages/bartender)|0.1.0|2018-04-30|JWT authentication using Absinthe + Guardian|1xxx|[![31218](https://img.shields.io/github/stars/camirmas/bartender)](https://github.com/camirmas/bartender)
 |21|[firebase_jwt](https://hex.pm/packages/firebase_jwt)|0.2.1|2023-04-11|Verifying Firebase JWT with PEM from Google|1xxx|[![37494](https://img.shields.io/github/stars/ecpplus/ex-firebase-jwt)](https://github.com/ecpplus/ex-firebase-jwt)
-|22|[palisade](https://hex.pm/packages/palisade)|0.3.1|2026-12-09|Trust-boundary and OIDC primitives for Elixir services: SSRF-safefetch, PKCE, JWT verification, an OIDC client, and plugs for headers,client IP, rate limits, and connection caps.|9xx|
-|23|[jwt_lite](https://hex.pm/packages/jwt_lite)|0.1.0|2026-07-16|Lightweight JWT decoder for Elixir. Decodes and inspects JWTs without signature verification. Useful for debugging, logging, and introspection.|9xx|
+|22|[jwt_lite](https://hex.pm/packages/jwt_lite)|0.1.0|2026-07-16|Lightweight JWT decoder for Elixir. Decodes and inspects JWTs without signature verification. Useful for debugging, logging, and introspection.|9xx|
+|23|[palisade](https://hex.pm/packages/palisade)|0.3.1|2026-12-09|Trust-boundary and OIDC primitives for Elixir services: SSRF-safefetch, PKCE, JWT verification, an OIDC client, and plugs for headers,client IP, rate limits, and connection caps.|9xx|
 |24|[jwt_decoder](https://hex.pm/packages/jwt_decoder)|0.1.0|2020-11-04|Library used to get payload of a JWT|9xx|
 |25|[clerk_phoenix](https://hex.pm/packages/clerk_phoenix)|0.2.1|2026-03-13|ClerkPhoenix provides seamless integration between Clerk authentication and Phoenix applications.Features include JWT validation, session management, authentication plugs, and security hardening.|7xx|[![32533](https://img.shields.io/github/stars/jhlee111/clerk_phoenix)](https://github.com/jhlee111/clerk_phoenix)
 |26|[reckon_jwt](https://hex.pm/packages/reckon_jwt)|0.2.1|2025-07-26|JWT authentication library for Reckon microservices ecosystem|6xx|[![46449](https://img.shields.io/github/stars/reckon-db-org/reckon_jwt)](https://github.com/reckon-db-org/reckon_jwt)

@@ -2,7 +2,7 @@
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
 |1|[eredis](https://hex.pm/packages/eredis)|1.7.1|2023-07-11|Non-blocking Redis client with focus on performance and robustness.|1637xxxx|[![35170](https://img.shields.io/github/stars/Nordix/eredis)](https://github.com/Nordix/eredis)
-|2|[eredis_cluster](https://hex.pm/packages/eredis_cluster)|0.9.0|2022-07-29|An erlang wrapper for eredis library to support cluster mode|177xxxx|[![35171](https://img.shields.io/github/stars/Nordix/eredis_cluster)](https://github.com/Nordix/eredis_cluster)
+|2|[eredis_cluster](https://hex.pm/packages/eredis_cluster)|0.9.0|2022-07-29|An erlang wrapper for eredis library to support cluster mode|178xxxx|[![35171](https://img.shields.io/github/stars/Nordix/eredis_cluster)](https://github.com/Nordix/eredis_cluster)
 |3|[mc_eredis](https://hex.pm/packages/mc_eredis)|3.0.1|2026-10-19|Erlang Redis Client|7xxxx|[![42201](https://img.shields.io/github/stars/miniclip/eredis)](https://github.com/miniclip/eredis)
 |4|[redo](https://hex.pm/packages/redo)|2.0.1|2015-05-28|Pipelined Redis Erlang Driver|4xxxx|[![63050](https://img.shields.io/github/stars/heroku/redo)](https://github.com/heroku/redo)
 |5|[eredis_sync](https://hex.pm/packages/eredis_sync)|0.1.4|2020-11-17|A direct Redis client operating on a TCP socket|2xxxx|[![35175](https://img.shields.io/github/stars/funbox/eredis_sync)](https://github.com/funbox/eredis_sync)
@@ -17,7 +17,7 @@
 # Elixir Redis
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4717xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)
+|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4718xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)
 |2|[hammer_backend_redis](https://hex.pm/packages/hammer_backend_redis)|7.4.0|2026-12-01|Redis backend for Hammer rate-limiter|2351xxxx|[![39330](https://img.shields.io/github/stars/ExHammer/hammer-backend-redis)](https://github.com/ExHammer/hammer-backend-redis)
 |3|[phoenix_pubsub_redis](https://hex.pm/packages/phoenix_pubsub_redis)|3.1.1|2026-04-14|The Redis PubSub adapter for the Phoenix framework|366xxxx|[![44914](https://img.shields.io/github/stars/phoenixframework/phoenix_pubsub_redis)](https://github.com/phoenixframework/phoenix_pubsub_redis)
 |4|[nebulex_redis_adapter](https://hex.pm/packages/nebulex_redis_adapter)|3.1.0|2026-10-18|Nebulex adapter for Redis|214xxxx|[![43257](https://img.shields.io/github/stars/elixir-nebulex/nebulex_redis_adapter)](https://github.com/elixir-nebulex/nebulex_redis_adapter)
@@ -139,8 +139,8 @@
 |4|[gledis](https://hex.pm/packages/gledis)|0.2.0|2023-02-19|Gleam Redis client|6xx|[![38442](https://img.shields.io/github/stars/HarryET/gledis)](https://github.com/HarryET/gledis)
 |5|[telega_storage_redis](https://hex.pm/packages/telega_storage_redis)|4.0.0|2026-10-11|Redis/Valkey storage adapter for the Telega Telegram Bot Library|5xx|[![4748668](https://img.shields.io/github/stars/bondiano/telega-gleam)](https://github.com/bondiano/telega-gleam)
 |6|[crabbucket_redis](https://hex.pm/packages/crabbucket_redis)|0.1.0|2024-07-21|Gleam + Redis token bucket rate limiting library|4xx|[![33161](https://img.shields.io/github/stars/skinkade/crabbucket_redis)](https://github.com/skinkade/crabbucket_redis)
-|7|[radish_fork](https://hex.pm/packages/radish_fork)|0.15.0|2024-05-06|A Gleam client for Valkey, KeyDB, Redis and other tools with compatible APIs|4xx|[![46076](https://img.shields.io/github/stars/rojnwa/radish)](https://github.com/rojnwa/radish)
-|8|[testcontainer_formulas](https://hex.pm/packages/testcontainer_formulas)|2.0.0|2026-12-22|Ready-to-use, fully customizable Testcontainer formulas for Gleam (postgres, redis, …).|4xx|[![65704](https://img.shields.io/github/stars/lupodevelop/testcontainer_formulas)](https://github.com/lupodevelop/testcontainer_formulas)
-|9|[keystore](https://hex.pm/packages/keystore)|1.0.0|2025-09-11|An in-memory datastructure key-value store similar to Redis|4xx|
+|7|[keystore](https://hex.pm/packages/keystore)|1.0.0|2025-09-11|An in-memory datastructure key-value store similar to Redis|4xx|
+|8|[radish_fork](https://hex.pm/packages/radish_fork)|0.15.0|2024-05-06|A Gleam client for Valkey, KeyDB, Redis and other tools with compatible APIs|4xx|[![46076](https://img.shields.io/github/stars/rojnwa/radish)](https://github.com/rojnwa/radish)
+|9|[testcontainer_formulas](https://hex.pm/packages/testcontainer_formulas)|2.0.0|2026-12-22|Ready-to-use, fully customizable Testcontainer formulas for Gleam (postgres, redis, …).|4xx|[![65704](https://img.shields.io/github/stars/lupodevelop/testcontainer_formulas)](https://github.com/lupodevelop/testcontainer_formulas)
 |10|[pevensie_redis](https://hex.pm/packages/pevensie_redis)|1.0.0|2024-12-30|The official Redis-compatible driver for the Pevensie framework|3xx|[![44690](https://img.shields.io/github/stars/Pevensie/pevensie_redis)](https://github.com/Pevensie/pevensie_redis)
 |11|[glered](https://hex.pm/packages/glered)|0.1.0|2026-12-22|A Valkey and Redis client with cluster, pub/sub, TLS and automatic pipelining, built on Ericsson&#039;s ered|1xx|[![12401078](https://img.shields.io/github/stars/ashton/glered)](https://github.com/ashton/glered)
