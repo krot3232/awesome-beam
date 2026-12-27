@@ -80,7 +80,7 @@
 |4|[grpc_core](https://hex.pm/packages/grpc_core)|1.2.0|2026-12-26|Core gRPC types, codecs, and utilities for Elixir|50xxxx||elixir
 |5|[skir_client](https://hex.pm/packages/skir_client)|1.0.14|2026-12-12|Gleam runtime for Skir — schema language, JSON &amp; binary serialization, tagged unions, and HTTP RPCs as an alternative to Protocol Buffers and gRPC across 20 languages.|2xxx|[![64349](https://img.shields.io/github/stars/gepheum/skir)](https://github.com/gepheum/skir)|gleam
 |6|[grpc_update](https://hex.pm/packages/grpc_update)|2.0.0|2022-06-22|The Elixir implementation of gRPC|8xx||erlang
-|7|[roadrunner_grpc_protobuf](https://hex.pm/packages/roadrunner_grpc_protobuf)|0.1.0-rc.3|2026-12-26|Protocol Buffers for Roadrunner&#039;s gRPC, with gpb.|4xx|[![11095284](https://img.shields.io/github/stars/arizona-framework/roadrunner_grpc_protobuf)](https://github.com/arizona-framework/roadrunner_grpc_protobuf)|erlang
+|7|[roadrunner_grpc_protobuf](https://hex.pm/packages/roadrunner_grpc_protobuf)|0.1.0-rc.4|2026-12-27|Protocol Buffers for Roadrunner&#039;s gRPC, with gpb.|4xx|[![11095284](https://img.shields.io/github/stars/arizona-framework/roadrunner_grpc_protobuf)](https://github.com/arizona-framework/roadrunner_grpc_protobuf)|erlang
 ## DNS
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
@@ -176,7 +176,7 @@
 ## YAML
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[yaml_elixir](https://hex.pm/packages/yaml_elixir)|2.13.1|2026-12-13|YAML parser for Elixir based on native Erlang implementation.|3222xxxx|[![67482](https://img.shields.io/github/stars/KamilLelonek/yaml-elixir)](https://github.com/KamilLelonek/yaml-elixir)|elixir
+|1|[yaml_elixir](https://hex.pm/packages/yaml_elixir)|2.14.0|2026-12-27|YAML parser for Elixir based on native Erlang implementation.|3222xxxx|[![67482](https://img.shields.io/github/stars/KamilLelonek/yaml-elixir)](https://github.com/KamilLelonek/yaml-elixir)|elixir
 |2|[ymlr](https://hex.pm/packages/ymlr)|5.1.6|2026-07-31|A YAML encoder for Elixir|450xxxx|[![67538](https://img.shields.io/github/stars/ufirstgroup/ymlr)](https://github.com/ufirstgroup/ymlr)|elixir
 |3|[fast_yaml](https://hex.pm/packages/fast_yaml)|1.0.40|2026-03-25|Fast YAML native library for Erlang / Elixir|42xxxx|[![37302](https://img.shields.io/github/stars/processone/fast_yaml)](https://github.com/processone/fast_yaml)|erlang
 |4|[yconf](https://hex.pm/packages/yconf)|1.0.23|2026-03-25|YAML configuration processor|19xxxx|[![67507](https://img.shields.io/github/stars/processone/yconf)](https://github.com/processone/yconf)|erlang
@@ -226,7 +226,7 @@
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
 |1|[jwerl](https://hex.pm/packages/jwerl)|1.2.0|2022-10-21|JWT Library for Erlang and Elixir|54xxxx||erlang
-|2|[yajwt](https://hex.pm/packages/yajwt)|2.0.0|2026-12-27|Yet another JWT lib|39xxxx|[![67471](https://img.shields.io/github/stars/princemaple/elixir-jwt)](https://github.com/princemaple/elixir-jwt)|elixir
+|2|[yajwt](https://hex.pm/packages/yajwt)|2.1.0|2026-12-27|Yet another JWT lib|39xxxx|[![67471](https://img.shields.io/github/stars/princemaple/elixir-jwt)](https://github.com/princemaple/elixir-jwt)|elixir
 |3|[erljwt](https://hex.pm/packages/erljwt)|2.1.0|2024-02-20|A simple JWT decoding/encoding library|24xxxx|[![35260](https://img.shields.io/github/stars/Erlang-Openid/erljwt)](https://github.com/Erlang-Openid/erljwt)|erlang
 |4|[jwt](https://hex.pm/packages/jwt)|0.1.11|2021-10-06|Erlang JWT library|21xxxx|[![40635](https://img.shields.io/github/stars/artemeff/jwt)](https://github.com/artemeff/jwt)|erlang
 |5|[jwt_claims](https://hex.pm/packages/jwt_claims)|0.0.4|2019-06-28|Elixir implementation of JWT registered claims, RFC 7519|8xxxx|[![40637](https://img.shields.io/github/stars/garyf/jwt_claims_ex)](https://github.com/garyf/jwt_claims_ex)|elixir
@@ -455,7 +455,7 @@
 |4|[eiconv](https://hex.pm/packages/eiconv)|1.0.0|2019-07-09|Iconv NIF interface|74xxxx|[![34669](https://img.shields.io/github/stars/zotonic/z_stdlib)](https://github.com/zotonic/z_stdlib)|erlang
 |5|[jchash](https://hex.pm/packages/jchash)|0.1.4|2023-07-16|Jump Consistent Hash NIF library for Erlang/Elixir.|70xxxx|[![40394](https://img.shields.io/github/stars/cabol/jchash)](https://github.com/cabol/jchash)|erlang
 |6|[bcrypt](https://hex.pm/packages/bcrypt)|2.0.0|2026-10-27|An Erlang wrapper (NIF or port program) for the OpenBSD password scheme, bcrypt.|60xxxx|[![31318](https://img.shields.io/github/stars/erlangpack/bcrypt)](https://github.com/erlangpack/bcrypt)|erlang
-|7|[omq_gleam](https://hex.pm/packages/omq_gleam)|0.4.4|2026-12-06|Gleam wrapper for OMQ.beam, backed by the Erlang OMQ NIF package.|2xxx|[![7588295](https://img.shields.io/github/stars/paddor/omq.rs)](https://github.com/paddor/omq.rs)|gleam
+|7|[omq_gleam](https://hex.pm/packages/omq_gleam)|0.4.5|2026-12-27|Gleam wrapper for OMQ.beam, backed by the Erlang OMQ NIF package.|2xxx|[![7588295](https://img.shields.io/github/stars/paddor/omq.rs)](https://github.com/paddor/omq.rs)|gleam
 |8|[pinkdf2](https://hex.pm/packages/pinkdf2)|2.0.0|2025-02-21|Gleam bindings to fast_pbkdf2 NIF of PBKDF2 (Password-Based Key Derivation Function 2) for Erlang.|8xx|[![45097](https://img.shields.io/github/stars/yazatamorph/pinkdf2)](https://github.com/yazatamorph/pinkdf2)|gleam
 |9|[pturso](https://hex.pm/packages/pturso)|1.1.0|2026-01-16|Turso for Gleam. Similar to the sqlight library, but uses a Port instead of a NIF (so it works fine even for statically linked BEAM builds).|5xx|[![45824](https://img.shields.io/github/stars/Resonious/pturso)](https://github.com/Resonious/pturso)|gleam
 # [Metaprogramming](./Metaprogramming)

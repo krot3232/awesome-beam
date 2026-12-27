@@ -54,6 +54,7 @@
 |40|[pulsarix](https://hex.pm/packages/pulsarix)|1.0.0|2025-10-30|A lightweight Kafka wrapper built on top of Brod,providing simple producer abstractions for Elixirapplications.|3xx|[![45853](https://img.shields.io/github/stars/GBMayombe/pulsarix)](https://github.com/GBMayombe/pulsarix)
 |41|[outboxer](https://hex.pm/packages/outboxer)|0.1.0|2026-11-14|Transactional outbox for Ecto (Postgres and SQLite) with ordered groups and pluggable relays for Kafka, SQS and Oban.|1xx|[![10579771](https://img.shields.io/github/stars/epinault/outboxer)](https://github.com/epinault/outboxer)
 |42|[grada](https://hex.pm/packages/grada)|0.2.3|2026-12-08|A simple and fast pure-Elixir Kafka client|1xx|[![11698895](https://img.shields.io/github/stars/netkubes/grada)](https://github.com/netkubes/grada)
+|43|[caliper](https://hex.pm/packages/caliper)|0.7.1|2026-12-27|Fast, declarative telemetry metrics for the BEAM. One storage, many sinks: Prometheus, OTLP, StatsD, Kafka, Google Cloud Pub/Sub.|6x|[![12700307](https://img.shields.io/github/stars/nyo16/caliper)](https://github.com/nyo16/caliper)
 # Gleam Kafka
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

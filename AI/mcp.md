@@ -117,6 +117,7 @@
 |107|[aigptimage](https://hex.pm/packages/aigptimage)|0.1.0|2026-07-01|Lightweight Elixir helpers for AI GPT Image API, GPT Image 2 workflows, and MCP endpoints.|1xx|
 |108|[teletraff_mcp](https://hex.pm/packages/teletraff_mcp)|1.0.0|2026-12-22|Zero-dependency Elixir client for TeleTraff Remote MCP (Streamable HTTP 2025-11-25, OAuth 2.1, dry_run safety, and flat-rate monthly savings helper).|1xx|[![12454969](https://img.shields.io/github/stars/oxxxymiron4308/teletraff-mcp-client)](https://github.com/oxxxymiron4308/teletraff-mcp-client)
 |109|[tokenscope_studio](https://hex.pm/packages/tokenscope_studio)|0.1.0|2026-07-22|Pointer package for tokenscope, a small token-usage scope tool for LLM apps. Points to the canonical source repo and the measurement writeup on how much Claude Code / MCP servers actually cost in tokens (n=66 sessions).|1x|
+|110|[roost_mcp](https://hex.pm/packages/roost_mcp)|0.1.0|2026-12-27|A Roost domain&#039;s operations as MCP tools.|0|
 # Gleam MCP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

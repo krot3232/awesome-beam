@@ -16,7 +16,7 @@
 |13|[rebar3_lfe](https://hex.pm/packages/rebar3_lfe)|0.5.8|2026-08-08|A modern rebar3 plugin for LFE projects|7xxxx|[![46381](https://img.shields.io/github/stars/lfe/rebar3)](https://github.com/lfe/rebar3)
 |14|[rebar3_diameter_compiler](https://hex.pm/packages/rebar3_diameter_compiler)|0.9.0|2026-07-15|Compile diameter .dia files|6xxxx|[![46336](https://img.shields.io/github/stars/carlosedp/rebar3_diameter_compiler)](https://github.com/carlosedp/rebar3_diameter_compiler)
 |15|[rebar3_mutate](https://hex.pm/packages/rebar3_mutate)|0.6.7|2026-12-26|Mutation testing plugin for rebar3|6xxxx|[![46389](https://img.shields.io/github/stars/Taure/rebar3_mutate)](https://github.com/Taure/rebar3_mutate)
-|16|[rebar3_audit](https://hex.pm/packages/rebar3_audit)|0.10.4|2026-12-26|Audit rebar3 dependencies for known vulnerabilities|3xxxx|
+|16|[rebar3_audit](https://hex.pm/packages/rebar3_audit)|0.10.5|2026-12-27|Audit rebar3 dependencies for known vulnerabilities|3xxxx|
 |17|[rebar3_grisp](https://hex.pm/packages/rebar3_grisp)|2.15.2|2026-11-27|Rebar plugin for GRiSP|3xxxx|[![46373](https://img.shields.io/github/stars/grisp/rebar3_grisp)](https://github.com/grisp/rebar3_grisp)
 |18|[rebar3_erllambda](https://hex.pm/packages/rebar3_erllambda)|1.1.4|2026-04-09|Rebar3 plugin for erllambda functions|1xxxx|[![46360](https://img.shields.io/github/stars/alertlogic/rebar3_erllambda)](https://github.com/alertlogic/rebar3_erllambda)
 |19|[geas_rebar3](https://hex.pm/packages/geas_rebar3)|1.6.3|2026-10-11|Plugin to run GEAS with rebar3|1xxxx|[![37980](https://img.shields.io/github/stars/crownedgrouse/geas_rebar3)](https://github.com/crownedgrouse/geas_rebar3)
