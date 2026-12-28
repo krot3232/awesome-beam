@@ -47,6 +47,7 @@
 |33|[adns](https://hex.pm/packages/adns)|0.1.0|2026-09-19|Elixir DNS codec, concurrent UDP client/server, and pluggable resolvers (RFC 1035).|2xx|[![8391985](https://img.shields.io/github/stars/pau-bur/adns)](https://github.com/pau-bur/adns)
 |34|[nbpr_dnsmasq](https://hex.pm/packages/nbpr_dnsmasq)|2.93.0|2026-11-25|Lightweight DHCP/DNS server (dnsmasq) packaged for Nerves|1xx|[![11067838](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
 |35|[safe_fetch](https://hex.pm/packages/safe_fetch)|0.1.0|2026-12-16|SSRF-safe HTTP/HTTPS downloader built on Mint with DNS pinning, private-IP blocking, redirect checks, and strict size/time limits.|1xx|[![12129684](https://img.shields.io/github/stars/l-vincent-l/safe_fetch)](https://github.com/l-vincent-l/safe_fetch)
+|36|[doqx](https://hex.pm/packages/doqx)|0.1.2|2026-12-28|DNS over QUIC (RFC 9250) client and supervised listener|0|[![12774625](https://img.shields.io/github/stars/c2bw/doqx)](https://github.com/c2bw/doqx)
 # Gleam DNS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

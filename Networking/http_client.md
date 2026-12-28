@@ -41,7 +41,7 @@
 |:-|-|-|-|:-|-|-
 |1|[httpoison](https://hex.pm/packages/httpoison)|3.0.1|2026-11-12|Yet Another HTTP client for Elixir powered by hackney|13499xxxx|[![39775](https://img.shields.io/github/stars/edgurgel/httpoison)](https://github.com/edgurgel/httpoison)
 |2|[tesla](https://hex.pm/packages/tesla)|1.23.0|2026-11-08|HTTP client library, with support for middleware and multiple adapters.|7703xxxx|[![65658](https://img.shields.io/github/stars/elixir-tesla/tesla)](https://github.com/elixir-tesla/tesla)
-|3|[mint](https://hex.pm/packages/mint)|1.12.1|2026-12-14|Small and composable HTTP client.|7479xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)
+|3|[mint](https://hex.pm/packages/mint)|1.12.2|2026-12-28|Small and composable HTTP client.|7479xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)
 |4|[finch](https://hex.pm/packages/finch)|0.25.0|2026-11-18|An HTTP client focused on performance.|6892xxxx|[![37465](https://img.shields.io/github/stars/sneako/finch)](https://github.com/sneako/finch)
 |5|[prometheus_plugs](https://hex.pm/packages/prometheus_plugs)|1.1.5|2019-08-09|Prometheus monitoring system client Plugs. Http metrics collector and exporter.|5545xxxx|[![45730](https://img.shields.io/github/stars/deadtrickster/prometheus-plugs)](https://github.com/deadtrickster/prometheus-plugs)
 |6|[kadabra](https://hex.pm/packages/kadabra)|0.6.3|2026-07-01|HTTP2 client for Elixir|2703xxxx|[![40656](https://img.shields.io/github/stars/codedge-llc/kadabra)](https://github.com/codedge-llc/kadabra)

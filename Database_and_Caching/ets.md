@@ -86,8 +86,8 @@
 |69|[innkeeper](https://hex.pm/packages/innkeeper)|0.1.0|2025-03-09|Innkeeper creates and owns your ETS tables|3xx|
 |70|[ex_chat](https://hex.pm/packages/ex_chat)|0.2.0|2026-12-24|Chat on Phoenix.PubSub with pluggable message storage (ETS, Ecto, Mnesia, Redis).|2xx|
 |71|[ecs_comb](https://hex.pm/packages/ecs_comb)|0.1.0|2026-04-20|A BEAM/ETS Entity-Component-System framework with fixed ticks and parallel system scheduling|2xx|[![34322](https://img.shields.io/github/stars/Moeblack/ECSComb)](https://github.com/Moeblack/ECSComb)
-|72|[slither](https://hex.pm/packages/slither)|0.1.0|2026-02-23|Low-level BEAM↔Python concurrency substrate. ETS-backed shared state withPython views, batched fan-out with real backpressure, and stage compositionover BEAM + Python steps. Built on SnakeBridge/Snakepit.|2xx|[![64410](https://img.shields.io/github/stars/nshkrdotcom/slither)](https://github.com/nshkrdotcom/slither)
-|73|[partitioned_ets](https://hex.pm/packages/partitioned_ets)|0.1.0|2026-04-13|A distributed, partitioned ETS table for Elixir.|2xx|[![44504](https://img.shields.io/github/stars/twinn/partitioned_ets)](https://github.com/twinn/partitioned_ets)
+|72|[partitioned_ets](https://hex.pm/packages/partitioned_ets)|0.1.0|2026-04-13|A distributed, partitioned ETS table for Elixir.|2xx|[![44504](https://img.shields.io/github/stars/twinn/partitioned_ets)](https://github.com/twinn/partitioned_ets)
+|73|[slither](https://hex.pm/packages/slither)|0.1.0|2026-02-23|Low-level BEAM↔Python concurrency substrate. ETS-backed shared state withPython views, batched fan-out with real backpressure, and stage compositionover BEAM + Python steps. Built on SnakeBridge/Snakepit.|2xx|[![64410](https://img.shields.io/github/stars/nshkrdotcom/slither)](https://github.com/nshkrdotcom/slither)
 # Gleam ETS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -98,7 +98,7 @@
 |5|[lamb](https://hex.pm/packages/lamb)|0.6.1|2024-12-12|ETS and MatchSpecs for Gleam.|3xxx|[![41075](https://img.shields.io/github/stars/chouzar/lamb)](https://github.com/chouzar/lamb)
 |6|[rasa](https://hex.pm/packages/rasa)|2.1.0|2026-06-21|Type-safe ETS tables, queues, and counters for Gleam|2xxx|[![46169](https://img.shields.io/github/stars/stndrs/rasa)](https://github.com/stndrs/rasa)
 |7|[reki](https://hex.pm/packages/reki)|1.2.0|2026-06-10|A Gleam actor registry that manages actors by key, with fast ETS lookups and automatic cleanup|2xxx|[![63098](https://img.shields.io/github/stars/alii/reki)](https://github.com/alii/reki)
-|8|[slate](https://hex.pm/packages/slate)|2.2.4|2026-11-30|Type-safe Gleam wrapper for Erlang DETS (Disk Erlang Term Storage)|2xxx|[![64392](https://img.shields.io/github/stars/tylerbutler/slate)](https://github.com/tylerbutler/slate)
+|8|[slate](https://hex.pm/packages/slate)|2.2.5|2026-12-28|Type-safe Gleam wrapper for Erlang DETS (Disk Erlang Term Storage)|2xxx|[![64392](https://img.shields.io/github/stars/tylerbutler/slate)](https://github.com/tylerbutler/slate)
 |9|[mala](https://hex.pm/packages/mala)|1.2.0|2026-04-30|ETS bags, an in-memory table where one key can have multiple values|1xxx|[![41989](https://img.shields.io/github/stars/lpil/mala)](https://github.com/lpil/mala)
 |10|[cell](https://hex.pm/packages/cell)|1.0.0|2025-10-07|Mutable references that can be concurrently accessed, based on ETS tables|1xxx|[![32240](https://img.shields.io/github/stars/lpil/cell)](https://github.com/lpil/cell)
 |11|[dream_ets](https://hex.pm/packages/dream_ets)|3.0.0|2026-11-24|Type-safe ETS (Erlang Term Storage) for Gleam|1xxx|[![34107](https://img.shields.io/github/stars/TrustBound/dream_ets)](https://github.com/TrustBound/dream_ets)

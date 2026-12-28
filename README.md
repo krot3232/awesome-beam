@@ -17,7 +17,7 @@
 |1|[hackney](https://hex.pm/packages/hackney)|4.15.0|2026-12-17|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17691xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)|erlang
 |2|[httpoison](https://hex.pm/packages/httpoison)|3.0.1|2026-11-12|Yet Another HTTP client for Elixir powered by hackney|13499xxxx|[![39775](https://img.shields.io/github/stars/edgurgel/httpoison)](https://github.com/edgurgel/httpoison)|elixir
 |3|[tesla](https://hex.pm/packages/tesla)|1.23.0|2026-11-08|HTTP client library, with support for middleware and multiple adapters.|7703xxxx|[![65658](https://img.shields.io/github/stars/elixir-tesla/tesla)](https://github.com/elixir-tesla/tesla)|elixir
-|4|[mint](https://hex.pm/packages/mint)|1.12.1|2026-12-14|Small and composable HTTP client.|7479xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)|elixir
+|4|[mint](https://hex.pm/packages/mint)|1.12.2|2026-12-28|Small and composable HTTP client.|7479xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)|elixir
 |5|[ibrowse](https://hex.pm/packages/ibrowse)|4.5.0|2026-05-01|Erlang HTTP client application|5626xxxx|[![39902](https://img.shields.io/github/stars/cmullaparthi/ibrowse)](https://github.com/cmullaparthi/ibrowse)|erlang
 |6|[grpc_gun](https://hex.pm/packages/grpc_gun)|2.0.1|2022-07-27|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|5583xxxx|[![39191](https://img.shields.io/github/stars/elixir-grpc/gun)](https://github.com/elixir-grpc/gun)|erlang
 |7|[gleam_httpc](https://hex.pm/packages/gleam_httpc)|5.1.0|2026-12-06|Gleam bindings to Erlang&#039;s built in HTTP client, httpc|41xxxx|[![38378](https://img.shields.io/github/stars/gleam-lang/httpc)](https://github.com/gleam-lang/httpc)|gleam
@@ -80,7 +80,7 @@
 |4|[grpc_core](https://hex.pm/packages/grpc_core)|1.2.0|2026-12-26|Core gRPC types, codecs, and utilities for Elixir|50xxxx||elixir
 |5|[skir_client](https://hex.pm/packages/skir_client)|1.0.14|2026-12-12|Gleam runtime for Skir — schema language, JSON &amp; binary serialization, tagged unions, and HTTP RPCs as an alternative to Protocol Buffers and gRPC across 20 languages.|2xxx|[![64349](https://img.shields.io/github/stars/gepheum/skir)](https://github.com/gepheum/skir)|gleam
 |6|[grpc_update](https://hex.pm/packages/grpc_update)|2.0.0|2022-06-22|The Elixir implementation of gRPC|8xx||erlang
-|7|[roadrunner_grpc_protobuf](https://hex.pm/packages/roadrunner_grpc_protobuf)|0.1.0-rc.5|2026-12-28|Protocol Buffers for Roadrunner&#039;s gRPC, with gpb.|5xx|[![11095284](https://img.shields.io/github/stars/arizona-framework/roadrunner_grpc_protobuf)](https://github.com/arizona-framework/roadrunner_grpc_protobuf)|erlang
+|7|[roadrunner_grpc_protobuf](https://hex.pm/packages/roadrunner_grpc_protobuf)|0.1.0|2026-12-28|Protocol Buffers for Roadrunner&#039;s gRPC, with gpb.|5xx|[![11095284](https://img.shields.io/github/stars/arizona-framework/roadrunner_grpc_protobuf)](https://github.com/arizona-framework/roadrunner_grpc_protobuf)|erlang
 ## DNS
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
@@ -132,7 +132,7 @@
 ## Redis
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[redix](https://hex.pm/packages/redix)|1.10.0|2026-10-22|Fast, pipelined, resilient Redis driver for Elixir.|4718xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)|elixir
+|1|[redix](https://hex.pm/packages/redix)|1.11.0|2026-12-28|Fast, pipelined, resilient Redis driver for Elixir.|4718xxxx|[![63035](https://img.shields.io/github/stars/whatyouhide/redix)](https://github.com/whatyouhide/redix)|elixir
 |2|[hammer_backend_redis](https://hex.pm/packages/hammer_backend_redis)|7.4.0|2026-12-01|Redis backend for Hammer rate-limiter|2351xxxx|[![39330](https://img.shields.io/github/stars/ExHammer/hammer-backend-redis)](https://github.com/ExHammer/hammer-backend-redis)|elixir
 |3|[eredis](https://hex.pm/packages/eredis)|1.7.1|2023-07-11|Non-blocking Redis client with focus on performance and robustness.|1637xxxx|[![35170](https://img.shields.io/github/stars/Nordix/eredis)](https://github.com/Nordix/eredis)|erlang
 |4|[phoenix_pubsub_redis](https://hex.pm/packages/phoenix_pubsub_redis)|3.1.1|2026-04-14|The Redis PubSub adapter for the Phoenix framework|367xxxx|[![44914](https://img.shields.io/github/stars/phoenixframework/phoenix_pubsub_redis)](https://github.com/phoenixframework/phoenix_pubsub_redis)|elixir
@@ -214,7 +214,7 @@
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
 |1|[rebar3_gpb_plugin](https://hex.pm/packages/rebar3_gpb_plugin)|3.0.2|2026-12-21|A rebar3 gpb plugin for compiling .proto files|421xxxx|[![46371](https://img.shields.io/github/stars/lrascao/rebar3_gpb_plugin)](https://github.com/lrascao/rebar3_gpb_plugin)|erlang
-|2|[protox](https://hex.pm/packages/protox)|2.1.0|2026-09-19|A fast, easy to use and 100% conformant Elixir library for Google Protocol Buffers (aka protobuf)|209xxxx|[![45791](https://img.shields.io/github/stars/ahamez/protox)](https://github.com/ahamez/protox)|elixir
+|2|[protox](https://hex.pm/packages/protox)|2.2.0|2026-12-28|A fast, easy to use and 100% conformant Elixir library for Google Protocol Buffers (aka protobuf)|209xxxx|[![45791](https://img.shields.io/github/stars/ahamez/protox)](https://github.com/ahamez/protox)|elixir
 |3|[protobuffs](https://hex.pm/packages/protobuffs)|0.8.4|2016-07-25|An implementation of Google&#039;s Protocol Buffers for Erlang, based on ngerakines/erlang_protobuffs.|72xxxx|[![45777](https://img.shields.io/github/stars/basho/erlang_protobuffs)](https://github.com/basho/erlang_protobuffs)|erlang
 |4|[riak_pb](https://hex.pm/packages/riak_pb)|2.3.2|2017-03-02|Riak Protocol Buffers Messages|62xxxx|[![63347](https://img.shields.io/github/stars/basho/riak_pb)](https://github.com/basho/riak_pb)|erlang
 |5|[astarte_rpc](https://hex.pm/packages/astarte_rpc)|1.2.2|2026-04-24|Astarte platform shared Protocol Buffers .proto files and Elixir AMQP client code.This component is one of the core components and basically is required to allow communication between different Astarte blocks.|15xxxx|[![7692](https://img.shields.io/github/stars/astarte-platform/astarte_rpc)](https://github.com/astarte-platform/astarte_rpc)|elixir
@@ -410,7 +410,7 @@
 |3|[langchain](https://hex.pm/packages/langchain)|0.18.0|2026-12-22|Elixir implementation of a LangChain style framework that lets Elixir projects integrate with and leverage LLMs.|121xxxx|[![41090](https://img.shields.io/github/stars/brainlid/langchain)](https://github.com/brainlid/langchain)|elixir
 |4|[req_llm](https://hex.pm/packages/req_llm)|1.33.0|2026-12-17|Composable Elixir library for LLM interactions built on Req &amp; Finch|121xxxx|[![63208](https://img.shields.io/github/stars/agentjido/req_llm)](https://github.com/agentjido/req_llm)|elixir
 |5|[nakai](https://hex.pm/packages/nakai)|1.1.2|2025-06-22|HTML generation for Gleam, on the server or anywhere else|2xxxx|[![43167](https://img.shields.io/github/stars/aslilac/nakai)](https://github.com/aslilac/nakai)|gleam
-|6|[fabric](https://hex.pm/packages/fabric)|0.12.1|2026-12-21|A bounded, typed LLM agent runtime for Gleam: typed tools, an explicit policy gate, a pure controller, and a thin OTP runner with cancellation.|6xxx|[![9714175](https://img.shields.io/github/stars/gleam-dream/fabric)](https://github.com/gleam-dream/fabric)|gleam
+|6|[fabric](https://hex.pm/packages/fabric)|0.13.0|2026-12-28|A bounded, typed LLM agent runtime for Gleam: typed tools, an explicit policy gate, a pure controller, and a thin OTP runner with cancellation.|6xxx|[![9714175](https://img.shields.io/github/stars/gleam-dream/fabric)](https://github.com/gleam-dream/fabric)|gleam
 |7|[assemblyai](https://hex.pm/packages/assemblyai)|1.0.0|2026-02-25|API client for assembly.ai API.|4xxx|[![7663](https://img.shields.io/github/stars/iindyverse/assemblyai)](https://github.com/iindyverse/assemblyai)|gleam
 |8|[praxo_core_erlang](https://hex.pm/packages/praxo_core_erlang)|0.24.0|2026-12-26|PRAXO-CORE (praxocore): embeddable native Erlang AI agent framework with tool calling, policy hooks, approvals, checkpoints, and events|2xxx|[![9907261](https://img.shields.io/github/stars/axisvela/praxo-core)](https://github.com/axisvela/praxo-core)|erlang
 |9|[erlangchain](https://hex.pm/packages/erlangchain)|4.2.4|2026-10-03|Minimal LLM and image-generation client with datasource support|2xxx|[![3700011](https://img.shields.io/github/stars/abhavk/erlangchain)](https://github.com/abhavk/erlangchain)|erlang

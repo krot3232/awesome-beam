@@ -158,7 +158,7 @@
 |116|[bunyan_core](https://hex.pm/packages/bunyan_core)|0.5.3|2018-07-18|The Bunyan distributed and pluggable logging system|4xxx|
 |117|[logger_datadog_backend](https://hex.pm/packages/logger_datadog_backend)|0.1.1|2017-02-10|a datadog backend for ExLogger|4xxx|[![41641](https://img.shields.io/github/stars/matteosister/logger_datadog_backend)](https://github.com/matteosister/logger_datadog_backend)
 |118|[log_tamer](https://hex.pm/packages/log_tamer)|0.5.0|2018-10-30|Capture, flush and resume logging in the Elixir mix console.|4xxx|[![41722](https://img.shields.io/github/stars/facto/log_tamer)](https://github.com/facto/log_tamer)
-|119|[phoenix_kit_legal](https://hex.pm/packages/phoenix_kit_legal)|0.8.0|2026-11-29|Legal compliance module for PhoenixKit — GDPR/CCPA legal pages, cookie consent, consent logging|3xxx|[![44850](https://img.shields.io/github/stars/BeamLabEU/phoenix_kit_legal)](https://github.com/BeamLabEU/phoenix_kit_legal)
+|119|[phoenix_kit_legal](https://hex.pm/packages/phoenix_kit_legal)|0.9.0|2026-12-28|Legal compliance module for PhoenixKit — GDPR/CCPA legal pages, cookie consent, consent logging|3xxx|[![44850](https://img.shields.io/github/stars/BeamLabEU/phoenix_kit_legal)](https://github.com/BeamLabEU/phoenix_kit_legal)
 |120|[ex_slack_logger](https://hex.pm/packages/ex_slack_logger)|0.1.1|2019-10-12|Logger backend module for Slack.|3xxx|[![36853](https://img.shields.io/github/stars/h3poteto/ex_slack_logger)](https://github.com/h3poteto/ex_slack_logger)
 |121|[logger_handler_kit](https://hex.pm/packages/logger_handler_kit)|0.4.0|2025-08-16|Your guide to Elixir logger handlers|3xxx|[![41652](https://img.shields.io/github/stars/martosaur/logger_handler_kit)](https://github.com/martosaur/logger_handler_kit)
 |122|[structured_logger](https://hex.pm/packages/structured_logger)|0.0.1|2023-05-24|Logger formatter focused on structured logs|3xxx|[![65128](https://img.shields.io/github/stars/bamorim/structured_logger)](https://github.com/bamorim/structured_logger)
@@ -276,5 +276,5 @@
 |14|[gbr_disk_log](https://hex.pm/packages/gbr_disk_log)|1.1.2|2026-12-10|GBR: Gleam wrapper Erlang disk_log|6xx|[![37944](https://img.shields.io/github/stars/gleam-br/gbr_disk_log)](https://github.com/gleam-br/gbr_disk_log)
 |15|[glimpse_log](https://hex.pm/packages/glimpse_log)|0.2.0|2024-09-28|A minimal logger for gleam on Erlang or Javascript.|6xx|
 |16|[the_stars](https://hex.pm/packages/the_stars)|2.0.0|2026-03-08|A terminal styling and logging framework based off the Golang Charm Lipgloss framework.|5xx|[![65794](https://img.shields.io/github/stars/Genekkion/the_stars)](https://github.com/Genekkion/the_stars)
-|17|[wolf](https://hex.pm/packages/wolf)|1.0.0|2024-06-25|An user friendly logger|4xx|
-|18|[gclog](https://hex.pm/packages/gclog)|0.0.1|2024-12-05|A simple Google Cloud Platform compliant logging library for Gleam!|4xx|[![37955](https://img.shields.io/github/stars/sam-kenney/gclog)](https://github.com/sam-kenney/gclog)
+|17|[gclog](https://hex.pm/packages/gclog)|0.0.1|2024-12-05|A simple Google Cloud Platform compliant logging library for Gleam!|4xx|[![37955](https://img.shields.io/github/stars/sam-kenney/gclog)](https://github.com/sam-kenney/gclog)
+|18|[wolf](https://hex.pm/packages/wolf)|1.0.0|2024-06-25|An user friendly logger|4xx|
