@@ -1,8 +1,8 @@
 # Rabar3 plugin
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[rebar3_hex](https://hex.pm/packages/rebar3_hex)|7.5.1|2026-12-17|Hex.pm plugin for rebar3|5499xxxx|[![46376](https://img.shields.io/github/stars/erlef/rebar3_hex)](https://github.com/erlef/rebar3_hex)
-|2|[rebar3_ex_doc](https://hex.pm/packages/rebar3_ex_doc)|0.3.0|2026-05-27|rebar3 plugin for generating docs with ex_doc|1077xxxx|[![46363](https://img.shields.io/github/stars/starbelly/rebar3_ex_doc)](https://github.com/starbelly/rebar3_ex_doc)
+|1|[rebar3_hex](https://hex.pm/packages/rebar3_hex)|7.5.1|2026-12-17|Hex.pm plugin for rebar3|5501xxxx|[![46376](https://img.shields.io/github/stars/erlef/rebar3_hex)](https://github.com/erlef/rebar3_hex)
+|2|[rebar3_ex_doc](https://hex.pm/packages/rebar3_ex_doc)|0.3.0|2026-05-27|rebar3 plugin for generating docs with ex_doc|1079xxxx|[![46363](https://img.shields.io/github/stars/starbelly/rebar3_ex_doc)](https://github.com/starbelly/rebar3_ex_doc)
 |3|[rebar3_lint](https://hex.pm/packages/rebar3_lint)|6.0.1|2026-12-16|Erlang linter - rebar3 plugin|804xxxx|[![46386](https://img.shields.io/github/stars/project-fifo/rebar3_lint)](https://github.com/project-fifo/rebar3_lint)
 |4|[erlfmt](https://hex.pm/packages/erlfmt)|1.9.0|2026-11-18|erlfmt is an opinionated Erlang code formatter|695xxxx|[![35254](https://img.shields.io/github/stars/WhatsApp/erlfmt)](https://github.com/WhatsApp/erlfmt)
 |5|[rebar3_gpb_plugin](https://hex.pm/packages/rebar3_gpb_plugin)|3.0.2|2026-12-21|A rebar3 gpb plugin for compiling .proto files|421xxxx|[![46371](https://img.shields.io/github/stars/lrascao/rebar3_gpb_plugin)](https://github.com/lrascao/rebar3_gpb_plugin)
@@ -49,7 +49,7 @@
 |46|[rebar3_nine](https://hex.pm/packages/rebar3_nine)|0.1.0|2025-07-20|A rebar plugin for compiling nine routers.|6xx|
 |47|[rebar3_egrpc_plugin](https://hex.pm/packages/rebar3_egrpc_plugin)|0.1.0|2025-12-10|Rebar3 plugin to generate grpc client codes for egrpc|2xx|[![46351](https://img.shields.io/github/stars/belltoy/rebar3_egrpc_plugin)](https://github.com/belltoy/rebar3_egrpc_plugin)
 |48|[rebar3_erlembic](https://hex.pm/packages/rebar3_erlembic)|0.1.0|2025-01-12|A database migrations tool for Erlang|2xx|[![46358](https://img.shields.io/github/stars/mochams/rebar3_erlembic)](https://github.com/mochams/rebar3_erlembic)
-|49|[provider_asn1](https://hex.pm/packages/provider_asn1)|0.4.1|2024-11-18|Compile ASN.1 with Rebar3|384xxxx|[![45798](https://img.shields.io/github/stars/knusbaum/provider_asn1)](https://github.com/knusbaum/provider_asn1)
+|49|[provider_asn1](https://hex.pm/packages/provider_asn1)|0.4.1|2024-11-18|Compile ASN.1 with Rebar3|385xxxx|[![45798](https://img.shields.io/github/stars/knusbaum/provider_asn1)](https://github.com/knusbaum/provider_asn1)
 |50|[rebar3_auto](https://hex.pm/packages/rebar3_auto)|0.6.0|2024-11-26|Rebar3 plugin for auto compiling on changes|132xxxx|[![46318](https://img.shields.io/github/stars/tsloughter/rebar3_auto)](https://github.com/tsloughter/rebar3_auto)
 |51|[rebar3_bench](https://hex.pm/packages/rebar3_bench)|0.3.0|2024-10-14|Rebar3 microbenchmark plugin|92xxxx|[![46322](https://img.shields.io/github/stars/seriyps/rebar3_bench)](https://github.com/seriyps/rebar3_bench)
 |52|[rebar3_codecov](https://hex.pm/packages/rebar3_codecov)|0.7.0|2024-07-30|Rebar3 plugin converting .coverdata files to codecov compatible JSON|72xxxx|[![46331](https://img.shields.io/github/stars/esl/rebar3_codecov)](https://github.com/esl/rebar3_codecov)
@@ -136,13 +136,13 @@
 |133|[rebar3_idl_compiler](https://hex.pm/packages/rebar3_idl_compiler)|0.5.0|2016-10-20|Rebar3 IDL Compiler|1xxx|[![46378](https://img.shields.io/github/stars/sebastiw/rebar3_idl_compiler)](https://github.com/sebastiw/rebar3_idl_compiler)
 |134|[rebar3_lfe_version](https://hex.pm/packages/rebar3_lfe_version)|0.5.0-rc2|2016-10-25|The LFE rebar3 version plugin|1xxx|[![46385](https://img.shields.io/github/stars/lfe-rebar3/version)](https://github.com/lfe-rebar3/version)
 |135|[rebar3_elixirc](https://hex.pm/packages/rebar3_elixirc)|0.1.0|2016-02-07|A rebar plugin|1xxx|[![46353](https://img.shields.io/github/stars/tsloughter/rebar3_elixirc)](https://github.com/tsloughter/rebar3_elixirc)
-|136|[rebar_prv_mlfe](https://hex.pm/packages/rebar_prv_mlfe)|0.3.0|2016-11-10|A rebar plugin|9xx|[![46432](https://img.shields.io/github/stars/tsloughter/rebar_prv_mlfe)](https://github.com/tsloughter/rebar_prv_mlfe)
+|136|[rebar_prv_mlfe](https://hex.pm/packages/rebar_prv_mlfe)|0.3.0|2016-11-10|A rebar plugin|1xxx|[![46432](https://img.shields.io/github/stars/tsloughter/rebar_prv_mlfe)](https://github.com/tsloughter/rebar_prv_mlfe)
 |137|[rebar3_lfe_clean](https://hex.pm/packages/rebar3_lfe_clean)|0.4.0-rc2|2016-10-30|The LFE rebar3 clean plugin|9xx|
 |138|[rebar3_jorel](https://hex.pm/packages/rebar3_jorel)|0.0.1|2016-11-09|jorel plugin for rebar3|7xx|[![46379](https://img.shields.io/github/stars/emedia-project/rebar3_jorel)](https://github.com/emedia-project/rebar3_jorel)
 |139|[rebar3_shellrpc](https://hex.pm/packages/rebar3_shellrpc)|0.1.0|2016-04-04|A plugin to send commands to a running rebar3 shell|7xx|[![46409](https://img.shields.io/github/stars/ferd/rebar3_shellrpc)](https://github.com/ferd/rebar3_shellrpc)
 |140|[rebar3_auto_applications](https://hex.pm/packages/rebar3_auto_applications)|1.0.0|2016-04-08|Provider for automatically solving dependent|7xx|[![46319](https://img.shields.io/github/stars/soranoba/rebar3_auto_applications)](https://github.com/soranoba/rebar3_auto_applications)
 |141|[rs_compile](https://hex.pm/packages/rs_compile)|0.1.0|2016-12-10|A rebar plugin to &#039;cargo build&#039; rust source|6xx|
-|142|[rebar3_neotoma_plugin](https://hex.pm/packages/rebar3_neotoma_plugin)|0.2.0|2015-11-18|Neotoma rebar plugin|788xxxx|[![46390](https://img.shields.io/github/stars/zamotivator/rebar3_neotoma_plugin)](https://github.com/zamotivator/rebar3_neotoma_plugin)
+|142|[rebar3_neotoma_plugin](https://hex.pm/packages/rebar3_neotoma_plugin)|0.2.0|2015-11-18|Neotoma rebar plugin|789xxxx|[![46390](https://img.shields.io/github/stars/zamotivator/rebar3_neotoma_plugin)](https://github.com/zamotivator/rebar3_neotoma_plugin)
 |143|[rebar3_asn1_compiler](https://hex.pm/packages/rebar3_asn1_compiler)|1.0.0|2015-11-10|Compile ASN.1 modules with Rebar3|1xxxx|[![46316](https://img.shields.io/github/stars/pyykkis/rebar3_asn1_compiler)](https://github.com/pyykkis/rebar3_asn1_compiler)
 |144|[rebar3_abnfc_plugin](https://hex.pm/packages/rebar3_abnfc_plugin)|0.1.0|2015-09-03|A rebar plugin for abnfc|1xxxx|[![46312](https://img.shields.io/github/stars/surik/rebar3_abnfc_plugin)](https://github.com/surik/rebar3_abnfc_plugin)
 |145|[rebar3_protobuffs](https://hex.pm/packages/rebar3_protobuffs)|0.2.0|2015-12-05|A rebar plugin|3xxx|[![46398](https://img.shields.io/github/stars/benoitc/rebar3_protobuffs)](https://github.com/benoitc/rebar3_protobuffs)

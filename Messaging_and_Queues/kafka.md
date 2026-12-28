@@ -51,10 +51,10 @@
 |37|[kolt](https://hex.pm/packages/kolt)|0.1.0|2019-06-13|Kolt: A Kafka Offset Lag Tracker|4xx|[![40948](https://img.shields.io/github/stars/moskyb/kolt)](https://github.com/moskyb/kolt)
 |38|[kafka_event_serializer](https://hex.pm/packages/kafka_event_serializer)|1.0.0|2018-11-04|Encode and decode events from Kafka|4xx|[![40666](https://img.shields.io/github/stars/quiqupltd/event_serializer)](https://github.com/quiqupltd/event_serializer)
 |39|[altworx_acceptor_toolbox](https://hex.pm/packages/altworx_acceptor_toolbox)|1.0.0|2026-12-18|Acceptor Toolbox holds the infrastructure code Altworx acceptors have incommon, starting with sending messages to Kafka.|4xx|
-|40|[pulsarix](https://hex.pm/packages/pulsarix)|1.0.0|2025-10-30|A lightweight Kafka wrapper built on top of Brod,providing simple producer abstractions for Elixirapplications.|3xx|[![45853](https://img.shields.io/github/stars/GBMayombe/pulsarix)](https://github.com/GBMayombe/pulsarix)
-|41|[outboxer](https://hex.pm/packages/outboxer)|0.1.0|2026-11-14|Transactional outbox for Ecto (Postgres and SQLite) with ordered groups and pluggable relays for Kafka, SQS and Oban.|1xx|[![10579771](https://img.shields.io/github/stars/epinault/outboxer)](https://github.com/epinault/outboxer)
-|42|[grada](https://hex.pm/packages/grada)|0.2.3|2026-12-08|A simple and fast pure-Elixir Kafka client|1xx|[![11698895](https://img.shields.io/github/stars/netkubes/grada)](https://github.com/netkubes/grada)
-|43|[caliper](https://hex.pm/packages/caliper)|0.7.1|2026-12-27|Fast, declarative telemetry metrics for the BEAM. One storage, many sinks: Prometheus, OTLP, StatsD, Kafka, Google Cloud Pub/Sub.|6x|[![12700307](https://img.shields.io/github/stars/nyo16/caliper)](https://github.com/nyo16/caliper)
+|40|[pulsarix](https://hex.pm/packages/pulsarix)|1.0.0|2025-10-30|A lightweight Kafka wrapper built on top of Brod,providing simple producer abstractions for Elixirapplications.|4xx|[![45853](https://img.shields.io/github/stars/GBMayombe/pulsarix)](https://github.com/GBMayombe/pulsarix)
+|41|[caliper](https://hex.pm/packages/caliper)|0.7.1|2026-12-27|Fast, declarative telemetry metrics for the BEAM. One storage, many sinks: Prometheus, OTLP, StatsD, Kafka, Google Cloud Pub/Sub.|3xx|[![12700307](https://img.shields.io/github/stars/nyo16/caliper)](https://github.com/nyo16/caliper)
+|42|[outboxer](https://hex.pm/packages/outboxer)|0.1.0|2026-11-14|Transactional outbox for Ecto (Postgres and SQLite) with ordered groups and pluggable relays for Kafka, SQS and Oban.|1xx|[![10579771](https://img.shields.io/github/stars/epinault/outboxer)](https://github.com/epinault/outboxer)
+|43|[grada](https://hex.pm/packages/grada)|0.2.3|2026-12-08|A simple and fast pure-Elixir Kafka client|1xx|[![11698895](https://img.shields.io/github/stars/netkubes/grada)](https://github.com/netkubes/grada)
 # Gleam Kafka
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
