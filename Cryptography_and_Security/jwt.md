@@ -8,7 +8,7 @@
 # Elixir JWT
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[joken](https://hex.pm/packages/joken)|2.8.0|2026-11-13|JWT (JSON Web Token) library for Elixir.|6112xxxx|[![40470](https://img.shields.io/github/stars/joken-elixir/joken)](https://github.com/joken-elixir/joken)
+|1|[joken](https://hex.pm/packages/joken)|2.8.0|2026-11-13|JWT (JSON Web Token) library for Elixir.|6116xxxx|[![40470](https://img.shields.io/github/stars/joken-elixir/joken)](https://github.com/joken-elixir/joken)
 |2|[json_web_token](https://hex.pm/packages/json_web_token)|0.2.10|2019-06-28|Elixir implementation of the JSON Web Token (JWT), RFC 7519|161xxxx|[![40586](https://img.shields.io/github/stars/garyf/json_web_token_ex)](https://github.com/garyf/json_web_token_ex)
 |3|[yajwt](https://hex.pm/packages/yajwt)|2.1.0|2026-12-27|Yet another JWT lib|39xxxx|[![67471](https://img.shields.io/github/stars/princemaple/elixir-jwt)](https://github.com/princemaple/elixir-jwt)
 |4|[jwt_claims](https://hex.pm/packages/jwt_claims)|0.0.4|2019-06-28|Elixir implementation of JWT registered claims, RFC 7519|8xxxx|[![40637](https://img.shields.io/github/stars/garyf/jwt_claims_ex)](https://github.com/garyf/jwt_claims_ex)
@@ -45,13 +45,13 @@
 |35|[identity_jwt](https://hex.pm/packages/identity_jwt)|0.0.1|2020-01-01|Provide JWT for Identity|2xx|[![39939](https://img.shields.io/github/stars/abiwinanda/identity_jwt)](https://github.com/abiwinanda/identity_jwt)
 |36|[hibana_plugins](https://hex.pm/packages/hibana_plugins)|0.1.0|2026-03-24|35 built-in plugins for the Hibana web framework: JWT, OAuth, CORS, rate limiting, GraphQL, admin dashboard, i18n, and more.|2xx|[![39560](https://img.shields.io/github/stars/greentornado/hibana)](https://github.com/greentornado/hibana)
 |37|[setmy_info_boot](https://hex.pm/packages/setmy_info_boot)|1.10.0|2026-12-15|Spring Boot style service starter on Plug: profiled YAML configuration, JWT authentication with roles and tenant, and an Ecto repository for PostgreSQL or SQLite with migrations under their own credentials.|1xx|[![12075790](https://img.shields.io/github/stars/setmy-info/setmy.info-elixir)](https://github.com/setmy-info/setmy.info-elixir)
-|38|[setmy_info_jwt](https://hex.pm/packages/setmy_info_jwt)|1.10.0|2026-12-15|JWT models (RFC 7519): token structs for the standard and extended claims, named signing services (HS, RS, ES 256/384/512, EdDSA), encoding and verified parsing. The Elixir row of java-jwt-models.|9x|[![12075795](https://img.shields.io/github/stars/setmy-info/setmy.info-elixir)](https://github.com/setmy-info/setmy.info-elixir)
+|38|[setmy_info_jwt](https://hex.pm/packages/setmy_info_jwt)|1.10.0|2026-12-15|JWT models (RFC 7519): token structs for the standard and extended claims, named signing services (HS, RS, ES 256/384/512, EdDSA), encoding and verified parsing. The Elixir row of java-jwt-models.|1xx|[![12075795](https://img.shields.io/github/stars/setmy-info/setmy.info-elixir)](https://github.com/setmy-info/setmy.info-elixir)
 # Gleam JWT
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
 |1|[gose](https://hex.pm/packages/gose)|2.2.0|2026-09-21|Gleam implementation of JOSE (JWS, JWE, JWK, JWT) and COSE (COSE_Sign, COSE_Encrypt, COSE_Mac0, CWT) standards|2xxxx|[![39023](https://img.shields.io/github/stars/jtdowney/gose)](https://github.com/jtdowney/gose)
 |2|[ywt_webcrypto](https://hex.pm/packages/ywt_webcrypto)|2.0.0|2026-05-29|The ywt package for JWT targeting javascript.|1xxxx|
 |3|[gwt](https://hex.pm/packages/gwt)|2.1.2|2025-08-11|A JWT library written in Gleam|1xxxx|[![39287](https://img.shields.io/github/stars/brettkolodny/gwt)](https://github.com/brettkolodny/gwt)
-|4|[hellhound](https://hex.pm/packages/hellhound)|0.6.0|2026-12-28|Typed OIDC / OAuth 2.0, standalone JWT signing and bounded HTTPS credential exchange for Gleam on Erlang/OTP.|4xxx|[![9716560](https://img.shields.io/github/stars/gleam-dream/hellhound)](https://github.com/gleam-dream/hellhound)
+|4|[hellhound](https://hex.pm/packages/hellhound)|0.6.0|2026-12-28|Typed OIDC / OAuth 2.0, standalone JWT signing and bounded HTTPS credential exchange for Gleam on Erlang/OTP.|5xxx|[![9716560](https://img.shields.io/github/stars/gleam-dream/hellhound)](https://github.com/gleam-dream/hellhound)
 |5|[ywt_erlang](https://hex.pm/packages/ywt_erlang)|2.0.0|2026-05-29|The ywt package for JWT targeting erlang.|4xxx|
 |6|[gjwt](https://hex.pm/packages/gjwt)|2.0.1|2026-04-27|A gleam abstraction to interact with erlang_jose for JWT&#039;s|2xxx|[![38307](https://img.shields.io/github/stars/BradBot1/gleam_gjwt)](https://github.com/BradBot1/gleam_gjwt)
