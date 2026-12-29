@@ -1,7 +1,7 @@
 # Erlang HTTP client
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[hackney](https://hex.pm/packages/hackney)|4.15.0|2026-12-17|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17696xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)
+|1|[hackney](https://hex.pm/packages/hackney)|4.15.1|2026-12-29|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17696xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)
 |2|[ibrowse](https://hex.pm/packages/ibrowse)|4.5.0|2026-05-01|Erlang HTTP client application|5626xxxx|[![39902](https://img.shields.io/github/stars/cmullaparthi/ibrowse)](https://github.com/cmullaparthi/ibrowse)
 |3|[grpc_gun](https://hex.pm/packages/grpc_gun)|2.0.1|2022-07-27|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|5583xxxx|[![39191](https://img.shields.io/github/stars/elixir-grpc/gun)](https://github.com/elixir-grpc/gun)
 |4|[gun](https://hex.pm/packages/gun)|2.9.0|2026-12-07|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|1742xxxx|[![39263](https://img.shields.io/github/stars/ninenines/gun)](https://github.com/ninenines/gun)
@@ -165,8 +165,8 @@
 |124|[ws_client](https://hex.pm/packages/ws_client)|0.4.0|2025-02-15|A websocket client that uses websocat.|1xxx|[![67303](https://img.shields.io/github/stars/jan-schreib/ws_client)](https://github.com/jan-schreib/ws_client)
 |125|[hassock](https://hex.pm/packages/hassock)|0.4.1|2026-11-03|Home Assistant WebSocket client for Elixir.|1xxx|[![39401](https://img.shields.io/github/stars/bbangert/hassock)](https://github.com/bbangert/hassock)
 |126|[gdex](https://hex.pm/packages/gdex)|0.1.2|2018-11-23|REST and Websocket client for GDAX Exchange|1xxx|[![37974](https://img.shields.io/github/stars/fracek/gdex)](https://github.com/fracek/gdex)
-|127|[octopus_client_http_finch](https://hex.pm/packages/octopus_client_http_finch)|0.2.1|2023-01-30|Octopus HTTP client based on Finch|1xxx|[![43894](https://img.shields.io/github/stars/antonmi/octopus)](https://github.com/antonmi/octopus)
-|128|[parsex](https://hex.pm/packages/parsex)|0.0.2|2014-09-04|ParsEx is an Elixir HTTP Client for communicating with Parse.com&#039;s Restful API|1xxx|[![44492](https://img.shields.io/github/stars/maarek/ParsEx)](https://github.com/maarek/ParsEx)
+|127|[parsex](https://hex.pm/packages/parsex)|0.0.2|2014-09-04|ParsEx is an Elixir HTTP Client for communicating with Parse.com&#039;s Restful API|1xxx|[![44492](https://img.shields.io/github/stars/maarek/ParsEx)](https://github.com/maarek/ParsEx)
+|128|[octopus_client_http_finch](https://hex.pm/packages/octopus_client_http_finch)|0.2.1|2023-01-30|Octopus HTTP client based on Finch|1xxx|[![43894](https://img.shields.io/github/stars/antonmi/octopus)](https://github.com/antonmi/octopus)
 |129|[routemaster_client](https://hex.pm/packages/routemaster_client)|0.3.0|2018-03-30|Elixir client for the Routemaster event bus server.Supports publishing events, subscribing to topics, receiving and processing events.Also incluses a HTTP client integrated with a builtin cache service.|1xxx|[![63474](https://img.shields.io/github/stars/deliveroo/routemaster-client-ex)](https://github.com/deliveroo/routemaster-client-ex)
 |130|[tulle](https://hex.pm/packages/tulle)|0.7.3|2024-06-06|Process pool based HTTP1/2 and Websocket client|1xxx|[![66237](https://img.shields.io/github/stars/OdielDomanie/tulle)](https://github.com/OdielDomanie/tulle)
 |131|[tube](https://hex.pm/packages/tube)|0.1.1|2016-07-28|WebSocket client library in pure elixir|1xxx|[![66225](https://img.shields.io/github/stars/narrowtux/Tube)](https://github.com/narrowtux/Tube)
@@ -212,8 +212,8 @@
 |171|[agentsea_mcp](https://hex.pm/packages/agentsea_mcp)|0.1.0|2026-06-26|AgentSea MCP: a Model Context Protocol client with stdio and streamable-HTTP transports.|4xx|[![4619739](https://img.shields.io/github/stars/lovekaizen/agentsea-ex)](https://github.com/lovekaizen/agentsea-ex)
 |172|[kubemq](https://hex.pm/packages/kubemq)|1.0.1|2026-05-31|KubeMQ Elixir SDK — Kubernetes-native messaging client for events, commands, queries, and queues via gRPC|4xx|
 |173|[bitrix_ex](https://hex.pm/packages/bitrix_ex)|0.1.0|2024-02-05|HTTP client make using Tesla for integrating with the Bitrix24 API|4xx|
-|174|[etcdv3](https://hex.pm/packages/etcdv3)|3.4.12-beta|2020-08-24|etcd v3 grpc client generated from etcd proto files|4xx|[![35402](https://img.shields.io/github/stars/jeffutter/etcdv3)](https://github.com/jeffutter/etcdv3)
-|175|[log_snag](https://hex.pm/packages/log_snag)|1.0.0|2022-10-29|An HTTP client for the LogSnag API.|4xx|
+|174|[log_snag](https://hex.pm/packages/log_snag)|1.0.0|2022-10-29|An HTTP client for the LogSnag API.|4xx|
+|175|[etcdv3](https://hex.pm/packages/etcdv3)|3.4.12-beta|2020-08-24|etcd v3 grpc client generated from etcd proto files|4xx|[![35402](https://img.shields.io/github/stars/jeffutter/etcdv3)](https://github.com/jeffutter/etcdv3)
 |176|[scratcher_hackney](https://hex.pm/packages/scratcher_hackney)|0.1.0|2020-09-13|Module for using Hackany as Scratcher&#039;s HTTP Client|4xx|[![63799](https://img.shields.io/github/stars/ritou/elixir-scratcher-hackney)](https://github.com/ritou/elixir-scratcher-hackney)
 |177|[harpoon](https://hex.pm/packages/harpoon)|0.1.1|2020-04-01|Harpoon is an http client framework built on top of Tesla that produces clients that are pluggable, behave predictibly, and can easily be mocked.|4xx|
 |178|[tesla_middleware_xmlrpc](https://hex.pm/packages/tesla_middleware_xmlrpc)|0.7.0|2023-03-31|Middleware for Tesla HTTP client library that encodes and decodes XML-RPC|4xx|[![65676](https://img.shields.io/github/stars/cogini/tesla_middleware_xmlrpc)](https://github.com/cogini/tesla_middleware_xmlrpc)

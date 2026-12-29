@@ -1,20 +1,20 @@
 # Erlang Web Framework
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[nova](https://hex.pm/packages/nova)|0.21.12|2026-12-25|Web framework for the BEAM: Erlang, Elixir and LFE|10xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)
+|1|[nova](https://hex.pm/packages/nova)|0.21.14|2026-12-29|Web framework for the BEAM: Erlang, Elixir and LFE|10xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)
 |2|[nitro](https://hex.pm/packages/nitro)|11.4.16|2026-05-18|NITRO Nitrogen Web Framework|6xxxx|[![43586](https://img.shields.io/github/stars/synrc/nitro)](https://github.com/synrc/nitro)
-|3|[livery](https://hex.pm/packages/livery)|0.17.2|2026-12-17|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|2xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)
+|3|[livery](https://hex.pm/packages/livery)|0.18.1|2026-12-29|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|2xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)
 |4|[canister](https://hex.pm/packages/canister)|0.1.3|2025-12-29|An Session Management tool for web frameworks - originally built for Nitrogen|6xxx|[![32100](https://img.shields.io/github/stars/nitrogen/canister)](https://github.com/nitrogen/canister)
 |5|[nitrogen_core](https://hex.pm/packages/nitrogen_core)|3.0.0-alpha.15|2026-07-27|Nitrogen Web Framework Core Library|5xxx|[![43588](https://img.shields.io/github/stars/nitrogen/nitrogen_core)](https://github.com/nitrogen/nitrogen_core)
 |6|[lfe_http](https://hex.pm/packages/lfe_http)|1.0.0|2025-10-29|General purpose data, functions, and utilities for use by LFE/Erlang HTTP clients, servers, URL-parsers, web frameworks, etc.|4xxx|[![41254](https://img.shields.io/github/stars/lfe-http/http)](https://github.com/lfe-http/http)
 |7|[nova_resilience](https://hex.pm/packages/nova_resilience)|1.0.8|2026-12-23|Production-grade resilience patterns for Nova web framework|4xxx|[![43728](https://img.shields.io/github/stars/novaframework/nova_resilience)](https://github.com/novaframework/nova_resilience)
-|8|[arizona](https://hex.pm/packages/arizona)|0.5.0|2026-12-28|Real-time web framework for Erlang|3xxx|[![7497](https://img.shields.io/github/stars/arizona-framework/arizona)](https://github.com/arizona-framework/arizona)
+|8|[arizona](https://hex.pm/packages/arizona)|0.5.1|2026-12-29|Real-time web framework for Erlang|3xxx|[![7497](https://img.shields.io/github/stars/arizona-framework/arizona)](https://github.com/arizona-framework/arizona)
 |9|[opentelemetry_nova](https://hex.pm/packages/opentelemetry_nova)|0.5.1|2026-11-08|OpenTelemetry instrumentation for the Nova web framework|1xxx|[![44169](https://img.shields.io/github/stars/novaframework/opentelemetry_nova)](https://github.com/novaframework/opentelemetry_nova)
 |10|[webpage](https://hex.pm/packages/webpage)|1.0.0|2016-09-02|Yet another web framework for Erlang|6xx|[![67116](https://img.shields.io/github/stars/cthulhuology/webpage)](https://github.com/cthulhuology/webpage)
 |11|[nova_test](https://hex.pm/packages/nova_test)|0.3.0|2026-11-06|Testing helpers for the Nova web framework|5xx|[![43729](https://img.shields.io/github/stars/novaframework/nova_test)](https://github.com/novaframework/nova_test)
 |12|[hotspur](https://hex.pm/packages/hotspur)|0.3.0|2026-12-20|A web framework for Pooka on Whiplash|4xx|[![11818184](https://img.shields.io/github/stars/thehotspur/hotspur)](https://github.com/thehotspur/hotspur)
 |13|[lfe_dragon](https://hex.pm/packages/lfe_dragon)|0.0.0|2024-02-10|The LFE Dragon Web Framework|3xx|[![41253](https://img.shields.io/github/stars/lfe-dragon/dragon)](https://github.com/lfe-dragon/dragon)
-|14|[arizona_nova](https://hex.pm/packages/arizona_nova)|0.2.0|2026-12-28|Arizona on the Nova web framework|3xx|[![9661356](https://img.shields.io/github/stars/arizona-framework/arizona_nova)](https://github.com/arizona-framework/arizona_nova)
+|14|[arizona_nova](https://hex.pm/packages/arizona_nova)|0.2.1|2026-12-29|Arizona on the Nova web framework|3xx|[![9661356](https://img.shields.io/github/stars/arizona-framework/arizona_nova)](https://github.com/arizona-framework/arizona_nova)
 |15|[dragon_pubsub](https://hex.pm/packages/dragon_pubsub)|0.0.0|2024-02-10|A pubsub definition for the LFE Dragon web framework|2xx|[![34098](https://img.shields.io/github/stars/lfe-dragon/dragon-pubsub)](https://github.com/lfe-dragon/dragon-pubsub)
 # Elixir Web Framework
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
@@ -27,7 +27,7 @@
 |6|[crawly](https://hex.pm/packages/crawly)|0.19.0|2026-12-07|High-level web crawling &amp; scraping framework for Elixir.|5xxxx|[![33171](https://img.shields.io/github/stars/elixir-crawly/crawly)](https://github.com/elixir-crawly/crawly)
 |7|[n2o](https://hex.pm/packages/n2o)|13.4.15|2026-04-14|N2O MQTT TCP WebSocket|4xxxx|[![43160](https://img.shields.io/github/stars/synrc/n2o)](https://github.com/synrc/n2o)
 |8|[riverside](https://hex.pm/packages/riverside)|2.2.1|2021-12-11|A plain WebSocket server framework.|3xxxx|[![63384](https://img.shields.io/github/stars/lyokato/riverside)](https://github.com/lyokato/riverside)
-|9|[gamend_web](https://hex.pm/packages/gamend_web)|1.1.1668|2026-12-28|Web interface for Gamend, built with Phoenix Framework. Provides APIs, authentication, real-time features, and payments.|2xxxx|[![7934448](https://img.shields.io/github/stars/appsinacup/gamend)](https://github.com/appsinacup/gamend)
+|9|[gamend_web](https://hex.pm/packages/gamend_web)|1.1.1682|2026-12-29|Web interface for Gamend, built with Phoenix Framework. Provides APIs, authentication, real-time features, and payments.|2xxxx|[![7934448](https://img.shields.io/github/stars/appsinacup/gamend)](https://github.com/appsinacup/gamend)
 |10|[hologram](https://hex.pm/packages/hologram)|0.13.5|2026-12-27|Full stack isomorphic Elixir web framework that can be used on top of Phoenix.|2xxxx|[![39642](https://img.shields.io/github/stars/bartblast/hologram)](https://github.com/bartblast/hologram)
 |11|[argo](https://hex.pm/packages/argo)|1.0.1|2019-10-23|A small web framework.|2xxxx|[![7482](https://img.shields.io/github/stars/s-m-i-t-a/argo)](https://github.com/s-m-i-t-a/argo)
 |12|[ash_hooks](https://hex.pm/packages/ash_hooks)|4.4.0|2026-12-26|Webhooks for Ash Framework: verify and deduplicate inbound webhooks from any sender, and sign and deliver outbound webhooks.|2xxxx|[![7132365](https://img.shields.io/github/stars/baselabs/ash_hooks)](https://github.com/baselabs/ash_hooks)
