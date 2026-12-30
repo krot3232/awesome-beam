@@ -1,7 +1,7 @@
 # Erlang HTTP client
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[hackney](https://hex.pm/packages/hackney)|4.15.1|2026-12-29|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17701xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)
+|1|[hackney](https://hex.pm/packages/hackney)|4.15.2|2026-12-30|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17701xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)
 |2|[ibrowse](https://hex.pm/packages/ibrowse)|4.5.0|2026-05-01|Erlang HTTP client application|5626xxxx|[![39902](https://img.shields.io/github/stars/cmullaparthi/ibrowse)](https://github.com/cmullaparthi/ibrowse)
 |3|[grpc_gun](https://hex.pm/packages/grpc_gun)|2.0.1|2022-07-27|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|5583xxxx|[![39191](https://img.shields.io/github/stars/elixir-grpc/gun)](https://github.com/elixir-grpc/gun)
 |4|[gun](https://hex.pm/packages/gun)|2.9.0|2026-12-07|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|1745xxxx|[![39263](https://img.shields.io/github/stars/ninenines/gun)](https://github.com/ninenines/gun)
@@ -182,8 +182,8 @@
 |141|[roku_iap](https://hex.pm/packages/roku_iap)|0.1.1|2017-07-26|An Elixir HTTP client for interacting with the Roku IAP REST API|8xx|[![63433](https://img.shields.io/github/stars/oddnetworks/roku_iap_elixir)](https://github.com/oddnetworks/roku_iap_elixir)
 |142|[vuforex](https://hex.pm/packages/vuforex)|0.1.2|2021-04-28|HTTP Client for Vuforia Web Services.|8xx|
 |143|[httpehaviour](https://hex.pm/packages/httpehaviour)|0.9.0|2015-09-12|Yet Yet Another HTTP client for Elixir powered by hackney|7xx|[![39762](https://img.shields.io/github/stars/edgurgel/httpehaviour)](https://github.com/edgurgel/httpehaviour)
-|144|[tesla_timeout](https://hex.pm/packages/tesla_timeout)|0.1.1|2017-09-20|TeslaTimeout is a middleware for Elixir Tesla HTTP Client|7xx|
-|145|[pathway](https://hex.pm/packages/pathway)|0.1.0|2014-10-28|A HTTP client library for the Trak.io REST API.|7xx|[![44542](https://img.shields.io/github/stars/novabyte/pathway)](https://github.com/novabyte/pathway)
+|144|[pathway](https://hex.pm/packages/pathway)|0.1.0|2014-10-28|A HTTP client library for the Trak.io REST API.|7xx|[![44542](https://img.shields.io/github/stars/novabyte/pathway)](https://github.com/novabyte/pathway)
+|145|[tesla_timeout](https://hex.pm/packages/tesla_timeout)|0.1.1|2017-09-20|TeslaTimeout is a middleware for Elixir Tesla HTTP Client|7xx|
 |146|[torex](https://hex.pm/packages/torex)|0.2.0|2026-01-05|Elixir HTTP client for making requests through the Tor network|7xx|[![66022](https://img.shields.io/github/stars/alexfilatov/torex)](https://github.com/alexfilatov/torex)
 |147|[macula_client_ex](https://hex.pm/packages/macula_client_ex)|0.3.0|2025-11-09|Elixir client for Macula Platform - HTTP/3 Transport (Free, Open Source)|7xx|[![41871](https://img.shields.io/github/stars/macula-io/macula)](https://github.com/macula-io/macula)
 |148|[kantox_consul](https://hex.pm/packages/kantox_consul)|1.2.0|2020-04-01|An Elixir client for Consul&#039;s HTTP API|6xx|[![40702](https://img.shields.io/github/stars/am-kantox/consul-ex)](https://github.com/am-kantox/consul-ex)
@@ -213,8 +213,8 @@
 |172|[kubemq](https://hex.pm/packages/kubemq)|1.0.1|2026-05-31|KubeMQ Elixir SDK — Kubernetes-native messaging client for events, commands, queries, and queues via gRPC|4xx|
 |173|[bitrix_ex](https://hex.pm/packages/bitrix_ex)|0.1.0|2024-02-05|HTTP client make using Tesla for integrating with the Bitrix24 API|4xx|
 |174|[etcdv3](https://hex.pm/packages/etcdv3)|3.4.12-beta|2020-08-24|etcd v3 grpc client generated from etcd proto files|4xx|[![35402](https://img.shields.io/github/stars/jeffutter/etcdv3)](https://github.com/jeffutter/etcdv3)
-|175|[log_snag](https://hex.pm/packages/log_snag)|1.0.0|2022-10-29|An HTTP client for the LogSnag API.|4xx|
-|176|[scratcher_hackney](https://hex.pm/packages/scratcher_hackney)|0.1.0|2020-09-13|Module for using Hackany as Scratcher&#039;s HTTP Client|4xx|[![63799](https://img.shields.io/github/stars/ritou/elixir-scratcher-hackney)](https://github.com/ritou/elixir-scratcher-hackney)
+|175|[scratcher_hackney](https://hex.pm/packages/scratcher_hackney)|0.1.0|2020-09-13|Module for using Hackany as Scratcher&#039;s HTTP Client|4xx|[![63799](https://img.shields.io/github/stars/ritou/elixir-scratcher-hackney)](https://github.com/ritou/elixir-scratcher-hackney)
+|176|[log_snag](https://hex.pm/packages/log_snag)|1.0.0|2022-10-29|An HTTP client for the LogSnag API.|4xx|
 |177|[harpoon](https://hex.pm/packages/harpoon)|0.1.1|2020-04-01|Harpoon is an http client framework built on top of Tesla that produces clients that are pluggable, behave predictibly, and can easily be mocked.|4xx|
 |178|[tesla_middleware_xmlrpc](https://hex.pm/packages/tesla_middleware_xmlrpc)|0.7.0|2023-03-31|Middleware for Tesla HTTP client library that encodes and decodes XML-RPC|4xx|[![65676](https://img.shields.io/github/stars/cogini/tesla_middleware_xmlrpc)](https://github.com/cogini/tesla_middleware_xmlrpc)
 |179|[boing](https://hex.pm/packages/boing)|0.1.0|2025-03-04|Debouncer with HTTP client support.|4xx|
@@ -237,8 +237,8 @@
 |196|[x_api_ex](https://hex.pm/packages/x_api_ex)|1.0.0|2026-03-08|Elixir HTTP client for the X API v2.|2xx|[![67326](https://img.shields.io/github/stars/kacperduras/x_api_ex)](https://github.com/kacperduras/x_api_ex)
 |197|[aisstream](https://hex.pm/packages/aisstream)|0.1.0|2026-10-26|Unofficial client for the AISStream WebSocket API, with compression and automatic reconnection.|2xx|[![9683851](https://img.shields.io/github/stars/GiuseppeSaluto/aisstream_elixir)](https://github.com/GiuseppeSaluto/aisstream_elixir)
 |198|[drink_me_alice](https://hex.pm/packages/drink_me_alice)|0.1.0|2026-10-26|A bounded SurrealDB client for Elixir (qualified against SurrealDB 3.0.5): supervised WebSocket connection, honest transaction outcomes, migrations, graph edges and an Ash data layer.|2xx|[![9710957](https://img.shields.io/github/stars/theKINelectric/drink_me_alice)](https://github.com/theKINelectric/drink_me_alice)
-|199|[fetch](https://hex.pm/packages/fetch)|0.1.0|2026-09-16|A small just-for-fun HTTP/1.1 client written in plain Elixir/OTP.|1xx|[![37378](https://img.shields.io/github/stars/azabroflovski/fetch)](https://github.com/azabroflovski/fetch)
-|200|[lightstreamer](https://hex.pm/packages/lightstreamer)|0.1.0|2026-09-08|Lightstreamer TLCP client (WebSocket) for Elixir|1xx|[![7915915](https://img.shields.io/github/stars/ktec/lightstreamer)](https://github.com/ktec/lightstreamer)
+|199|[lightstreamer](https://hex.pm/packages/lightstreamer)|0.1.0|2026-09-08|Lightstreamer TLCP client (WebSocket) for Elixir|1xx|[![7915915](https://img.shields.io/github/stars/ktec/lightstreamer)](https://github.com/ktec/lightstreamer)
+|200|[fetch](https://hex.pm/packages/fetch)|0.1.0|2026-09-16|A small just-for-fun HTTP/1.1 client written in plain Elixir/OTP.|1xx|[![37378](https://img.shields.io/github/stars/azabroflovski/fetch)](https://github.com/azabroflovski/fetch)
 |201|[lavinmq_ex](https://hex.pm/packages/lavinmq_ex)|0.1.0|2026-09-21|A compact Req-backed Elixir client for the LavinMQ HTTP management API, generated from OpenAPI.|1xx|[![8470425](https://img.shields.io/github/stars/mindreframer/lavinmq_ex)](https://github.com/mindreframer/lavinmq_ex)
 |202|[httpet](https://hex.pm/packages/httpet)|0.1.0|2026-10-31|HTTP client for calls between services inside the Petlove ecosystem|1xx|[![9923856](https://img.shields.io/github/stars/petlove/httpet)](https://github.com/petlove/httpet)
 |203|[teletraff_mcp](https://hex.pm/packages/teletraff_mcp)|1.0.0|2026-12-22|Zero-dependency Elixir client for TeleTraff Remote MCP (Streamable HTTP 2025-11-25, OAuth 2.1, dry_run safety, and flat-rate monthly savings helper).|1xx|[![12454969](https://img.shields.io/github/stars/oxxxymiron4308/teletraff-mcp-client)](https://github.com/oxxxymiron4308/teletraff-mcp-client)

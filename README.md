@@ -10,11 +10,11 @@
 |6|[elli](https://hex.pm/packages/elli)|3.3.0|2020-07-07|Erlang web server for HTTP APIs|48xxxx|[![34924](https://img.shields.io/github/stars/elli-lib/elli)](https://github.com/elli-lib/elli)|erlang
 |7|[rsvp](https://hex.pm/packages/rsvp)|2.0.0|2026-05-04|Send HTTP requests from Lustre applications and server components.|6xxxx|[![63524](https://img.shields.io/github/stars/hayleigh-dot-dev/rsvp)](https://github.com/hayleigh-dot-dev/rsvp)|gleam
 |8|[cowboy_otel](https://hex.pm/packages/cowboy_otel)|0.2.0|2024-10-11|Cowboy stream and middleware for opentelemetry http server spans|2xxxx|[![33108](https://img.shields.io/github/stars/kivra/cowboy-otel)](https://github.com/kivra/cowboy-otel)|erlang
-|9|[ewe](https://hex.pm/packages/ewe)|9.0.0|2026-09-30|🐑 a fluffy HTTP/1 and HTTP/2 web server for Gleam|1xxxx|[![35545](https://img.shields.io/github/stars/vshakitskiy/ewe)](https://github.com/vshakitskiy/ewe)|gleam
+|9|[ewe](https://hex.pm/packages/ewe)|10.0.0|2026-12-30|🐑 a fluffy HTTP/1 and HTTP/2 web server for Gleam|1xxxx|[![35545](https://img.shields.io/github/stars/vshakitskiy/ewe)](https://github.com/vshakitskiy/ewe)|gleam
 ## HTTP client
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[hackney](https://hex.pm/packages/hackney)|4.15.1|2026-12-29|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17701xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)|erlang
+|1|[hackney](https://hex.pm/packages/hackney)|4.15.2|2026-12-30|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17701xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)|erlang
 |2|[httpoison](https://hex.pm/packages/httpoison)|3.0.1|2026-11-12|Yet Another HTTP client for Elixir powered by hackney|13504xxxx|[![39775](https://img.shields.io/github/stars/edgurgel/httpoison)](https://github.com/edgurgel/httpoison)|elixir
 |3|[tesla](https://hex.pm/packages/tesla)|1.23.0|2026-11-08|HTTP client library, with support for middleware and multiple adapters.|7708xxxx|[![65658](https://img.shields.io/github/stars/elixir-tesla/tesla)](https://github.com/elixir-tesla/tesla)|elixir
 |4|[mint](https://hex.pm/packages/mint)|1.12.2|2026-12-28|Small and composable HTTP client.|7507xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)|elixir
@@ -79,7 +79,7 @@
 |3|[grpc_fresha](https://hex.pm/packages/grpc_fresha)|0.6.7|2025-07-28|The Elixir implementation of gRPC|60xxxx|[![39190](https://img.shields.io/github/stars/surgeventures/grpc)](https://github.com/surgeventures/grpc)|elixir
 |4|[grpc_core](https://hex.pm/packages/grpc_core)|1.2.0|2026-12-26|Core gRPC types, codecs, and utilities for Elixir|52xxxx||elixir
 |5|[skir_client](https://hex.pm/packages/skir_client)|1.0.14|2026-12-12|Gleam runtime for Skir — schema language, JSON &amp; binary serialization, tagged unions, and HTTP RPCs as an alternative to Protocol Buffers and gRPC across 20 languages.|2xxx|[![64349](https://img.shields.io/github/stars/gepheum/skir)](https://github.com/gepheum/skir)|gleam
-|6|[roadrunner_grpc_protobuf](https://hex.pm/packages/roadrunner_grpc_protobuf)|0.2.3|2026-12-29|Protocol Buffers for Roadrunner&#039;s gRPC, with gpb.|1xxx|[![11095284](https://img.shields.io/github/stars/arizona-framework/roadrunner_grpc_protobuf)](https://github.com/arizona-framework/roadrunner_grpc_protobuf)|erlang
+|6|[roadrunner_grpc_protobuf](https://hex.pm/packages/roadrunner_grpc_protobuf)|0.2.5|2026-12-30|Protocol Buffers for Roadrunner&#039;s gRPC, with gpb.|1xxx|[![11095284](https://img.shields.io/github/stars/arizona-framework/roadrunner_grpc_protobuf)](https://github.com/arizona-framework/roadrunner_grpc_protobuf)|erlang
 |7|[grpc_update](https://hex.pm/packages/grpc_update)|2.0.0|2022-06-22|The Elixir implementation of gRPC|8xx||erlang
 ## DNS
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
@@ -87,8 +87,8 @@
 |1|[dns_cluster](https://hex.pm/packages/dns_cluster)|0.3.1|2026-10-01|Simple DNS clustering for distributed Elixir nodes|1149xxxx|[![33952](https://img.shields.io/github/stars/phoenixframework/dns_cluster)](https://github.com/phoenixframework/dns_cluster)|elixir
 |2|[dns](https://hex.pm/packages/dns)|2.4.0|2022-06-12|DNS library for Elixir using inet_dns module.|150xxxx|[![33951](https://img.shields.io/github/stars/tungd/elixir-dns)](https://github.com/tungd/elixir-dns)|elixir
 |3|[mdns_lite](https://hex.pm/packages/mdns_lite)|0.9.3|2026-12-16|A simple, no frills mDNS implementation in Elixir|43xxxx|[![42244](https://img.shields.io/github/stars/nerves-networking/mdns_lite)](https://github.com/nerves-networking/mdns_lite)|elixir
-|4|[dns_erlang](https://hex.pm/packages/dns_erlang)|6.1.0|2026-11-27|An Erlang DNS message library that supports most common record types, TSIG authenticated messages, EDNS0 and DNSSEC.|4xxxx|[![33953](https://img.shields.io/github/stars/dnsimple/dns_erlang)](https://github.com/dnsimple/dns_erlang)|erlang
-|5|[erldns](https://hex.pm/packages/erldns)|13.5.4|2026-12-22|Erlang Authoritative DNS Server|1xxxx|[![35235](https://img.shields.io/github/stars/dnsimple/erldns)](https://github.com/dnsimple/erldns)|erlang
+|4|[dns_erlang](https://hex.pm/packages/dns_erlang)|6.1.1|2026-12-30|An Erlang DNS message library that supports most common record types, TSIG authenticated messages, EDNS0 and DNSSEC.|4xxxx|[![33953](https://img.shields.io/github/stars/dnsimple/dns_erlang)](https://github.com/dnsimple/dns_erlang)|erlang
+|5|[erldns](https://hex.pm/packages/erldns)|13.5.5|2026-12-30|Erlang Authoritative DNS Server|1xxxx|[![35235](https://img.shields.io/github/stars/dnsimple/erldns)](https://github.com/dnsimple/erldns)|erlang
 |6|[acme_client](https://hex.pm/packages/acme_client)|2.0.7|2026-12-05|ACME client, supports HTTP-01 and DNS-01 challenges|1xxxx|[![1326](https://img.shields.io/github/stars/emqx/acme-erlang-client)](https://github.com/emqx/acme-erlang-client)|erlang
 |7|[nessie_cluster](https://hex.pm/packages/nessie_cluster)|0.3.0|2025-01-27|A small DNS clustering library for Gleam applications.|1xxx|[![43439](https://img.shields.io/github/stars/ckreiling/nessie_cluster)](https://github.com/ckreiling/nessie_cluster)|gleam
 |8|[nessie](https://hex.pm/packages/nessie)|0.1.0|2024-04-07|Gleam bindings for Erlang&#039;s built-in DNS resolution modules.|6xx|[![43437](https://img.shields.io/github/stars/ckreiling/nessie)](https://github.com/ckreiling/nessie)|gleam
@@ -254,7 +254,7 @@
 |5|[nova](https://hex.pm/packages/nova)|0.21.14|2026-12-29|Web framework for the BEAM: Erlang, Elixir and LFE|10xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)|erlang
 |6|[nitro](https://hex.pm/packages/nitro)|11.4.16|2026-05-18|NITRO Nitrogen Web Framework|6xxxx|[![43586](https://img.shields.io/github/stars/synrc/nitro)](https://github.com/synrc/nitro)|erlang
 |7|[arctic](https://hex.pm/packages/arctic)|11.0.10|2025-07-16|A friendly web framework for fast response times and a lightweight or serverless backend, written in Gleam!|3xxxx|[![7474](https://img.shields.io/github/stars/RyanBrewer317/arctic)](https://github.com/RyanBrewer317/arctic)|gleam
-|8|[livery](https://hex.pm/packages/livery)|0.18.1|2026-12-29|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|2xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)|erlang
+|8|[livery](https://hex.pm/packages/livery)|0.19.1|2026-12-30|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|2xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)|erlang
 |9|[glen](https://hex.pm/packages/glen)|2.2.3|2025-06-30|A peaceful web framework that targets JS.|1xxxx|[![38466](https://img.shields.io/github/stars/MystPi/glen)](https://github.com/MystPi/glen)|gleam
 # [Concurrency and Distributed Systems](./Concurrency_and_Distributed_Systems)
 ## pool
@@ -286,7 +286,7 @@
 |-|-|-|-|:-|-|-|-
 |1|[kayrock](https://hex.pm/packages/kayrock)|1.1.1|2026-12-29|Elixir interface to the Kafka protocol|3740xxxx|[![40726](https://img.shields.io/github/stars/kafkaex/kayrock)](https://github.com/kafkaex/kayrock)|elixir
 |2|[kafka_ex](https://hex.pm/packages/kafka_ex)|1.2.0|2026-11-09|Elixir client for Apache Kafka with automatic API version negotiation, SASL authentication (PLAIN, SCRAM, OAuth, MSK IAM), consumer groups, compression, and telemetry support.|3254xxxx|[![40667](https://img.shields.io/github/stars/kafkaex/kafka_ex)](https://github.com/kafkaex/kafka_ex)|elixir
-|3|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.4.0|2026-12-26|Kafka protocol library for Erlang/Elixir|1182xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)|erlang
+|3|[kafka_protocol](https://hex.pm/packages/kafka_protocol)|4.4.1|2026-12-30|Kafka protocol library for Erlang/Elixir|1182xxxx|[![40677](https://img.shields.io/github/stars/kafka4beam/kafka_protocol)](https://github.com/kafka4beam/kafka_protocol)|erlang
 |4|[brod](https://hex.pm/packages/brod)|4.7.2|2026-12-15|Apache Kafka Erlang client library|1171xxxx|[![31833](https://img.shields.io/github/stars/kafka4beam/brod)](https://github.com/kafka4beam/brod)|erlang
 |5|[broadway_kafka](https://hex.pm/packages/broadway_kafka)|0.7.2|2026-11-20|A Kafka connector for Broadway|312xxxx|[![31827](https://img.shields.io/github/stars/dashbitco/broadway_kafka)](https://github.com/dashbitco/broadway_kafka)|elixir
 |6|[wolff](https://hex.pm/packages/wolff)|4.2.4|2026-12-15|Kafka&#039;s publisher|33xxxx||erlang
@@ -428,7 +428,7 @@
 |3|[hermes_mcp](https://hex.pm/packages/hermes_mcp)|0.14.1|2025-08-14|Model Context Protocol (MCP) implementation in Elixir with Phoenix integration|25xxxx|[![39515](https://img.shields.io/github/stars/cloudwalk/hermes-mcp)](https://github.com/cloudwalk/hermes-mcp)|elixir
 |4|[aide](https://hex.pm/packages/aide)|0.7.1|2026-02-23|Build Model Context Protocol (MCP) Servers (clients coming soon).|20xxxx|[![1468](https://img.shields.io/github/stars/crowdhailer/aide)](https://github.com/crowdhailer/aide)|gleam
 |5|[aide_generator](https://hex.pm/packages/aide_generator)|0.4.1|2026-02-23|Generate encoders and decoders for MCP tools |11xxxx|[![1469](https://img.shields.io/github/stars/crowdhailer/aide_generator)](https://github.com/crowdhailer/aide_generator)|gleam
-|6|[barrel_mcp](https://hex.pm/packages/barrel_mcp)|4.10.3|2026-12-29|MCP Protocol Library for Erlang|2xxxx|[![3243364](https://img.shields.io/github/stars/barrel-platform/barrel_mcp)](https://github.com/barrel-platform/barrel_mcp)|erlang
+|6|[barrel_mcp](https://hex.pm/packages/barrel_mcp)|4.10.4|2026-12-30|MCP Protocol Library for Erlang|2xxxx|[![3243364](https://img.shields.io/github/stars/barrel-platform/barrel_mcp)](https://github.com/barrel-platform/barrel_mcp)|erlang
 |7|[mcp_client](https://hex.pm/packages/mcp_client)|0.1.0|2026-04-23|MCP (Model Context Protocol) client for Gleam — connect to any MCP server via JSON-RPC 2.0 over STDIO|5xxx|[![42210](https://img.shields.io/github/stars/manelsen/mcp_client)](https://github.com/manelsen/mcp_client)|gleam
 |8|[erlmcp](https://hex.pm/packages/erlmcp)|0.5.1|2026-05-21|Erlang Model Context Protocol (MCP) SDK|1xxx||erlang
 |9|[erlang_wasm_tools](https://hex.pm/packages/erlang_wasm_tools)|0.3.0|2026-12-04|Load WebAssembly components and call them as tools from Erlang, Elixir and MCP|4xx|[![11317228](https://img.shields.io/github/stars/benoitc/erlang_wasm_tools)](https://github.com/benoitc/erlang_wasm_tools)|erlang
