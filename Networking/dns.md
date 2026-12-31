@@ -2,7 +2,7 @@
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
 |1|[dns_erlang](https://hex.pm/packages/dns_erlang)|6.1.1|2026-12-30|An Erlang DNS message library that supports most common record types, TSIG authenticated messages, EDNS0 and DNSSEC.|4xxxx|[![33953](https://img.shields.io/github/stars/dnsimple/dns_erlang)](https://github.com/dnsimple/dns_erlang)
-|2|[erldns](https://hex.pm/packages/erldns)|13.5.5|2026-12-30|Erlang Authoritative DNS Server|1xxxx|[![35235](https://img.shields.io/github/stars/dnsimple/erldns)](https://github.com/dnsimple/erldns)
+|2|[erldns](https://hex.pm/packages/erldns)|13.5.5|2026-12-30|Erlang Authoritative DNS Server|2xxxx|[![35235](https://img.shields.io/github/stars/dnsimple/erldns)](https://github.com/dnsimple/erldns)
 |3|[acme_client](https://hex.pm/packages/acme_client)|2.0.7|2026-12-05|ACME client, supports HTTP-01 and DNS-01 challenges|1xxxx|[![1326](https://img.shields.io/github/stars/emqx/acme-erlang-client)](https://github.com/emqx/acme-erlang-client)
 |4|[mdns_client](https://hex.pm/packages/mdns_client)|0.1.10|2017-10-25|mDNS service discovery client|7xxx|[![42242](https://img.shields.io/github/stars/Licenser/erlang-mdns-client)](https://github.com/Licenser/erlang-mdns-client)
 |5|[macula_mdns](https://hex.pm/packages/macula_mdns)|0.1.5|2026-12-03|Multicast DNS (mDNS/Zeroconf/Bonjour) for Erlang/OTP|7xxx|[![41876](https://img.shields.io/github/stars/macula-io/macula-mdns)](https://github.com/macula-io/macula-mdns)
@@ -12,7 +12,7 @@
 # Elixir DNS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[dns_cluster](https://hex.pm/packages/dns_cluster)|0.3.1|2026-10-01|Simple DNS clustering for distributed Elixir nodes|1149xxxx|[![33952](https://img.shields.io/github/stars/phoenixframework/dns_cluster)](https://github.com/phoenixframework/dns_cluster)
+|1|[dns_cluster](https://hex.pm/packages/dns_cluster)|0.3.1|2026-10-01|Simple DNS clustering for distributed Elixir nodes|1154xxxx|[![33952](https://img.shields.io/github/stars/phoenixframework/dns_cluster)](https://github.com/phoenixframework/dns_cluster)
 |2|[dns](https://hex.pm/packages/dns)|2.4.0|2022-06-12|DNS library for Elixir using inet_dns module.|150xxxx|[![33951](https://img.shields.io/github/stars/tungd/elixir-dns)](https://github.com/tungd/elixir-dns)
 |3|[peerage](https://hex.pm/packages/peerage)|1.0.3|2019-02-07|Easy clustering, pluggable discovery: via DNS (for Kubernetes, Weave, discoverd, Swarm and others), UDP multicast, or a plain list of nodes. Easy extensibility for custom Providers.|69xxxx|[![44613](https://img.shields.io/github/stars/mrluc/peerage)](https://github.com/mrluc/peerage)
 |4|[mdns_lite](https://hex.pm/packages/mdns_lite)|0.9.3|2026-12-16|A simple, no frills mDNS implementation in Elixir|43xxxx|[![42244](https://img.shields.io/github/stars/nerves-networking/mdns_lite)](https://github.com/nerves-networking/mdns_lite)
@@ -43,11 +43,11 @@
 |29|[domain_connect](https://hex.pm/packages/domain_connect)|0.5.0|2026-06-21|Elixir client for the Domain Connect protocol — one-click DNS setup for custom domains across supporting DNS providers (GoDaddy, IONOS, Cloudflare, Squarespace, Plesk, and ~20 others).|6xx|[![4405112](https://img.shields.io/github/stars/neilberkman/domain_connect)](https://github.com/neilberkman/domain_connect)
 |30|[inetnet_mapper](https://hex.pm/packages/inetnet_mapper)|0.2.0|2025-03-06|A tool to map IPs, perform HTTP requests, and do reverse DNS lookups|4xx|
 |31|[dnsmasqex](https://hex.pm/packages/dnsmasqex)|0.1.2|2026-09-29|dnsmasq DHCP and DNS servers for VintageNet|4xx|[![8776942](https://img.shields.io/github/stars/haruno-haru/dnsmasqex)](https://github.com/haruno-haru/dnsmasqex)
-|32|[dnsrobot](https://hex.pm/packages/dnsrobot)|0.1.0|2026-03-13|Official Elixir client for DNS Robot (dnsrobot.net) — DNS lookups, WHOIS, SSL checks, SPF/DKIM/DMARC validation, and more.|2xx|[![33955](https://img.shields.io/github/stars/dnsrobot/dnsrobot-elixir)](https://github.com/dnsrobot/dnsrobot-elixir)
-|33|[doqx](https://hex.pm/packages/doqx)|0.1.3|2026-12-29|DNS over QUIC (RFC 9250) client and supervised listener|2xx|[![12774625](https://img.shields.io/github/stars/c2bw/doqx)](https://github.com/c2bw/doqx)
+|32|[doqx](https://hex.pm/packages/doqx)|0.1.3|2026-12-29|DNS over QUIC (RFC 9250) client and supervised listener|3xx|[![12774625](https://img.shields.io/github/stars/c2bw/doqx)](https://github.com/c2bw/doqx)
+|33|[dnsrobot](https://hex.pm/packages/dnsrobot)|0.1.0|2026-03-13|Official Elixir client for DNS Robot (dnsrobot.net) — DNS lookups, WHOIS, SSL checks, SPF/DKIM/DMARC validation, and more.|2xx|[![33955](https://img.shields.io/github/stars/dnsrobot/dnsrobot-elixir)](https://github.com/dnsrobot/dnsrobot-elixir)
 |34|[adns](https://hex.pm/packages/adns)|0.1.0|2026-09-19|Elixir DNS codec, concurrent UDP client/server, and pluggable resolvers (RFC 1035).|2xx|[![8391985](https://img.shields.io/github/stars/pau-bur/adns)](https://github.com/pau-bur/adns)
-|35|[nbpr_dnsmasq](https://hex.pm/packages/nbpr_dnsmasq)|2.93.0|2026-11-25|Lightweight DHCP/DNS server (dnsmasq) packaged for Nerves|1xx|[![11067838](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
-|36|[safe_fetch](https://hex.pm/packages/safe_fetch)|0.1.0|2026-12-16|SSRF-safe HTTP/HTTPS downloader built on Mint with DNS pinning, private-IP blocking, redirect checks, and strict size/time limits.|1xx|[![12129684](https://img.shields.io/github/stars/l-vincent-l/safe_fetch)](https://github.com/l-vincent-l/safe_fetch)
+|35|[safe_fetch](https://hex.pm/packages/safe_fetch)|0.1.0|2026-12-16|SSRF-safe HTTP/HTTPS downloader built on Mint with DNS pinning, private-IP blocking, redirect checks, and strict size/time limits.|1xx|[![12129684](https://img.shields.io/github/stars/l-vincent-l/safe_fetch)](https://github.com/l-vincent-l/safe_fetch)
+|36|[nbpr_dnsmasq](https://hex.pm/packages/nbpr_dnsmasq)|2.93.0|2026-11-25|Lightweight DHCP/DNS server (dnsmasq) packaged for Nerves|1xx|[![11067838](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
 # Gleam DNS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

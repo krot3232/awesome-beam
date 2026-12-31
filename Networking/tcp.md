@@ -1,7 +1,7 @@
 # Erlang TCP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16970xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)
+|1|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16978xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)
 |2|[eredis_sync](https://hex.pm/packages/eredis_sync)|0.1.4|2020-11-17|A direct Redis client operating on a TCP socket|2xxxx|[![35175](https://img.shields.io/github/stars/funbox/eredis_sync)](https://github.com/funbox/eredis_sync)
 |3|[cloudi_service_tcp](https://hex.pm/packages/cloudi_service_tcp)|2.0.7|2023-10-26|Erlang/Elixir Cloud Framework TCP Service|1xxxx|[![32635](https://img.shields.io/github/stars/CloudI/cloudi_service_tcp)](https://github.com/CloudI/cloudi_service_tcp)
 |4|[teacup](https://hex.pm/packages/teacup)|0.3.4|2016-04-15|Simple TCP client library for Erlang|8xxx|
@@ -43,9 +43,9 @@
 |28|[vowpal_client](https://hex.pm/packages/vowpal_client)|0.1.0|2018-11-16|Vowpal Wabbit (awesome machine learning tool - https://github.com/JohnLangford/vowpal_wabbit/) TCP client to query for training and predicting|4xx|[![66956](https://img.shields.io/github/stars/jackdoe/elixir-vowpal-client)](https://github.com/jackdoe/elixir-vowpal-client)
 |29|[yaads](https://hex.pm/packages/yaads)|0.1.2|2026-11-10|Beckhoff ADS in pure Elixir: a client for TwinCAT PLCs that reads, writes and watches variables by name, over TCP or Secure ADS (TLS), and finds PLCs and adds and deletes routes over UDP, without C in the BEAM.|3xx|[![10031630](https://img.shields.io/github/stars/tallakt/yaads)](https://github.com/tallakt/yaads)
 |30|[ex_dlt698_45](https://hex.pm/packages/ex_dlt698_45)|0.1.1|2026-12-28|Pure Elixir DL/T 698.45 (2017 &amp; 2026) protocol library with dual-version framing, A-XDR codecs, OTP session, and TCP server.|2xx|[![12608475](https://img.shields.io/github/stars/Ultraluv/ex_dlt698_45)](https://github.com/Ultraluv/ex_dlt698_45)
-|31|[avmodbus](https://hex.pm/packages/avmodbus)|0.1.0|2026-10-28|Modbus RTU, ASCII, and TCP library designed for AtomVM|2xx|[![9776579](https://img.shields.io/github/stars/piyopiyoex/avmodbus)](https://github.com/piyopiyoex/avmodbus)
-|32|[meshcore](https://hex.pm/packages/meshcore)|0.1.0|2026-11-09|Elixir client for MeshCore companion radios over serial, TCP and BLE. A port of the meshcore_py library.|2xx|[![10346006](https://img.shields.io/github/stars/nyannus/meshcore_ex)](https://github.com/nyannus/meshcore_ex)
-|33|[nbpr_socketcand](https://hex.pm/packages/nbpr_socketcand)|0.1.1|2026-11-25|Daemon providing access to CAN interfaces over TCP (socketcand), packaged for Nerves|2xx|[![11067872](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
+|31|[nbpr_socketcand](https://hex.pm/packages/nbpr_socketcand)|0.1.1|2026-11-25|Daemon providing access to CAN interfaces over TCP (socketcand), packaged for Nerves|2xx|[![11067872](https://img.shields.io/github/stars/jimsynz/nbpr)](https://github.com/jimsynz/nbpr)
+|32|[avmodbus](https://hex.pm/packages/avmodbus)|0.1.0|2026-10-28|Modbus RTU, ASCII, and TCP library designed for AtomVM|2xx|[![9776579](https://img.shields.io/github/stars/piyopiyoex/avmodbus)](https://github.com/piyopiyoex/avmodbus)
+|33|[meshcore](https://hex.pm/packages/meshcore)|0.1.0|2026-11-09|Elixir client for MeshCore companion radios over serial, TCP and BLE. A port of the meshcore_py library.|2xx|[![10346006](https://img.shields.io/github/stars/nyannus/meshcore_ex)](https://github.com/nyannus/meshcore_ex)
 # Gleam TCP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-

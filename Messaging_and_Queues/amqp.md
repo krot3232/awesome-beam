@@ -17,7 +17,7 @@
 # Elixir AMQP
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[amqp](https://hex.pm/packages/amqp)|4.3.0|2026-10-06|Idiomatic Elixir client for RabbitMQ.|1825xxxx|[![1662](https://img.shields.io/github/stars/pma/amqp)](https://github.com/pma/amqp)
+|1|[amqp](https://hex.pm/packages/amqp)|4.3.0|2026-10-06|Idiomatic Elixir client for RabbitMQ.|1826xxxx|[![1662](https://img.shields.io/github/stars/pma/amqp)](https://github.com/pma/amqp)
 |2|[broadway_rabbitmq](https://hex.pm/packages/broadway_rabbitmq)|0.8.3|2026-12-10|A RabbitMQ connector for Broadway|382xxxx|[![31828](https://img.shields.io/github/stars/dashbitco/broadway_rabbitmq)](https://github.com/dashbitco/broadway_rabbitmq)
 |3|[amqpx](https://hex.pm/packages/amqpx)|7.2.0|2025-10-16|Fork of the AMQP library with some improvements and facilities|106xxxx|[![1673](https://img.shields.io/github/stars/primait/amqpx)](https://github.com/primait/amqpx)
 |4|[gen_rmq](https://hex.pm/packages/gen_rmq)|4.0.0|2022-03-16|Set of behaviours meant to be used to create RabbitMQ consumers and publishers.|60xxxx|[![38104](https://img.shields.io/github/stars/meltwater/gen_rmq)](https://github.com/meltwater/gen_rmq)
@@ -72,8 +72,8 @@
 |53|[cottontail](https://hex.pm/packages/cottontail)|0.1.4|2018-09-04|A simple helper library for using AMQP with Elixir|2xxx|[![33067](https://img.shields.io/github/stars/expert360/cottontail)](https://github.com/expert360/cottontail)
 |54|[rabbitmq_receiver](https://hex.pm/packages/rabbitmq_receiver)|0.1.6|2018-02-22|This is a GenServer-ish implementation RabbitMQ Receiver.|2xxx|
 |55|[shell_executor](https://hex.pm/packages/shell_executor)|0.1.5|2018-02-22|This is a GenServer-ish implementation RabbitMQ Receiver.|2xxx|
-|56|[ra_registry](https://hex.pm/packages/ra_registry)|0.1.2|2025-04-12|A distributed registry for Elixir GenServers using Ra (RabbitMQ&#039;s Raft implementation)|1xxx|[![46168](https://img.shields.io/github/stars/eliasdarruda/ra-registry)](https://github.com/eliasdarruda/ra-registry)
-|57|[exrabbit](https://hex.pm/packages/exrabbit)|0.0.2|2014-04-27|RabbitMQ bindings and DSL for Elixir|1xxx|[![36704](https://img.shields.io/github/stars/d0rc/exrabbit)](https://github.com/d0rc/exrabbit)
+|56|[exrabbit](https://hex.pm/packages/exrabbit)|0.0.2|2014-04-27|RabbitMQ bindings and DSL for Elixir|1xxx|[![36704](https://img.shields.io/github/stars/d0rc/exrabbit)](https://github.com/d0rc/exrabbit)
+|57|[ra_registry](https://hex.pm/packages/ra_registry)|0.1.2|2025-04-12|A distributed registry for Elixir GenServers using Ra (RabbitMQ&#039;s Raft implementation)|1xxx|[![46168](https://img.shields.io/github/stars/eliasdarruda/ra-registry)](https://github.com/eliasdarruda/ra-registry)
 |58|[frank](https://hex.pm/packages/frank)|0.0.3|2015-12-01|Simple Elixir client for RabbitMQ built on top of AMQP.|1xxx|[![37775](https://img.shields.io/github/stars/triptec/frank)](https://github.com/triptec/frank)
 |59|[rmq](https://hex.pm/packages/rmq)|0.4.0|2020-06-29|RMQ - a set of tools for convenient work with RabbitMQ|1xxx|[![63397](https://img.shields.io/github/stars/nmbrone/rmq)](https://github.com/nmbrone/rmq)
 |60|[ex_celery](https://hex.pm/packages/ex_celery)|0.2.0|2016-11-08|A Celery producer for Elixir. Currently supports the RabbitMQ broker, andonly publishing tasks (not running them or retrieving their result).|1xxx|[![35766](https://img.shields.io/github/stars/robgolding/ex_celery)](https://github.com/robgolding/ex_celery)

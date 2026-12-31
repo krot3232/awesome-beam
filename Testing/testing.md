@@ -1,19 +1,19 @@
 # Erlang Testing
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[meck](https://hex.pm/packages/meck)|1.3.0|2026-12-18|A mocking framework for Erlang|7107xxxx|[![42254](https://img.shields.io/github/stars/eproxus/meck)](https://github.com/eproxus/meck)
-|2|[proper](https://hex.pm/packages/proper)|1.5.0|2025-04-02|A QuickCheck-inspired property-based testing tool for Erlang|728xxxx|[![45755](https://img.shields.io/github/stars/proper-testing/proper)](https://github.com/proper-testing/proper)
+|1|[meck](https://hex.pm/packages/meck)|1.3.0|2026-12-18|A mocking framework for Erlang|7109xxxx|[![42254](https://img.shields.io/github/stars/eproxus/meck)](https://github.com/eproxus/meck)
+|2|[proper](https://hex.pm/packages/proper)|1.5.0|2025-04-02|A QuickCheck-inspired property-based testing tool for Erlang|729xxxx|[![45755](https://img.shields.io/github/stars/proper-testing/proper)](https://github.com/proper-testing/proper)
 |3|[eunit_formatters](https://hex.pm/packages/eunit_formatters)|0.6.0|2025-04-22|Better output for eunit suites|89xxxx|[![35467](https://img.shields.io/github/stars/seancribbs/eunit_formatters)](https://github.com/seancribbs/eunit_formatters)
 |4|[cth_readable](https://hex.pm/packages/cth_readable)|1.6.1|2025-02-28|Common Test hooks for more readable logs|82xxxx|[![33332](https://img.shields.io/github/stars/ferd/cth_readable)](https://github.com/ferd/cth_readable)
 |5|[unite](https://hex.pm/packages/unite)|0.4.3|2023-09-27|Pretty EUnit test formatters|22xxxx|[![66591](https://img.shields.io/github/stars/eproxus/unite)](https://github.com/eproxus/unite)
-|6|[triq](https://hex.pm/packages/triq)|1.3.0|2018-09-19|Triq (Term Reductive Invariant Questant) QuickCheck|9xxxx|
+|6|[triq](https://hex.pm/packages/triq)|1.3.0|2018-09-19|Triq (Term Reductive Invariant Questant) QuickCheck|10xxxx|
 |7|[eunit_addons](https://hex.pm/packages/eunit_addons)|1.2.0|2021-08-11|Addons for eunit|5xxxx|[![35466](https://img.shields.io/github/stars/klajo/eunit_addons)](https://github.com/klajo/eunit_addons)
 |8|[ct_groups_summary_hook](https://hex.pm/packages/ct_groups_summary_hook)|0.1.1|2024-08-28|Common Tests Group Summary Hook|3xxxx|[![33331](https://img.shields.io/github/stars/esl/ct_groups_summary_hook)](https://github.com/esl/ct_groups_summary_hook)
 |9|[em](https://hex.pm/packages/em)|7.3.0|2023-03-28|An EasyMock inspired mocking library for erlang.|2xxxx|[![34972](https://img.shields.io/github/stars/sheyll/erlymock)](https://github.com/sheyll/erlymock)
 |10|[mockgyver](https://hex.pm/packages/mockgyver)|1.8.0|2023-05-28|Mocking library|6xxx|[![42822](https://img.shields.io/github/stars/klajo/mockgyver)](https://github.com/klajo/mockgyver)
 |11|[clje_test_check](https://hex.pm/packages/clje_test_check)|1.1.1|2021-09-15|A QuickCheck inspired property-based testing library.|5xxx|[![32569](https://img.shields.io/github/stars/clojerl/test.check)](https://github.com/clojerl/test.check)
-|12|[docker_compose_cth](https://hex.pm/packages/docker_compose_cth)|0.3.0|2019-08-25|A Common Test hook for starting and stopping docker-compose services|5xxx|
-|13|[proctor](https://hex.pm/packages/proctor)|0.11.5|2026-12-26|Splits Common Test and EUnit runs across CI jobs by measured run time|5xxx|[![12202302](https://img.shields.io/github/stars/Taure/proctor)](https://github.com/Taure/proctor)
+|12|[proctor](https://hex.pm/packages/proctor)|0.11.5|2026-12-26|Splits Common Test and EUnit runs across CI jobs by measured run time|5xxx|[![12202302](https://img.shields.io/github/stars/Taure/proctor)](https://github.com/Taure/proctor)
+|13|[docker_compose_cth](https://hex.pm/packages/docker_compose_cth)|0.3.0|2019-08-25|A Common Test hook for starting and stopping docker-compose services|5xxx|
 |14|[katt](https://hex.pm/packages/katt)|1.6.10|2024-07-26|KATT (Klarna API Testing Tool) is an HTTP-based API testing tool for Erlang.|5xxx|[![40721](https://img.shields.io/github/stars/for-GET/katt)](https://github.com/for-GET/katt)
 |15|[macula_testkit](https://hex.pm/packages/macula_testkit)|0.3.0|2026-10-17|In-memory test support for macula consumers: a drop-in loopback pool (mem_macula) for hermetic pub/sub tests, and a Common Test hook that fails unallowed skips|4xxx|[![8582938](https://img.shields.io/github/stars/macula-io/macula-testkit)](https://github.com/macula-io/macula-testkit)
 |16|[emqx_ct_helpers](https://hex.pm/packages/emqx_ct_helpers)|1.1.4|2019-06-22|EMQ X Common Test Helpers|3xxx|[![35026](https://img.shields.io/github/stars/emqx/emqx-ct-helpers)](https://github.com/emqx/emqx-ct-helpers)
@@ -27,12 +27,12 @@
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
 |1|[mock](https://hex.pm/packages/mock)|0.3.9|2024-12-16|A mocking library for the Elixir language.We use the Erlang meck library to provide module mockingfunctionality for Elixir. It uses macros in Elixir to exposethe functionality in a convenient manner for integrating inElixir tests.|2221xxxx|[![42814](https://img.shields.io/github/stars/jjh42/mock)](https://github.com/jjh42/mock)
-|2|[patch](https://hex.pm/packages/patch)|0.16.1|2026-10-22|Ergonomic Mocking for Elixir Unit Testing|532xxxx|[![44530](https://img.shields.io/github/stars/ihumanable/patch)](https://github.com/ihumanable/patch)
+|2|[patch](https://hex.pm/packages/patch)|0.16.1|2026-10-22|Ergonomic Mocking for Elixir Unit Testing|533xxxx|[![44530](https://img.shields.io/github/stars/ihumanable/patch)](https://github.com/ihumanable/patch)
 |3|[mockery](https://hex.pm/packages/mockery)|2.5.0|2025-09-24|Simple mocking library for asynchronous testing.|275xxxx|[![42817](https://img.shields.io/github/stars/appunite/mockery)](https://github.com/appunite/mockery)
-|4|[ex_check](https://hex.pm/packages/ex_check)|0.17.1|2026-10-21|One task to efficiently run all code analysis &amp; testing tools in an Elixir project|234xxxx|
+|4|[ex_check](https://hex.pm/packages/ex_check)|0.17.1|2026-10-21|One task to efficiently run all code analysis &amp; testing tools in an Elixir project|235xxxx|
 |5|[propcheck](https://hex.pm/packages/propcheck)|1.5.0|2025-04-21|PropCheck provides property based testing and is an Elixir layer aroundPropEr. It is also inspired by Quviq&#039;s QuickCheck Elixir library.|175xxxx|[![45752](https://img.shields.io/github/stars/alfert/propcheck)](https://github.com/alfert/propcheck)
 |6|[ex_meck](https://hex.pm/packages/ex_meck)|0.3.0|2019-12-01|A mocking library particularly suitable for stateful property based testing.|87xxxx|[![36386](https://img.shields.io/github/stars/MaartenFaddegon/ex_meck)](https://github.com/MaartenFaddegon/ex_meck)
-|7|[grpc_mock](https://hex.pm/packages/grpc_mock)|0.3.0|2018-12-20|GrpcMock is mocking library for [Elixir gRPC implementation](https://github.com/tony612/grpc-elixir).It provides seamless mock creation based on pb.ex definition andusual mocking &quot;expect&quot; - &quot;verify&quot; mechanisms.|83xxxx|[![39193](https://img.shields.io/github/stars/renderedtext/grpc-mock)](https://github.com/renderedtext/grpc-mock)
+|7|[grpc_mock](https://hex.pm/packages/grpc_mock)|0.3.0|2018-12-20|GrpcMock is mocking library for [Elixir gRPC implementation](https://github.com/tony612/grpc-elixir).It provides seamless mock creation based on pb.ex definition andusual mocking &quot;expect&quot; - &quot;verify&quot; mechanisms.|84xxxx|[![39193](https://img.shields.io/github/stars/renderedtext/grpc-mock)](https://github.com/renderedtext/grpc-mock)
 |8|[mneme](https://hex.pm/packages/mneme)|0.10.2|2025-01-24|Snapshot testing tool using familiar assertions|28xxxx|[![42771](https://img.shields.io/github/stars/zachallaun/mneme)](https://github.com/zachallaun/mneme)
 |9|[placebo](https://hex.pm/packages/placebo)|2.0.0|2020-12-05|A mocking library for ExUnit inspired by RSpec and based on meck.|16xxxx|[![45158](https://img.shields.io/github/stars/bbalser/Placebo)](https://github.com/bbalser/Placebo)
 |10|[mix_eunit](https://hex.pm/packages/mix_eunit)|0.3.0|2019-04-02|A mix task to run eunit tests, works for umbrella projects|13xxxx|[![42706](https://img.shields.io/github/stars/dantswain/mix_eunit)](https://github.com/dantswain/mix_eunit)
@@ -78,7 +78,7 @@
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
 |1|[gleeunit](https://hex.pm/packages/gleeunit)|1.11.0|2026-06-07|A simple test runner for Gleam, using EUnit on Erlang|199xxxx|[![38456](https://img.shields.io/github/stars/lpil/gleeunit)](https://github.com/lpil/gleeunit)
-|2|[qcheck](https://hex.pm/packages/qcheck)|1.0.5|2026-08-19|QuickCheck-inspired property testing with integrated shrinking|19xxxx|[![45903](https://img.shields.io/github/stars/mooreryan/gleam_qcheck)](https://github.com/mooreryan/gleam_qcheck)
+|2|[qcheck](https://hex.pm/packages/qcheck)|1.0.5|2026-08-19|QuickCheck-inspired property testing with integrated shrinking|20xxxx|[![45903](https://img.shields.io/github/stars/mooreryan/gleam_qcheck)](https://github.com/mooreryan/gleam_qcheck)
 |3|[glacier_gleeunit](https://hex.pm/packages/glacier_gleeunit)|1.3.1003|2025-12-25|This is a fork of gleeunit that allows it to be called as a library/function with a list of test modules instead of just via CLI.|1xxxx|[![38311](https://img.shields.io/github/stars/inoas/gleeunit)](https://github.com/inoas/gleeunit)
 |4|[glacier](https://hex.pm/packages/glacier)|1.3.3|2025-12-25|Glacier brings incremental interactive unit testing to Gleam. It is meant as a drop-in replacement for Gleeunit and depends on and wraps a fork of it.|1xxxx|[![38310](https://img.shields.io/github/stars/inoas/glacier)](https://github.com/inoas/glacier)
 |5|[glistix_gleeunit](https://hex.pm/packages/glistix_gleeunit)|1.1.0|2024-04-23|A fork of gleeunit for Glistix&#039;s Nix target|5xxx|[![38531](https://img.shields.io/github/stars/glistix/gleeunit)](https://github.com/glistix/gleeunit)
