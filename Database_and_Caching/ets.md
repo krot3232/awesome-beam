@@ -72,8 +72,8 @@
 |55|[spaghetti_pool](https://hex.pm/packages/spaghetti_pool)|0.1.0|2016-05-25|A worker pool for concurrently read and written ETS table.|7xx|[![64651](https://img.shields.io/github/stars/theemuts/spaghetti_pool)](https://github.com/theemuts/spaghetti_pool)
 |56|[gen_pets](https://hex.pm/packages/gen_pets)|0.1.1|2025-06-27|GenPETS - small wrapper around ETS with data persistence.|6xx|
 |57|[counter_ex](https://hex.pm/packages/counter_ex)|0.2.0|2025-11-16|A high-performance Elixir library for managing counters with pluggable backends.Supports ETS, Erlang :atomics, and :counters modules with namespace organization.|6xx|[![33081](https://img.shields.io/github/stars/nyo16/CounterEx)](https://github.com/nyo16/CounterEx)
-|58|[kiss_cache](https://hex.pm/packages/kiss_cache)|1.1.0|2026-08-03|A simple, fast ETS-based cache with timed expiry for Erlang and Elixir.Provides both basic put/get operations and serialized fetch operations to minimizethundering herd problems when caching expensive computations.|6xx|[![40897](https://img.shields.io/github/stars/CrankWheel/kiss_cache)](https://github.com/CrankWheel/kiss_cache)
-|59|[pixie_ets](https://hex.pm/packages/pixie_ets)|1.0.0|2026-12-02|ETS storage backend for Pixie, Elixir&#039;s Bayeux server.|6xx|[![45143](https://img.shields.io/github/stars/messagerocket/pixie_ets)](https://github.com/messagerocket/pixie_ets)
+|58|[pixie_ets](https://hex.pm/packages/pixie_ets)|1.0.0|2026-12-02|ETS storage backend for Pixie, Elixir&#039;s Bayeux server.|6xx|[![45143](https://img.shields.io/github/stars/messagerocket/pixie_ets)](https://github.com/messagerocket/pixie_ets)
+|59|[kiss_cache](https://hex.pm/packages/kiss_cache)|1.1.0|2026-08-03|A simple, fast ETS-based cache with timed expiry for Erlang and Elixir.Provides both basic put/get operations and serialized fetch operations to minimizethundering herd problems when caching expensive computations.|6xx|[![40897](https://img.shields.io/github/stars/CrankWheel/kiss_cache)](https://github.com/CrankWheel/kiss_cache)
 |60|[easy_ets](https://hex.pm/packages/easy_ets)|0.1.0|2019-04-28|The very simple ETS wrapper simplifying cross-process ETS handling (like Agent, but :ets).|6xx|[![34258](https://img.shields.io/github/stars/am-kantox/easy_ets)](https://github.com/am-kantox/easy_ets)
 |61|[x_ets](https://hex.pm/packages/x_ets)|0.2.0|2025-04-22|An extended ETS library for Elixir|5xx|
 |62|[nimble_ets](https://hex.pm/packages/nimble_ets)|0.1.0|2019-04-26|The very simple ETS wrapper simplifying cross-process ETS handling (like Agent, but :ets).|5xx|[![43553](https://img.shields.io/github/stars/am-kantox/nimble_ets)](https://github.com/am-kantox/nimble_ets)
@@ -91,7 +91,7 @@
 # Gleam ETS
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[booklet](https://hex.pm/packages/booklet)|1.1.0|2025-11-06|A simple in-memory cache using ETS tables or mutable references.|9xxxx|
+|1|[booklet](https://hex.pm/packages/booklet)|1.1.1|2026-12-31|A simple in-memory cache using ETS tables or mutable references.|9xxxx|
 |2|[carpenter](https://hex.pm/packages/carpenter)|0.3.1|2024-04-08|Bindings for Erlang&#039;s ETS tables. Forked and updated from gts.|1xxxx|[![32158](https://img.shields.io/github/stars/grottohub/carpenter)](https://github.com/grottohub/carpenter)
 |3|[shelf](https://hex.pm/packages/shelf)|1.2.1|2026-12-11|Persistent ETS tables backed by DETS — fast in-memory access with automatic disk persistence for the BEAM|7xxx|[![64059](https://img.shields.io/github/stars/tylerbutler/shelf)](https://github.com/tylerbutler/shelf)
 |4|[bravo](https://hex.pm/packages/bravo)|4.0.1|2024-06-14|Comprehensive ETS bindings for Gleam.|6xxx|[![31783](https://img.shields.io/github/stars/Michael-Mark-Edu/bravo)](https://github.com/Michael-Mark-Edu/bravo)

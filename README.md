@@ -113,7 +113,7 @@
 |2|[eternal](https://hex.pm/packages/eternal)|1.2.2|2020-12-02|Make your ETS tables live forever|2168xxxx|[![35406](https://img.shields.io/github/stars/whitfin/eternal)](https://github.com/whitfin/eternal)|elixir
 |3|[con_cache](https://hex.pm/packages/con_cache)|1.1.1|2025-01-30|ETS based key-value storage with support for row-level isolated writes,  TTL auto-purge, and modification callbacks.|532xxxx|[![32862](https://img.shields.io/github/stars/sasa1977/con_cache)](https://github.com/sasa1977/con_cache)|elixir
 |4|[shards](https://hex.pm/packages/shards)|1.1.1|2024-05-25|Erlang/Elixir library for partitioned or sharded ETS tables.|483xxxx|[![64050](https://img.shields.io/github/stars/cabol/shards)](https://github.com/cabol/shards)|erlang
-|5|[booklet](https://hex.pm/packages/booklet)|1.1.0|2025-11-06|A simple in-memory cache using ETS tables or mutable references.|9xxxx||gleam
+|5|[booklet](https://hex.pm/packages/booklet)|1.1.1|2026-12-31|A simple in-memory cache using ETS tables or mutable references.|9xxxx||gleam
 |6|[carpenter](https://hex.pm/packages/carpenter)|0.3.1|2024-04-08|Bindings for Erlang&#039;s ETS tables. Forked and updated from gts.|1xxxx|[![32158](https://img.shields.io/github/stars/grottohub/carpenter)](https://github.com/grottohub/carpenter)|gleam
 |7|[shelf](https://hex.pm/packages/shelf)|1.2.1|2026-12-11|Persistent ETS tables backed by DETS — fast in-memory access with automatic disk persistence for the BEAM|7xxx|[![64059](https://img.shields.io/github/stars/tylerbutler/shelf)](https://github.com/tylerbutler/shelf)|gleam
 |8|[erlpool](https://hex.pm/packages/erlpool)|1.4.5|2025-03-04|Erlang round-robin load balancer for Erlang processes based on ETS|6xxx|[![35277](https://img.shields.io/github/stars/silviucpp/erlpool)](https://github.com/silviucpp/erlpool)|erlang
@@ -139,7 +139,7 @@
 |5|[eredis_cluster](https://hex.pm/packages/eredis_cluster)|0.9.0|2022-07-29|An erlang wrapper for eredis library to support cluster mode|181xxxx|[![35171](https://img.shields.io/github/stars/Nordix/eredis_cluster)](https://github.com/Nordix/eredis_cluster)|erlang
 |6|[mc_eredis](https://hex.pm/packages/mc_eredis)|3.0.1|2026-10-19|Erlang Redis Client|7xxxx|[![42201](https://img.shields.io/github/stars/miniclip/eredis)](https://github.com/miniclip/eredis)|erlang
 |7|[radish](https://hex.pm/packages/radish)|0.16.0|2025-01-25|A Gleam client for Valkey, KeyDB, Redis and other tools with compatible APIs|9xxx|[![46075](https://img.shields.io/github/stars/massivefermion/radish)](https://github.com/massivefermion/radish)|gleam
-|8|[valkyrie](https://hex.pm/packages/valkyrie)|4.2.0|2026-05-16|A Gleam client for Valkey, KeyDB, Redis, Dragonfly and other Redis-compatible databases.|6xxx|[![66744](https://img.shields.io/github/stars/Pevensie/valkyrie)](https://github.com/Pevensie/valkyrie)|gleam
+|8|[valkyrie](https://hex.pm/packages/valkyrie)|4.2.1|2026-12-31|A Gleam client for Valkey, KeyDB, Redis, Dragonfly and other Redis-compatible databases.|6xxx|[![66744](https://img.shields.io/github/stars/Pevensie/valkyrie)](https://github.com/Pevensie/valkyrie)|gleam
 |9|[glimr_redis](https://hex.pm/packages/glimr_redis)|1.0.4|2026-04-29|Redis cache driver for the Glimr web framework|1xxx|[![38517](https://img.shields.io/github/stars/glimr-org/redis)](https://github.com/glimr-org/redis)|gleam
 ## MongoDB
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
@@ -356,7 +356,7 @@
 ## Rabar3 plugin
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[rebar3_hex](https://hex.pm/packages/rebar3_hex)|7.5.1|2026-12-17|Hex.pm plugin for rebar3|5509xxxx|[![46376](https://img.shields.io/github/stars/erlef/rebar3_hex)](https://github.com/erlef/rebar3_hex)|*
+|1|[rebar3_hex](https://hex.pm/packages/rebar3_hex)|7.6.0|2026-12-31|Hex.pm plugin for rebar3|5509xxxx|[![46376](https://img.shields.io/github/stars/erlef/rebar3_hex)](https://github.com/erlef/rebar3_hex)|*
 |2|[rebar3_archive_plugin](https://hex.pm/packages/rebar3_archive_plugin)|0.0.2|2019-02-20|Create Erlang Code archives with rebar3.|1952xxxx|[![46315](https://img.shields.io/github/stars/deadtrickster/rebar3_archive_plugin)](https://github.com/deadtrickster/rebar3_archive_plugin)|*
 |3|[rebar3_proper](https://hex.pm/packages/rebar3_proper)|0.12.1|2020-12-18|Run PropEr test suites|1217xxxx|[![46396](https://img.shields.io/github/stars/ferd/rebar3_proper)](https://github.com/ferd/rebar3_proper)|*
 ## Mix task

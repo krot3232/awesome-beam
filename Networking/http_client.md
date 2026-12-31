@@ -213,8 +213,8 @@
 |172|[kubemq](https://hex.pm/packages/kubemq)|1.0.1|2026-05-31|KubeMQ Elixir SDK — Kubernetes-native messaging client for events, commands, queries, and queues via gRPC|4xx|
 |173|[bitrix_ex](https://hex.pm/packages/bitrix_ex)|0.1.0|2024-02-05|HTTP client make using Tesla for integrating with the Bitrix24 API|4xx|
 |174|[etcdv3](https://hex.pm/packages/etcdv3)|3.4.12-beta|2020-08-24|etcd v3 grpc client generated from etcd proto files|4xx|[![35402](https://img.shields.io/github/stars/jeffutter/etcdv3)](https://github.com/jeffutter/etcdv3)
-|175|[scratcher_hackney](https://hex.pm/packages/scratcher_hackney)|0.1.0|2020-09-13|Module for using Hackany as Scratcher&#039;s HTTP Client|4xx|[![63799](https://img.shields.io/github/stars/ritou/elixir-scratcher-hackney)](https://github.com/ritou/elixir-scratcher-hackney)
-|176|[log_snag](https://hex.pm/packages/log_snag)|1.0.0|2022-10-29|An HTTP client for the LogSnag API.|4xx|
+|175|[log_snag](https://hex.pm/packages/log_snag)|1.0.0|2022-10-29|An HTTP client for the LogSnag API.|4xx|
+|176|[scratcher_hackney](https://hex.pm/packages/scratcher_hackney)|0.1.0|2020-09-13|Module for using Hackany as Scratcher&#039;s HTTP Client|4xx|[![63799](https://img.shields.io/github/stars/ritou/elixir-scratcher-hackney)](https://github.com/ritou/elixir-scratcher-hackney)
 |177|[harpoon](https://hex.pm/packages/harpoon)|0.1.1|2020-04-01|Harpoon is an http client framework built on top of Tesla that produces clients that are pluggable, behave predictibly, and can easily be mocked.|4xx|
 |178|[tesla_middleware_xmlrpc](https://hex.pm/packages/tesla_middleware_xmlrpc)|0.7.0|2023-03-31|Middleware for Tesla HTTP client library that encodes and decodes XML-RPC|4xx|[![65676](https://img.shields.io/github/stars/cogini/tesla_middleware_xmlrpc)](https://github.com/cogini/tesla_middleware_xmlrpc)
 |179|[boing](https://hex.pm/packages/boing)|0.1.0|2025-03-04|Debouncer with HTTP client support.|4xx|
