@@ -1,7 +1,7 @@
 # Erlang HTTP client
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[hackney](https://hex.pm/packages/hackney)|4.15.2|2026-12-30|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17709xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)
+|1|[hackney](https://hex.pm/packages/hackney)|4.15.3|2027-01-01|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17709xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)
 |2|[ibrowse](https://hex.pm/packages/ibrowse)|4.5.0|2026-05-01|Erlang HTTP client application|5626xxxx|[![39902](https://img.shields.io/github/stars/cmullaparthi/ibrowse)](https://github.com/cmullaparthi/ibrowse)
 |3|[grpc_gun](https://hex.pm/packages/grpc_gun)|2.0.1|2022-07-27|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|5584xxxx|[![39191](https://img.shields.io/github/stars/elixir-grpc/gun)](https://github.com/elixir-grpc/gun)
 |4|[gun](https://hex.pm/packages/gun)|2.9.0|2026-12-07|HTTP/1.1, HTTP/2 and Websocket client for Erlang/OTP.|1749xxxx|[![39263](https://img.shields.io/github/stars/ninenines/gun)](https://github.com/ninenines/gun)
@@ -121,7 +121,7 @@
 |80|[tama_ex](https://hex.pm/packages/tama_ex)|0.2.0|2026-03-28|An Elixir HTTP client wrapper with structured response handling and schema parsing support.|4xxx|[![65434](https://img.shields.io/github/stars/upmaru/tama-ex)](https://github.com/upmaru/tama-ex)
 |81|[multipart_ex](https://hex.pm/packages/multipart_ex)|0.1.0|2026-03-13|Client-agnostic multipart/form-data builder with explicit file handling and streaming encoding.Safe, predictable file inputs and configurable serialization strategies for complex forms.Adapters for common HTTP clients provided without coupling the core to any specific client.|4xxx|[![43074](https://img.shields.io/github/stars/nshkrdotcom/multipart_ex)](https://github.com/nshkrdotcom/multipart_ex)
 |82|[grapher](https://hex.pm/packages/grapher)|0.9.1|2018-08-27|A GraphQL client written in Elixir, providing document storage, management of multiple schemas and facilities for HTTP based schema auth.|4xxx|[![39081](https://img.shields.io/github/stars/apartmenttherapy/grapher)](https://github.com/apartmenttherapy/grapher)
-|83|[pubsub_grpc](https://hex.pm/packages/pubsub_grpc)|0.9.0|2026-12-20|Efficient Google Cloud Pub/Sub client using gRPC with GrpcConnectionPool library|4xxx|[![45841](https://img.shields.io/github/stars/nyo16/gcp_grpc_pubsub)](https://github.com/nyo16/gcp_grpc_pubsub)
+|83|[pubsub_grpc](https://hex.pm/packages/pubsub_grpc)|0.9.2|2027-01-01|Efficient Google Cloud Pub/Sub client using gRPC with GrpcConnectionPool library|4xxx|[![45841](https://img.shields.io/github/stars/nyo16/gcp_grpc_pubsub)](https://github.com/nyo16/gcp_grpc_pubsub)
 |84|[raxx_session](https://hex.pm/packages/raxx_session)|0.2.5|2019-06-06|Manage HTTP cookies and storage for persistent client sessions.|4xxx|[![46228](https://img.shields.io/github/stars/crowdhailer/raxx)](https://github.com/crowdhailer/raxx)
 |85|[relay](https://hex.pm/packages/relay)|0.6.0|2026-12-28|A Gleam MCP server and client for the frozen 2026-07-28 revision, with stdio and Streamable HTTP transports.|4xxx|
 |86|[janus_ws](https://hex.pm/packages/janus_ws)|0.1.2|2019-04-10|WebSocket client for Janus WebRTC Gateway|4xxx|
@@ -174,7 +174,7 @@
 |133|[voodoo_mfg](https://hex.pm/packages/voodoo_mfg)|1.0.0|2016-08-20|An HTTP client for Voodoo Manufacturing|1xxx|[![66949](https://img.shields.io/github/stars/Sightline-Maps/voodoo-mfg)](https://github.com/Sightline-Maps/voodoo-mfg)
 |134|[deribit_api](https://hex.pm/packages/deribit_api)|0.4.3|2023-01-31|Deribit v2 WebSockets API client for Elixir|1xxx|
 |135|[datadog_http](https://hex.pm/packages/datadog_http)|0.0.3|2022-10-07|A client for Datadog&#039;s HTTP API, useful for building integrations.|1xxx|[![33482](https://img.shields.io/github/stars/GhostPort/datadog_http_elixir)](https://github.com/GhostPort/datadog_http_elixir)
-|136|[huginn](https://hex.pm/packages/huginn)|0.6.2|2026-12-27|ClickHouse client for Elixir using gRPC with connection pooling.|1xxx|[![39807](https://img.shields.io/github/stars/nyo16/huginn)](https://github.com/nyo16/huginn)
+|136|[huginn](https://hex.pm/packages/huginn)|0.6.3|2027-01-01|ClickHouse client for Elixir using gRPC with connection pooling.|1xxx|[![39807](https://img.shields.io/github/stars/nyo16/huginn)](https://github.com/nyo16/huginn)
 |137|[openriak_ex](https://hex.pm/packages/openriak_ex)|0.1.8|2026-11-30|OpenRiak HTTP client|1xxx|[![8968189](https://img.shields.io/github/stars/f34nk/riak_clients)](https://github.com/f34nk/riak_clients)
 |138|[ex_bitstamp](https://hex.pm/packages/ex_bitstamp)|0.1.1|2018-02-22|Elixir client library for Bitstamp HTTP API|9xx|[![35724](https://img.shields.io/github/stars/mvrkljan/ex_bitstamp)](https://github.com/mvrkljan/ex_bitstamp)
 |139|[late](https://hex.pm/packages/late)|0.4.0|2026-12-06|A websocket client using MintWebsocket|9xx|[![41124](https://img.shields.io/github/stars/hkrutzer/late)](https://github.com/hkrutzer/late)

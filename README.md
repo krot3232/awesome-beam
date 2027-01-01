@@ -14,7 +14,7 @@
 ## HTTP client
 ||Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;
 |-|-|-|-|:-|-|-|-
-|1|[hackney](https://hex.pm/packages/hackney)|4.15.2|2026-12-30|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17709xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)|erlang
+|1|[hackney](https://hex.pm/packages/hackney)|4.15.3|2027-01-01|Simple HTTP client with HTTP/1.1, HTTP/2, and HTTP/3 support|17709xxxx|[![39303](https://img.shields.io/github/stars/benoitc/hackney)](https://github.com/benoitc/hackney)|erlang
 |2|[httpoison](https://hex.pm/packages/httpoison)|3.0.1|2026-11-12|Yet Another HTTP client for Elixir powered by hackney|13508xxxx|[![39775](https://img.shields.io/github/stars/edgurgel/httpoison)](https://github.com/edgurgel/httpoison)|elixir
 |3|[tesla](https://hex.pm/packages/tesla)|1.23.0|2026-11-08|HTTP client library, with support for middleware and multiple adapters.|7713xxxx|[![65658](https://img.shields.io/github/stars/elixir-tesla/tesla)](https://github.com/elixir-tesla/tesla)|elixir
 |4|[mint](https://hex.pm/packages/mint)|1.12.2|2026-12-28|Small and composable HTTP client.|7528xxxx|[![42649](https://img.shields.io/github/stars/elixir-mint/mint)](https://github.com/elixir-mint/mint)|elixir
@@ -189,7 +189,7 @@
 |1|[toml](https://hex.pm/packages/toml)|0.7.0|2022-10-24|An implementation of TOML for Elixir projects|836xxxx|[![65990](https://img.shields.io/github/stars/bitwalker/toml-elixir)](https://github.com/bitwalker/toml-elixir)|elixir
 |2|[tomerl](https://hex.pm/packages/tomerl)|0.5.0|2021-06-15|Erlang TOML Parser|44xxxx|[![65989](https://img.shields.io/github/stars/filmor/tomerl)](https://github.com/filmor/tomerl)|erlang
 |3|[tom](https://hex.pm/packages/tom)|2.1.0|2026-04-30|A pure Gleam TOML parser!|44xxxx|[![65985](https://img.shields.io/github/stars/lpil/tom)](https://github.com/lpil/tom)|gleam
-|4|[toml_elixir](https://hex.pm/packages/toml_elixir)|3.3.0|2026-10-26|Modern TOML parser and encoder for Elixir with protocol-based struct support|7xxxx|[![65994](https://img.shields.io/github/stars/nikolauska/toml_elixir)](https://github.com/nikolauska/toml_elixir)|elixir
+|4|[toml_elixir](https://hex.pm/packages/toml_elixir)|3.4.0|2027-01-01|Modern TOML parser and encoder for Elixir with protocol-based struct support|7xxxx|[![65994](https://img.shields.io/github/stars/nikolauska/toml_elixir)](https://github.com/nikolauska/toml_elixir)|elixir
 |5|[tomlet](https://hex.pm/packages/tomlet)|1.6.0|2026-12-05|A round-tripping TOML parser and writer for Gleam, preserving comments, key order, and formatting.|7xxx|[![3520234](https://img.shields.io/github/stars/tylerbutler/tomlet)](https://github.com/tylerbutler/tomlet)|gleam
 |6|[llm_core](https://hex.pm/packages/llm_core)|0.9.8|2026-12-07|Provider-agnostic LLM orchestration for Elixir. Composable ALF pipelines, hot-reload TOML config, CLI provider support, in-process agentic loops, structured output, and semantic memory.|5xxx|[![41554](https://img.shields.io/github/stars/fosferon/llm_core)](https://github.com/fosferon/llm_core)|elixir
 ## XML
@@ -254,7 +254,7 @@
 |5|[nova](https://hex.pm/packages/nova)|0.21.14|2026-12-29|Web framework for the BEAM: Erlang, Elixir and LFE|10xxxx|[![43721](https://img.shields.io/github/stars/novaframework/nova)](https://github.com/novaframework/nova)|erlang
 |6|[nitro](https://hex.pm/packages/nitro)|11.4.16|2026-05-18|NITRO Nitrogen Web Framework|6xxxx|[![43586](https://img.shields.io/github/stars/synrc/nitro)](https://github.com/synrc/nitro)|erlang
 |7|[arctic](https://hex.pm/packages/arctic)|11.0.10|2025-07-16|A friendly web framework for fast response times and a lightweight or serverless backend, written in Gleam!|3xxxx|[![7474](https://img.shields.io/github/stars/RyanBrewer317/arctic)](https://github.com/RyanBrewer317/arctic)|gleam
-|8|[livery](https://hex.pm/packages/livery)|0.19.1|2026-12-30|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|2xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)|erlang
+|8|[livery](https://hex.pm/packages/livery)|0.19.3|2027-01-01|Livery: a modern Erlang web framework over HTTP/1.1, HTTP/2, and HTTP/3|2xxxx|[![3749684](https://img.shields.io/github/stars/benoitc/livery)](https://github.com/benoitc/livery)|erlang
 |9|[glen](https://hex.pm/packages/glen)|2.2.3|2025-06-30|A peaceful web framework that targets JS.|1xxxx|[![38466](https://img.shields.io/github/stars/MystPi/glen)](https://github.com/MystPi/glen)|gleam
 # [Concurrency and Distributed Systems](./Concurrency_and_Distributed_Systems)
 ## pool
