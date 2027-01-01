@@ -1,11 +1,11 @@
 # Erlang pool
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[poolboy](https://hex.pm/packages/poolboy)|1.5.2|2019-08-10|A hunky Erlang worker pool factory|9024xxxx|[![45498](https://img.shields.io/github/stars/devinus/poolboy)](https://github.com/devinus/poolboy)
-|2|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16978xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)
+|1|[poolboy](https://hex.pm/packages/poolboy)|1.5.2|2019-08-10|A hunky Erlang worker pool factory|9026xxxx|[![45498](https://img.shields.io/github/stars/devinus/poolboy)](https://github.com/devinus/poolboy)
+|2|[ranch](https://hex.pm/packages/ranch)|2.5.0|2026-12-07|Socket acceptor pool for TCP protocols.|16985xxxx|[![46120](https://img.shields.io/github/stars/ninenines/ranch)](https://github.com/ninenines/ranch)
 |3|[worker_pool](https://hex.pm/packages/worker_pool)|7.0.0|2026-09-01|Erlang Worker Pool|160xxxx|[![67270](https://img.shields.io/github/stars/inaka/worker_pool)](https://github.com/inaka/worker_pool)
 |4|[pgo](https://hex.pm/packages/pgo)|0.20.0|2025-12-12|Postgres client with connection pool|32xxxx|[![44713](https://img.shields.io/github/stars/erleans/pgo)](https://github.com/erleans/pgo)
-|5|[acceptor_pool](https://hex.pm/packages/acceptor_pool)|1.0.1|2025-12-15|A tcp acceptor pool library|3273xxxx|[![102](https://img.shields.io/github/stars/fishcakez/acceptor_pool)](https://github.com/fishcakez/acceptor_pool)
+|5|[acceptor_pool](https://hex.pm/packages/acceptor_pool)|1.0.1|2025-12-15|A tcp acceptor pool library|3276xxxx|[![102](https://img.shields.io/github/stars/fishcakez/acceptor_pool)](https://github.com/fishcakez/acceptor_pool)
 |6|[sbroker](https://hex.pm/packages/sbroker)|1.0.0|2019-04-30|Low level pooling library|63xxxx|[![63711](https://img.shields.io/github/stars/fishcakez/sbroker)](https://github.com/fishcakez/sbroker)
 |7|[sidejob](https://hex.pm/packages/sidejob)|2.3.1|2026-09-20|sidejob is an Erlang library that implements a parallel, capacity-limited request pool. In sidejob, these pools are called resources. A resource is managed by multiple gen_server like processes which can be sent calls and casts using sidejob:call or sidejob:cast respectively.|25xxxx|[![64144](https://img.shields.io/github/stars/erlangpack/sidejob)](https://github.com/erlangpack/sidejob)
 |8|[pooler](https://hex.pm/packages/pooler)|1.7.0|2026-05-15|An OTP Process Pool Application|90xxxx|[![45500](https://img.shields.io/github/stars/epgsql/pooler)](https://github.com/epgsql/pooler)
@@ -43,8 +43,8 @@
 # Elixir pool
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[db_connection](https://hex.pm/packages/db_connection)|2.10.3|2026-11-24|Database connection behaviour for database transactions and connection pooling|15840xxxx|[![33547](https://img.shields.io/github/stars/elixir-ecto/db_connection)](https://github.com/elixir-ecto/db_connection)
-|2|[nimble_pool](https://hex.pm/packages/nimble_pool)|1.2.0|2026-11-16|A tiny resource-pool implementation|6697xxxx|[![43560](https://img.shields.io/github/stars/dashbitco/nimble_pool)](https://github.com/dashbitco/nimble_pool)
+|1|[db_connection](https://hex.pm/packages/db_connection)|2.10.3|2026-11-24|Database connection behaviour for database transactions and connection pooling|15850xxxx|[![33547](https://img.shields.io/github/stars/elixir-ecto/db_connection)](https://github.com/elixir-ecto/db_connection)
+|2|[nimble_pool](https://hex.pm/packages/nimble_pool)|1.2.0|2026-11-16|A tiny resource-pool implementation|6706xxxx|[![43560](https://img.shields.io/github/stars/dashbitco/nimble_pool)](https://github.com/dashbitco/nimble_pool)
 |3|[portals](https://hex.pm/packages/portals)|0.1.0|2026-10-19|Call Python, Ruby, JavaScript (Node.js, Bun, Deno, QuickJS), PHP, Java and Go from Elixir through supervised, pooled worker processes. The spiritual successor to ErlPort.|2xx|[![9357087](https://img.shields.io/github/stars/Ziinc/portals)](https://github.com/Ziinc/portals)
 |4|[browse](https://hex.pm/packages/browse)|0.5.0|2026-03-27|Shared browser automation contract and pool implementation for Elixir browser backends|6xxxx|[![31851](https://img.shields.io/github/stars/pepicrft/browse)](https://github.com/pepicrft/browse)
 |5|[memcachir](https://hex.pm/packages/memcachir)|3.3.1|2021-08-23|Memcached client, with connection pooling and cluster support.|74xxxx|[![42454](https://img.shields.io/github/stars/peillis/memcachir)](https://github.com/peillis/memcachir)
@@ -117,7 +117,7 @@
 |72|[joker](https://hex.pm/packages/joker)|0.2.0|2016-07-27|Socket acceptor pool for TCP protocol written in Elixir.|1xxx|[![40474](https://img.shields.io/github/stars/0x00evil/joker)](https://github.com/0x00evil/joker)
 |73|[mf_handheld](https://hex.pm/packages/mf_handheld)|0.6.1|2026-12-26|Standalone synthetic medical peripheral client with TLS transport and bounded disk spool|1xxx|[![11090496](https://img.shields.io/github/stars/nshkrdotcom/med_fabric)](https://github.com/nshkrdotcom/med_fabric)
 |74|[huginn](https://hex.pm/packages/huginn)|0.6.2|2026-12-27|ClickHouse client for Elixir using gRPC with connection pooling.|1xxx|[![39807](https://img.shields.io/github/stars/nyo16/huginn)](https://github.com/nyo16/huginn)
-|75|[exred_node_aws_iot_daemon](https://hex.pm/packages/exred_node_aws_iot_daemon)|0.2.1|2019-02-11|Maintaines a connection pool to the AWS IOT service in Exred flows.|9xx|[![36731](https://img.shields.io/github/stars/exredorg/exred_node_aws_iot_daemon)](https://github.com/exredorg/exred_node_aws_iot_daemon)
+|75|[exred_node_aws_iot_daemon](https://hex.pm/packages/exred_node_aws_iot_daemon)|0.2.1|2019-02-11|Maintaines a connection pool to the AWS IOT service in Exred flows.|1xxx|[![36731](https://img.shields.io/github/stars/exredorg/exred_node_aws_iot_daemon)](https://github.com/exredorg/exred_node_aws_iot_daemon)
 |76|[google_api_replica_pool](https://hex.pm/packages/google_api_replica_pool)|0.1.0|2019-12-15|Replica Pool API client library. The Replica Pool API allows users to declaratively provision and manage groups of Google Compute Engine instances based on a common template.|9xx|[![38920](https://img.shields.io/github/stars/googleapis/elixir-google-api)](https://github.com/googleapis/elixir-google-api)
 |77|[routeros_api](https://hex.pm/packages/routeros_api)|0.5.0|2026-12-02|Elixir client for MikroTik RouterOS binary API with connection pooling, telemetry,and helper functions. Supports RouterOS 6.x and 7.x with both MD5 and plain textauthentication over TCP and TLS.|9xx|[![63476](https://img.shields.io/github/stars/jlbyh2o/routeros_api)](https://github.com/jlbyh2o/routeros_api)
 |78|[swampman](https://hex.pm/packages/swampman)|0.0.4|2025-10-23|A library for pooling and managing resources|8xx|[![65281](https://img.shields.io/github/stars/zen-en-tonal/swampman)](https://github.com/zen-en-tonal/swampman)
@@ -131,7 +131,7 @@
 |86|[rsrc_pool_ex](https://hex.pm/packages/rsrc_pool_ex)|1.0.3|2020-06-24|The goal of ResourcePool (rsrc_pool_ex) Elixir library is reduce the overhead of creating new resources by reusing of the same resources among multiple processes.|4xx|[![63515](https://img.shields.io/github/stars/alekras/ex.rsrc_pool)](https://github.com/alekras/ex.rsrc_pool)
 |87|[ml_serve](https://hex.pm/packages/ml_serve)|0.1.3|2026-09-09|Serve machine learning models in Elixir. Production ML inference for Phoenix and the BEAM:OTP supervision, worker pools, dynamic batching, caching, telemetry, model versioning andzero-downtime canary rollout around any backend — Nx, Bumblebee, ONNX, Python or a remoteservice.|3xx|[![7939445](https://img.shields.io/github/stars/jamesnjovu/ml_serve)](https://github.com/jamesnjovu/ml_serve)
 |88|[cistern](https://hex.pm/packages/cistern)|0.1.1|2026-09-05|A Redix wrapper with a Poolboy-managed connection pool and typed read helpers.|2xx|[![7774380](https://img.shields.io/github/stars/DennisKh/cistern)](https://github.com/DennisKh/cistern)
-|89|[shardex](https://hex.pm/packages/shardex)|0.1.0|2026-11-04|Route keys and batches to sharded pools: Ecto, Redis, Elasticsearch or anything with a child spec.|1xx|[![10120253](https://img.shields.io/github/stars/epinault/shardex)](https://github.com/epinault/shardex)
+|89|[shardex](https://hex.pm/packages/shardex)|0.1.0|2026-11-04|Route keys and batches to sharded pools: Ecto, Redis, Elasticsearch or anything with a child spec.|2xx|[![10120253](https://img.shields.io/github/stars/epinault/shardex)](https://github.com/epinault/shardex)
 # Gleam pool
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -141,5 +141,5 @@
 |4|[gmysql](https://hex.pm/packages/gmysql)|1.4.0|2024-07-31|Gleam mysql client and connection pooler.|2xxx|[![38630](https://img.shields.io/github/stars/VioletBuse/gmysql)](https://github.com/VioletBuse/gmysql)
 |5|[db_pool](https://hex.pm/packages/db_pool)|3.0.0|2026-08-17|A database connection pool|1xxx|[![33564](https://img.shields.io/github/stars/stndrs/db_pool)](https://github.com/stndrs/db_pool)
 |6|[beehive](https://hex.pm/packages/beehive)|1.2.2|2026-12-20|A library to create a pool of actors.|9xx|[![5280708](https://img.shields.io/github/stars/Remy2701/hive)](https://github.com/Remy2701/hive)
-|7|[tup](https://hex.pm/packages/tup)|1.1.0|2026-12-12|acceptor pool using relay supervisor|4xxx|[![8345679](https://img.shields.io/github/stars/vshakitskiy/tup)](https://github.com/vshakitskiy/tup)
+|7|[tup](https://hex.pm/packages/tup)|1.1.0|2026-12-12|acceptor pool using relay supervisor|5xxx|[![8345679](https://img.shields.io/github/stars/vshakitskiy/tup)](https://github.com/vshakitskiy/tup)
 |8|[crew](https://hex.pm/packages/crew)|2.0.1|2026-10-30|An asynchronous task pool with limited concurrency|1xxx|
