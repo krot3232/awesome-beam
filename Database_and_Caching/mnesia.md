@@ -6,7 +6,7 @@
 |3|[tivan_rocksdb](https://hex.pm/packages/tivan_rocksdb)|1.0.0|2019-12-30|RocksDB backend plugin for Mnesia|2xxx|
 |4|[tivan](https://hex.pm/packages/tivan)|1.2.15|2019-12-31|Wrapper for mnesia with loaded functionality|6xx|
 |5|[mnkv](https://hex.pm/packages/mnkv)|0.1.0|2024-03-14|A simple, distributed, Mnesia-based key-value store (fork of lbm_kv).|5xx|
-|6|[mnesplit](https://hex.pm/packages/mnesplit)|0.0.1|2021-04-21|Mnesia Post-Partition Recover|3xx|
+|6|[mnesplit](https://hex.pm/packages/mnesplit)|0.0.1|2021-04-21|Mnesia Post-Partition Recover|4xx|
 # Elixir Mnesia
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
@@ -21,7 +21,7 @@
 |9|[agentex](https://hex.pm/packages/agentex)|0.2.0|2017-11-09|Distributed Agent implementation, providing multi-node agents on top of Mnesia.|3xxxx|[![1435](https://img.shields.io/github/stars/am-kantox/agentex)](https://github.com/am-kantox/agentex)
 |10|[ecto_mnesia](https://hex.pm/packages/ecto_mnesia)|0.9.1|2019-01-06|Ecto adapter for Mnesia Erlang/OTP term storage.|3xxxx|[![34462](https://img.shields.io/github/stars/Nebo15/ecto_mnesia)](https://github.com/Nebo15/ecto_mnesia)
 |11|[mnesia_store](https://hex.pm/packages/mnesia_store)|2.0.1|2025-12-22|A thin wrapper for Mnesia|1xxxx|[![42790](https://img.shields.io/github/stars/starfish-codes/mnesia_store)](https://github.com/starfish-codes/mnesia_store)
-|12|[ecto3_mnesia](https://hex.pm/packages/ecto3_mnesia)|0.3.0|2022-01-07|Mnesia adapter for Ecto 3|7xxx|
+|12|[ecto3_mnesia](https://hex.pm/packages/ecto3_mnesia)|0.3.0|2022-01-07|Mnesia adapter for Ecto 3|8xxx|
 |13|[pockets](https://hex.pm/packages/pockets)|1.6.0|2025-02-07|Pockets is an Elixir wrapper around Erlang :ets and :dets, a disk-basedterm storage. It offers a simple key/value store with a familiar interface.This is a simple alternative to :mnesia or Redis.|5xxx|[![45415](https://img.shields.io/github/stars/fireproofsocks/pockets)](https://github.com/fireproofsocks/pockets)
 |14|[spawn_statestores_native](https://hex.pm/packages/spawn_statestores_native)|2.0.0-RC9|2025-03-10|Spawn Statestores Native is a storage lib for the Spawn Actors System using Mnesia|5xxx|[![64695](https://img.shields.io/github/stars/eigr/spawn)](https://github.com/eigr/spawn)
 |15|[lethe](https://hex.pm/packages/lethe)|0.6.0|2021-01-12|A friendly query DSL for Mnesia|3xxx|[![41223](https://img.shields.io/github/stars/queer/lethe)](https://github.com/queer/lethe)
@@ -36,8 +36,8 @@
 |24|[sync_m](https://hex.pm/packages/sync_m)|0.1.1|2018-03-14|SyncM helps by setting up an interface to dynamically sync mnesia across nodes. Mnesia nodes are added to         the schema dynamically when started and copy over existing tables from another node member.|1xxx|[![65327](https://img.shields.io/github/stars/jpiepkow/syncm)](https://github.com/jpiepkow/syncm)
 |25|[gsmlg_mnesia](https://hex.pm/packages/gsmlg_mnesia)|0.1.1|2023-04-25|:mnesia database wrapper|6xx|
 |26|[mnesia_ex](https://hex.pm/packages/mnesia_ex)|0.2.0|2025-10-21|A functional, monadic wrapper for Mnesia built with category theory principles.Features: auto-increment counters, TTL with automatic cleanup, backup/restore,real-time events, and a clean CRUD API. Pure functional programming throughout.|5xx|[![42787](https://img.shields.io/github/stars/AR3ON/mnesia_ex)](https://github.com/AR3ON/mnesia_ex)
-|27|[cs_queue](https://hex.pm/packages/cs_queue)|0.1.0|2018-12-02|Simple queue client. Use mnesia for storing messages|5xx|
-|28|[nuamnesia](https://hex.pm/packages/nuamnesia)|0.3.1|2026-03-13|mnesia wrapper for Elixir|5xx|[![43757](https://img.shields.io/github/stars/noizu-labs/amnesia)](https://github.com/noizu-labs/amnesia)
+|27|[nuamnesia](https://hex.pm/packages/nuamnesia)|0.3.1|2026-03-13|mnesia wrapper for Elixir|5xx|[![43757](https://img.shields.io/github/stars/noizu-labs/amnesia)](https://github.com/noizu-labs/amnesia)
+|28|[cs_queue](https://hex.pm/packages/cs_queue)|0.1.0|2018-12-02|Simple queue client. Use mnesia for storing messages|5xx|
 |29|[ex_mnable](https://hex.pm/packages/ex_mnable)|0.1.0|2017-06-15|Mnesia helpers|4xx|
 |30|[nebulex_mnesia_adapter](https://hex.pm/packages/nebulex_mnesia_adapter)|2.6.5|2025-10-03|Nebulex adapter for Mnesia|3xx|[![43256](https://img.shields.io/github/stars/amco/nebulex-mnesia-adapter)](https://github.com/amco/nebulex-mnesia-adapter)
 |31|[otplabs](https://hex.pm/packages/otplabs)|0.1.0|2022-08-19|Otplabs-lib provides Horde and Mnesia Supervisor, Horde Registry and NodeObserver that loads nodes dynamicallywhen they start. Those recives notitication when a node up and down and update Horde and mnesia cluster.|3xx|[![44301](https://img.shields.io/github/stars/pahagon/otp-labs)](https://github.com/pahagon/otp-labs)

@@ -1,8 +1,8 @@
 # Rabar3 plugin
 | |Name|Ver|Update|Description|Download|Stars&nbsp;&nbsp;&nbsp;&nbsp;
 |:-|-|-|-|:-|-|-
-|1|[rebar3_hex](https://hex.pm/packages/rebar3_hex)|7.6.0|2026-12-31|Hex.pm plugin for rebar3|5511xxxx|[![46376](https://img.shields.io/github/stars/erlef/rebar3_hex)](https://github.com/erlef/rebar3_hex)
-|2|[rebar3_ex_doc](https://hex.pm/packages/rebar3_ex_doc)|0.4.0|2026-12-31|rebar3 plugin for generating docs with ex_doc|1091xxxx|[![46363](https://img.shields.io/github/stars/jelly-beam/rebar3_ex_doc)](https://github.com/jelly-beam/rebar3_ex_doc)
+|1|[rebar3_hex](https://hex.pm/packages/rebar3_hex)|7.6.0|2026-12-31|Hex.pm plugin for rebar3|5512xxxx|[![46376](https://img.shields.io/github/stars/erlef/rebar3_hex)](https://github.com/erlef/rebar3_hex)
+|2|[rebar3_ex_doc](https://hex.pm/packages/rebar3_ex_doc)|0.4.0|2026-12-31|rebar3 plugin for generating docs with ex_doc|1092xxxx|[![46363](https://img.shields.io/github/stars/jelly-beam/rebar3_ex_doc)](https://github.com/jelly-beam/rebar3_ex_doc)
 |3|[rebar3_lint](https://hex.pm/packages/rebar3_lint)|6.0.1|2026-12-16|Erlang linter - rebar3 plugin|806xxxx|[![46386](https://img.shields.io/github/stars/project-fifo/rebar3_lint)](https://github.com/project-fifo/rebar3_lint)
 |4|[erlfmt](https://hex.pm/packages/erlfmt)|1.9.0|2026-11-18|erlfmt is an opinionated Erlang code formatter|699xxxx|[![35254](https://img.shields.io/github/stars/WhatsApp/erlfmt)](https://github.com/WhatsApp/erlfmt)
 |5|[rebar3_gpb_plugin](https://hex.pm/packages/rebar3_gpb_plugin)|3.0.2|2026-12-21|A rebar3 gpb plugin for compiling .proto files|422xxxx|[![46371](https://img.shields.io/github/stars/lrascao/rebar3_gpb_plugin)](https://github.com/lrascao/rebar3_gpb_plugin)
@@ -32,7 +32,7 @@
 |29|[rebar3_jellyfish_plugin](https://hex.pm/packages/rebar3_jellyfish_plugin)|1.0.0|2026-11-29|Generates appup files for zero-downtime Erlang hot code upgrades|9xx|[![10837901](https://img.shields.io/github/stars/deployex/rebar3_jellyfish_plugin)](https://github.com/deployex/rebar3_jellyfish_plugin)
 |30|[rebar3_stale](https://hex.pm/packages/rebar3_stale)|0.1.11|2026-12-26|Rebar3 plugin for running only stale tests affected by changed modules|8xx|[![46411](https://img.shields.io/github/stars/Taure/rebar3_stale)](https://github.com/Taure/rebar3_stale)
 |31|[rebar3_argus](https://hex.pm/packages/rebar3_argus)|0.1.1|2026-10-14|rebar3 argus: argus&#039;s BEAM analyses over a rebar3 project|7xx|[![8835034](https://img.shields.io/github/stars/QuinnWilton/argus)](https://github.com/QuinnWilton/argus)
-|32|[rebar3_erli18n](https://hex.pm/packages/rebar3_erli18n)|0.2.0|2026-07-01|rebar3 plugin: extract/merge/check/report/compile gettext catalogs from Erlang abstract forms|6xx|[![4526982](https://img.shields.io/github/stars/eagle-head/erli18n)](https://github.com/eagle-head/erli18n)
+|32|[rebar3_erli18n](https://hex.pm/packages/rebar3_erli18n)|0.2.0|2026-07-01|rebar3 plugin: extract/merge/check/report/compile gettext catalogs from Erlang abstract forms|7xx|[![4526982](https://img.shields.io/github/stars/eagle-head/erli18n)](https://github.com/eagle-head/erli18n)
 |33|[rebar3_uncovered](https://hex.pm/packages/rebar3_uncovered)|0.2.0|2026-04-17|A Rebar 3 plugin that reports on uncovered lines from tests|5xx|[![46417](https://img.shields.io/github/stars/eproxus/rebar3_uncovered)](https://github.com/eproxus/rebar3_uncovered)
 |34|[cassone](https://hex.pm/packages/cassone)|0.1.1|2026-02-07|Rebar3 plugin to package Erlang escripts and releases in standalone executables|4xx|
 |35|[rebar_calzone](https://hex.pm/packages/rebar_calzone)|1.0.1|2026-05-13|Rebar3 plugin for packaging escripts as Calzone binaries|4xx|
@@ -45,9 +45,9 @@
 |42|[rebar3_proto_plugin](https://hex.pm/packages/rebar3_proto_plugin)|0.1.18|2025-06-12|A rebar plugin for generating gpb proto info|5xxx|[![46399](https://img.shields.io/github/stars/haoxianhan/rebar3_proto_plugin)](https://github.com/haoxianhan/rebar3_proto_plugin)
 |43|[rebar3_eetcd_plugin_fork](https://hex.pm/packages/rebar3_eetcd_plugin_fork)|0.4.0|2025-08-26|Rebar3 plugin to generate client for eetcd|2xxx|[![46345](https://img.shields.io/github/stars/zhongwencool/rebar3_eetcd_plugin)](https://github.com/zhongwencool/rebar3_eetcd_plugin)
 |44|[rebar3_checkshell](https://hex.pm/packages/rebar3_checkshell)|2.0.0|2025-07-29|A rebar3 plugin to ease shellcheck&#039;ing|1xxx|[![46328](https://img.shields.io/github/stars/paulo-ferraz-oliveira/rebar3_checkshell)](https://github.com/paulo-ferraz-oliveira/rebar3_checkshell)
-|45|[rebar_localdep](https://hex.pm/packages/rebar_localdep)|0.0.2|2025-08-01|Plugin to enable local dependencies|9xx|[![46429](https://img.shields.io/github/stars/alinpopa/rebar3-localdep-plugin)](https://github.com/alinpopa/rebar3-localdep-plugin)
+|45|[rebar_localdep](https://hex.pm/packages/rebar_localdep)|0.0.2|2025-08-01|Plugin to enable local dependencies|1xxx|[![46429](https://img.shields.io/github/stars/alinpopa/rebar3-localdep-plugin)](https://github.com/alinpopa/rebar3-localdep-plugin)
 |46|[rebar3_nine](https://hex.pm/packages/rebar3_nine)|0.1.0|2025-07-20|A rebar plugin for compiling nine routers.|6xx|
-|47|[rebar3_egrpc_plugin](https://hex.pm/packages/rebar3_egrpc_plugin)|0.1.0|2025-12-10|Rebar3 plugin to generate grpc client codes for egrpc|2xx|[![46351](https://img.shields.io/github/stars/belltoy/rebar3_egrpc_plugin)](https://github.com/belltoy/rebar3_egrpc_plugin)
+|47|[rebar3_egrpc_plugin](https://hex.pm/packages/rebar3_egrpc_plugin)|0.1.0|2025-12-10|Rebar3 plugin to generate grpc client codes for egrpc|3xx|[![46351](https://img.shields.io/github/stars/belltoy/rebar3_egrpc_plugin)](https://github.com/belltoy/rebar3_egrpc_plugin)
 |48|[rebar3_erlembic](https://hex.pm/packages/rebar3_erlembic)|0.1.0|2025-01-12|A database migrations tool for Erlang|2xx|[![46358](https://img.shields.io/github/stars/mochams/rebar3_erlembic)](https://github.com/mochams/rebar3_erlembic)
 |49|[provider_asn1](https://hex.pm/packages/provider_asn1)|0.4.1|2024-11-18|Compile ASN.1 with Rebar3|385xxxx|[![45798](https://img.shields.io/github/stars/knusbaum/provider_asn1)](https://github.com/knusbaum/provider_asn1)
 |50|[rebar3_auto](https://hex.pm/packages/rebar3_auto)|0.6.0|2024-11-26|Rebar3 plugin for auto compiling on changes|132xxxx|[![46318](https://img.shields.io/github/stars/tsloughter/rebar3_auto)](https://github.com/tsloughter/rebar3_auto)
@@ -123,8 +123,8 @@
 |120|[rebar3_cuttlefish](https://hex.pm/packages/rebar3_cuttlefish)|0.16.0|2017-09-21|A rebar plugin|18xxxx|[![46332](https://img.shields.io/github/stars/tsloughter/rebar3_cuttlefish)](https://github.com/tsloughter/rebar3_cuttlefish)
 |121|[relflow](https://hex.pm/packages/relflow)|1.0.6|2017-04-07|Rebar3 release workflow plugin|6xxx|
 |122|[rebar3_elixir_compile](https://hex.pm/packages/rebar3_elixir_compile)|1.1.0|2017-12-01|A rebar3 elixir compiler plugin|4xxx|[![46354](https://img.shields.io/github/stars/barrel-db/rebar3_elixir)](https://github.com/barrel-db/rebar3_elixir)
-|123|[freshman_test](https://hex.pm/packages/freshman_test)|0.2.1|2017-07-13|A rebar plugin|9xx|
-|124|[rebar3_edata_plugin](https://hex.pm/packages/rebar3_edata_plugin)|0.1.11|2017-01-01|A rebar plugin|9xx|
+|123|[rebar3_edata_plugin](https://hex.pm/packages/rebar3_edata_plugin)|0.1.11|2017-01-01|A rebar plugin|9xx|
+|124|[freshman_test](https://hex.pm/packages/freshman_test)|0.2.1|2017-07-13|A rebar plugin|9xx|
 |125|[rebar_alias](https://hex.pm/packages/rebar_alias)|0.2.0|2016-08-12|Alias rebar3 tasks to one command.|21xxxx|[![46422](https://img.shields.io/github/stars/tsloughter/rebar_alias)](https://github.com/tsloughter/rebar_alias)
 |126|[rebar3_elvis_plugin](https://hex.pm/packages/rebar3_elvis_plugin)|0.0.4|2016-12-28|Rebar3 Elvis plugin|20xxxx|[![46356](https://img.shields.io/github/stars/deadtrickster/rebar3_elvis_plugin)](https://github.com/deadtrickster/rebar3_elvis_plugin)
 |127|[rebar3_raw_deps](https://hex.pm/packages/rebar3_raw_deps)|2.0.0|2016-04-08|Provider for supporting the raw deps|9xxxx|[![46400](https://img.shields.io/github/stars/soranoba/rebar3_raw_deps)](https://github.com/soranoba/rebar3_raw_deps)
